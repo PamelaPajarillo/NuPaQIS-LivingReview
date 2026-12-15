@@ -1052,9 +1052,7 @@
       el.facets.appendChild(facetBlock(block[0], block[1], block[2],
         facetCounts(block[1], block[2]), block[3], true));
     });
-    var methods = Array.from(new Set(data.papers.flatMap(function (paper) {
-      return paper.qis_methods || [];
-    }))).sort();
+    var methods = Object.keys(data.categories.qis_methods || {});
     if (methods.length) {
       el.facets.appendChild(facetBlock('QIS Methods', 'qis_methods', methods,
         facetCounts('qis_methods', methods), null, state.qis_methods.size > 0));

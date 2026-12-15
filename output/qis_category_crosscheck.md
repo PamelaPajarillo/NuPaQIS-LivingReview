@@ -1,6 +1,66 @@
 # QIS 分類の修正点：クロスチェック用まとめ
 
-2026-12-15 作成。比較の基準は、分類の再編案を入れたコミット `0e9cd09` である（ブランチ `draft/01-algorithms-computing-qml`）。この文書の修正は未コミットの状態にある。分類とは別に、INSPIRE で統合された論文の ID を 2938333 から 3201422 に直した（Λ の電気双極子モーメントの論文）。
+## 再検討後の提案（2026-12-15）
+
+現行案は[提案 PDF](pdf/qis_category_reorganization_summary.pdf) と [417 件の判定表](qis_category_proposal.json) にまとめた。以下の第 1〜8 節はクロスチェック時点の判断と件数を記録している。今回の再検討で判断が変わった点を先に示す。
+
+- **主分類。** [2411.13161 の第 7 節](https://arxiv.org/pdf/2411.13161#page=32) では著者が時間発展を応用例と位置づけている。オービフォールド格子による共通の定式化が中心なので、Representations and Encodings を主、具体的な時間発展回路を示した Real-Time Dynamics を副にする。前者は主 43 件・副 1 件、後者は主 89 件・副 8 件。第 2 節のほかの 8 件の判断は維持した。時間発展を解くこと自体が主題であれば、数値結果がなくても Real-Time Dynamics に入る。
+- **横断的な総説・白書。** Cross-Topic Overviews は、複数の QIS 大分類にまたがり、主な研究課題を一つに絞れない総説・白書に限る。同じ課題に複数の手法を使う場合や一つのシステムに複数の応用例がある場合は、その中心課題に置く。大分類が一つなら、その中で最も詳しく扱った項目に置く。該当する横断的な文献は 16 本（総説 9 本、白書 7 本）。
+- **手法タグ。** `QIS_Methods` は 10 種をアルファベット順に並べる。主たる成果にその手法を使うか、設計・評価する場合に付ける。比較対象としての言及や将来の可能性だけでは付けない。未付与は不使用を保証しない。タグの有無は主分類・副分類やヒートマップに影響しない。
+- **解説。** 量子ウォークの原文と総説へのリンクを QIS Methods に置いた。[2502.14374](https://arxiv.org/abs/2502.14374) は量子ウォークと振幅推定を使って断面積を求める。Quantum Sampling 以外にも該当する例である。Simulation of Quantum Systems はテンソルネットワーク等、量子情報理論に基づく古典計算を含む。光子を使う離散変数の計算も含むことを光量子計算の解説に追記した。
+- **判定理由。** [1908.04475](https://arxiv.org/abs/1908.04475) はシミュレーテッドアニーリングと D-Wave 2X の両方を用いた。[INSPIRE 2785199](https://inspirehep.net/literature/2785199) の課題は合成データでの崩壊木の再構成である。両者の説明を修正した。NuPa 側の分類は変更していない。
+
+### 横断的な概説と個別分野の総説の境界
+
+以下の 4 本は主分類を変更し、論文種別は Review のままにした。
+
+| 論文 | 主分類 | 判断の根拠 |
+|---|---|---|
+| [2508.03126](https://arxiv.org/html/2508.03126v2) | Equilibrium Properties and Spectra | 第 3・4 節で比較する手法はいずれもハドロン質量スペクトルを求める。 |
+| [2401.16208](https://arxiv.org/pdf/2401.16208) | Search and Combinatorial Optimization | ジェットの分割、ループ図の因果的配置の探索、数値積分は同じ大分類に収まり、前二者が中心。 |
+| [2011.11478](https://arxiv.org/pdf/2011.11478#page=6) | Search and Combinatorial Optimization | 飛跡再構成をエネルギー最小化問題として記述し、QUBO に変換する。 |
+| [2408.11741](https://arxiv.org/pdf/2408.11741#page=4) | Simulator and System Design | 量子・古典計算を統合するシステムとワークフローが主題で、HEP は応用例。 |
+
+[2511.16713](https://arxiv.org/pdf/2511.16713) は、事象ごとの飛跡・ジェットの割当てと、ニューラルネットワークやカーネルを使った判別則の学習の両方を扱うため、横断的な総説に残した。
+
+### 旧主分類と手法タグの照合（内部確認用）
+
+旧主分類から提案後の主分類への移動表では、対象 413 本を 1 本 1 回ずつ数える。ここでは同じ 413 本を手法で再集計した。タグが付くのは 240 本（1 種 208 本、2 種 29 本、3 種 3 本）、延べ 275 件。別途確認した境界事例 4 本にタグはない。計算関連を主分類とする 404 本に限ると、タグあり 236 本、なし 168 本。
+
+以下では旧主分類の各項目に対応するタグを一つ以上持つ論文を、INSPIRE ID ごとに数えた。「旧主から」「旧副から」「その他から」の合計が右端になる。「対象外」は旧主分類のうち、その行に対応するタグが付かなかった論文で、別のタグが付くこともある。
+
+| 旧項目 | 旧主の総数 | 対象外 | 旧主から | 旧副から | その他から | タグ付き論文 |
+|---|---:|---:|---:|---:|---:|---:|
+| Amplitude amplification and estimation | 10 | 3 | 7 | 0 | 2 | 9 |
+| Error mitigation and noise robustness | 9 | 0 | 9 | 2 | 22 | 33 |
+| Quantum walks | 2 | 0 | 2 | 0 | 2 | 4 |
+| Quantum annealing | 29 | 5 | 24 | 4 | 3 | 31 |
+| Continuous variables and photonics | 9 | 0 | 9 | 2 | 0 | 11 |
+| Analog quantum simulators | 42 | 22 | 20 | 4 | 5 | 29 |
+| Tensor network methods | 41 | 5 | 36 | 4 | 15 | 55 |
+| Variational quantum algorithms | 64 | 8 | 56 | 15 | 31 | 102 |
+
+振幅に関する旧項目は Amplitude Amplification 6 本と Amplitude Estimation 4 本に対応し、[2401.16208](https://arxiv.org/pdf/2401.16208) が重なるため実数は 9 本。誤りに関する旧項目との比較には Noise Mitigation 28 本と Quantum Error Correction 5 本を用いた。旧分類の名称とタグの適用範囲は完全には一致しない。
+
+例えば [1605.04570](https://arxiv.org/abs/1605.04570) は旧主分類が Analog quantum simulators だが、イオントラップでデジタル時間発展を実行しているため、アナログのタグは付けていない。逆に [2207.10694](https://arxiv.org/abs/2207.10694) は旧主分類が時間発展で、シャワー生成に量子ウォークを使うため Quantum Walks が付く。
+
+### タグ付与の判断例
+
+| 手法タグ | 件数 | 判定の例 |
+|---|---:|---|
+| Quantum Walks | 4 | シャワー等の標本生成 3 本と断面積の推定 1 本。 |
+| Amplitude Amplification | 6 | [2204.06496](https://arxiv.org/pdf/2204.06496#page=7) と [2209.08914](https://arxiv.org/pdf/2209.08914#page=3) の振幅符号化と反復測定は増幅に含めない。 |
+| Amplitude Estimation | 4 | 確率に符号化した量を推定する。内部操作だけを理由に振幅増幅を併記しない。 |
+| Noise Mitigation | 28 | 測定誤差の補正、ゼロノイズ外挿、対称性を使った事後選択など。ノイズ下での性能評価だけでは付けない。 |
+| Quantum Error Correction | 5 | [2301.10207](https://arxiv.org/pdf/2301.10207#page=3) の部分的な誤り訂正と [2402.16780](https://arxiv.org/abs/2402.16780) のガウス則を利用した誤り訂正を含む。 |
+
+提案 PDF はリポジトリのルートで `python3 output/make_qis_summary.py` を実行して再生成できる。判定表と `NUPAQIS_METHODS.yaml` を読み、判定表をそのまま PDF に添付する。依存パッケージとフォントはスクリプト冒頭を参照。
+
+---
+
+## クロスチェック時点の記録（以下、第 1〜8 節）
+
+2026-12-15 作成。以下の比較は、分類再編案 `0e9cd09` に対してクロスチェックで加えた変更 `377d341` を対象とする。分類とは別に、INSPIRE で統合された論文の ID を 2938333 から 3201422 に直した（Λ の電気双極子モーメントの論文）。
 
 再編案は、論文の主分類を技法ではなく研究の目的で決め、計算の方式は `QIS_Methods` のタグに分ける。この方針は合理的と判断した。ここにまとめたのは、その案に残っていた不統一と抜けへの修正である。NuPa 分類は変えていない。
 
@@ -8,7 +68,7 @@
 
 次の 5 点は、要旨だけでは一意に決まらず、判断が分かれうる。
 
-1. **2411.13161 の主分類。** Real-Time Dynamics を主、Representations and Encodings を副とした。軌道格子による定式化を主な成果とみるなら、逆になる。同じ定式化を扱う 2011.06576 と 2401.12045 は Representations and Encodings にある。
+1. **2411.13161 の主分類。** Real-Time Dynamics を主、Representations and Encodings を副とした。オービフォールド格子による定式化を主な成果とみるなら、逆になる。同じ定式化を扱う 2011.06576 と 2401.12045 は Representations and Encodings にある。
 2. **グループ名 Simulation of Quantum Systems。** 旧名は Quantum Simulation だった。テンソルネットワークによる古典計算も含むために変えた。ほかに良い名前があれば、論文の配置は変えずに置き換えられる。
 3. **タグを 5 つに限ること。** タグは「どの方式で計算するか」だけを表し、個々の技法は記録しない。ノイズ低減やカーネル法で論文を横断的に探す需要が大きいなら、その分だけ増やす余地がある（4 節）。
 4. **Continuous-Variable and Photonic Computing を 1 つのタグにすること。** 11 件と最も少ない。ほとんどは連続変数を使うが、INSPIRE 2114953（光子の周波数モード）と 1712.02054（偏光もつれ光子）は光を使うだけで、連続変数の計算ではない。量子ビットの回路とは別の計算方式として、まとめて残した。
@@ -20,7 +80,7 @@
 
 | 論文 | 変更前 | 変更後 | 根拠 |
 |---|---|---|---|
-| [2411.13161](https://arxiv.org/abs/2411.13161)<br>A universal framework for the quantum simulation of Yang-Mills theory | Quantum Circuits and Subroutines | Real-Time Dynamics<br>＋Representations and Encodings | SU(N) ヤン・ミルズ理論の時間発展を、明示的な回路まで与えている。理論に依存しない形を与える軌道格子による定式化は、別の成果とみて副分類にした。arXiv 版の要旨は、時間発展を定式化の「応用例」と呼んでいる。 |
+| [2411.13161](https://arxiv.org/abs/2411.13161)<br>A universal framework for the quantum simulation of Yang-Mills theory | Quantum Circuits and Subroutines | Real-Time Dynamics<br>＋Representations and Encodings | SU(N) ヤン・ミルズ理論の時間発展を、明示的な回路まで与えている。理論に依存しない形を与えるオービフォールド格子による定式化は、別の成果とみて副分類にした。arXiv 版の要旨は、時間発展を定式化の「応用例」と呼んでいる。 |
 | [2506.18966](https://arxiv.org/abs/2506.18966)<br>Universal framework with exponential speedup for the quantum … | Quantum Circuits and Subroutines | Real-Time Dynamics | QCD を含む理論について、トロッター分解 1 ステップの回路とコストを与えている。 |
 | [2212.14030](https://arxiv.org/abs/2212.14030)<br>General quantum algorithms for Hamiltonian simulation with … | Benchmarking and Resource Estimation | Real-Time Dynamics<br>＋Benchmarking and Resource Estimation | 時間発展のアルゴリズムを導入する論文で、要旨の主語もアルゴリズムである。定式化と計算モデルごとの資源比較は副分類にした。 |
 | [2301.10787](https://arxiv.org/abs/2301.10787)<br>Unravelling physics beyond the standard model with classical and … | Classification and Regression | Representation Learning and Anomaly Detection<br>＋Classification and Regression | 要旨は課題を異常検知と位置づけ、人工的に作った異常で学習した分類器で新物理事象を探す。量子による分類精度の改善は、要旨で別の検討として書かれている。 |
@@ -49,7 +109,7 @@
 
 `QIS_Methods` には、計算をどの方式で行うかを表す 5 つのタグだけを使う。どれも再編前は独立した分類項目だった。計算分野の論文にタグがなければ、5 つのどれにも当たらないという意味になる。
 
-| タグ | `0e9cd09` | 現在 |
+| タグ | `0e9cd09` | `377d341` |
 |---|---|---|
 | Variational Quantum Algorithms (VQA) | 84 | 102 |
 | Tensor Networks | 55 | 55 |
@@ -137,7 +197,7 @@
 
 **検討したうえで分類を変えなかった論文**
 
-| 論文 | 現在の主分類 | 変えなかった理由 |
+| 論文 | クロスチェック時の主分類 | 変えなかった理由 |
 |---|---|---|
 | [2211.10497](https://arxiv.org/abs/2211.10497)<br>Efficient quantum implementation of 2+1 U(1) lattice gauge theories … | Quantum Circuits and Subroutines | 時間発展の回路も与えるが、主な内容は演算子の標本点の取り方と近似回路の改良である。 |
 | [2312.05344](https://arxiv.org/abs/2312.05344)<br>Quantum Algorithms for Simulating Nuclear Effective Field Theories | Benchmarking and Resource Estimation | 要旨は、必要な量子資源の見積もりを目的に掲げている。 |
@@ -151,7 +211,7 @@
 - **タグを付けるか迷う論文が 3 件ある。** INSPIRE 3104432 は、要旨から回路の学習方法が分からない。2308.09123 と 2605.01099 は変分原理を使うが、パラメータ付き回路の最適化ではない。どれも VQA を付けていない。
 - **種別が空の総説が、ほかの項目にも残っている。** 題名か要旨から総説、白書、講義録、展望記事と分かるものは、1503.02312、1807.01294、2203.07091、2203.07117、2301.00342、2305.01150、2312.14190、2401.07708、2509.12549 である。
 - **題名だけで分類した論文が 2 件ある。** INSPIRE 3114784 と 3115286 で、INSPIRE に要旨がない。
-- **ノート PDF は古いままである。** `output/pdf/qis_category_reorganization_summary.pdf` の生成元がリポジトリにないため、更新していない。件数は次の表が新しい。
+- クロスチェック時点では生成元がなく、提案 PDF の更新を保留した。再検討時に生成元を加え、PDF も更新した。
 
 ## 7. 件数の変化
 
@@ -186,4 +246,4 @@
 - `NUPAQIS.yaml` と提案 JSON の分類とタグは、417 件すべてで一致する。
 - README、`BY_NUPA`、`BY_QIS`、`NUPAQIS.bib`、ヒートマップ、QIS の件数グラフ、年別グラフ、`NUPAQIS.pdf` を、修正後の分類から生成し直した。`NUPAQIS.bib` と論文一覧の差分には、INSPIRE 側で更新された書誌情報（掲載誌、巻号、題名の表記など）も含まれる。
 
-書式の検査は `python .github/scripts/validate_yaml.py`、変更の確認は `git diff 0e9cd09 -- NUPAQIS.yaml` でできる。
+書式の検査は `python .github/scripts/validate_yaml.py`、変更の確認は `git diff 0e9cd09 377d341 -- NUPAQIS.yaml` でできる。

@@ -14,7 +14,10 @@ valid = {'NUPA_Categories': {c['Category'] for c in docs[0]},
          'QIS_Categories': {c['Category'] for c in docs[1]}}
 
 # QIS_Methods is optional, but each tag needs a note in the methods file.
-methods = set(yaml.safe_load(open('NUPAQIS_METHODS.yaml')))
+methods = yaml.safe_load(open('NUPAQIS_METHODS.yaml'))
+for name, note in methods.items():
+    if not isinstance(note, dict) or not str(note.get('Description') or '').strip():
+        errors.append('Missing description for method "%s"' % name)
 
 papers = yaml.safe_load(open('NUPAQIS.yaml'))
 if not isinstance(papers, list) or not papers:

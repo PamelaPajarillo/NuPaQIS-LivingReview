@@ -387,7 +387,7 @@
       "source": "https://inspirehep.net/literature/1421166",
       "abstract_available": true,
       "entry": "computing primary",
-      "reason": "The review spans analog simulators and tensor-network methods for gauge fields.",
+      "reason": "The review connects tensor network calculations of gauge theories with the design of quantum simulators based on atoms, ions and superconducting circuits.",
       "provisional": false,
       "change": "primary label",
       "before": [
@@ -845,7 +845,7 @@
       "source": "https://inspirehep.net/literature/1724800",
       "abstract_available": true,
       "entry": "computing primary",
-      "reason": "The workshop report spans multiple applications in nuclear physics.",
+      "reason": "The workshop report covers algorithms and simulations for nuclear physics as well as quantum sensing and detector development.",
       "provisional": false,
       "change": "primary label",
       "before": [
@@ -1040,7 +1040,7 @@
       "source": "https://inspirehep.net/literature/1749369",
       "abstract_available": true,
       "entry": "computing primary",
-      "reason": "The authors minimize a tracking cost with an annealing-inspired classical algorithm.",
+      "reason": "The authors select compatible tracks by minimizing a cost function with simulated annealing and a D-Wave 2X quantum annealer.",
       "provisional": false,
       "change": "primary label",
       "before": [
@@ -1129,7 +1129,8 @@
         "Quantum Search, Optimization and Estimation - Search and Combinatorial Optimization"
       ],
       "methods": [
-        "Quantum Annealing"
+        "Quantum Annealing",
+        "Amplitude Amplification"
       ]
     },
     "1762586": {
@@ -1139,7 +1140,7 @@
       "source": "https://inspirehep.net/literature/1762586",
       "abstract_available": true,
       "entry": "computing primary",
-      "reason": "The survey reviews tensor methods and multiple implementations of gauge simulators.",
+      "reason": "The authors survey tensor network results for gauge theories, proposals for simulator hardware and experimental simulations of the Schwinger model.",
       "provisional": false,
       "change": "primary label",
       "before": [
@@ -1235,7 +1236,8 @@
         "Simulation of Quantum Systems - Equilibrium Properties and Spectra"
       ],
       "methods": [
-        "Variational Quantum Algorithms (VQA)"
+        "Variational Quantum Algorithms (VQA)",
+        "Noise Mitigation"
       ]
     },
     "1770411": {
@@ -1539,7 +1541,9 @@
       "proposed": [
         "Quantum Computing Methods - Error Control"
       ],
-      "methods": []
+      "methods": [
+        "Noise Mitigation"
+      ]
     },
     "1806878": {
       "title": "A Quantum Graph Neural Network Approach to Particle Track Reconstruction",
@@ -1657,7 +1661,9 @@
       "proposed": [
         "Simulation of Quantum Systems - Real-Time Dynamics"
       ],
-      "methods": []
+      "methods": [
+        "Noise Mitigation"
+      ]
     },
     "1822903": {
       "title": "Quantum Machine Learning for Particle Physics using a Variational Quantum Classifier",
@@ -1714,7 +1720,8 @@
         "Simulation of Quantum Systems - Equilibrium Properties and Spectra"
       ],
       "methods": [
-        "Variational Quantum Algorithms (VQA)"
+        "Variational Quantum Algorithms (VQA)",
+        "Noise Mitigation"
       ]
     },
     "1829738": {
@@ -1762,14 +1769,14 @@
       "source": "https://inspirehep.net/literature/1832545",
       "abstract_available": true,
       "entry": "computing primary",
-      "reason": "The introductory article discusses multiple applications of computing and learning in particle physics.",
+      "reason": "The review formulates track reconstruction as an energy minimization problem and maps it to a binary objective for quantum annealing.",
       "provisional": false,
       "change": "primary label",
       "before": [
         "Quantum Machine Learning - Supervised Methods"
       ],
       "proposed": [
-        "Cross-Topic Overviews"
+        "Quantum Search, Optimization and Estimation - Search and Combinatorial Optimization"
       ],
       "methods": []
     },
@@ -2043,7 +2050,9 @@
       "proposed": [
         "Simulation of Quantum Systems - Real-Time Dynamics"
       ],
-      "methods": []
+      "methods": [
+        "Noise Mitigation"
+      ]
     },
     "1850530": {
       "title": "Unsupervised Event Classification with Graphs on Classical and Photonic Quantum Computers",
@@ -2217,7 +2226,9 @@
       "proposed": [
         "Quantum Computing Methods - Benchmarking and Resource Estimation"
       ],
-      "methods": []
+      "methods": [
+        "Amplitude Amplification"
+      ]
     },
     "1863769": {
       "title": "Quantum algorithm for Feynman loop integrals",
@@ -2235,7 +2246,9 @@
       "proposed": [
         "Quantum Search, Optimization and Estimation - Search and Combinatorial Optimization"
       ],
-      "methods": []
+      "methods": [
+        "Amplitude Amplification"
+      ]
     },
     "1865647": {
       "title": "Qubitization of Bosons",
@@ -2341,7 +2354,7 @@
       "source": "https://inspirehep.net/literature/1881583",
       "abstract_available": true,
       "entry": "computing primary",
-      "reason": "The survey spans several applications of digital computing to the Standard Model.",
+      "reason": "The review links entanglement in field theories to quantum simulation algorithms and the resource limits of digital computation.",
       "provisional": false,
       "change": "primary label",
       "before": [
@@ -2408,7 +2421,9 @@
       "proposed": [
         "Quantum Computing Methods - Error Control"
       ],
-      "methods": []
+      "methods": [
+        "Quantum Error Correction"
+      ]
     },
     "1929650": {
       "title": "Hybrid Quantum Classical Graph Neural Networks for Particle Track Reconstruction",
@@ -2447,7 +2462,9 @@
       "proposed": [
         "Simulation of Quantum Systems - Quantum Sampling"
       ],
-      "methods": []
+      "methods": [
+        "Quantum Walks"
+      ]
     },
     "1939482": {
       "title": "First steps towards the quantum simulation of jet quenching",
@@ -2523,7 +2540,9 @@
       "proposed": [
         "Simulation of Quantum Systems - Matrix Elements and Correlation Functions"
       ],
-      "methods": []
+      "methods": [
+        "Noise Mitigation"
+      ]
     },
     "1965216": {
       "title": "Scalable Qubit Representations of Neutrino Mixing Matrices",
@@ -2597,7 +2616,9 @@
       "proposed": [
         "Quantum Search, Optimization and Estimation - Search and Combinatorial Optimization"
       ],
-      "methods": []
+      "methods": [
+        "Amplitude Amplification"
+      ]
     },
     "1986866": {
       "title": "Anomaly detection in high-energy physics using a quantum autoencoder",
@@ -2636,7 +2657,9 @@
       "proposed": [
         "Quantum Computing Methods - Error Control"
       ],
-      "methods": []
+      "methods": [
+        "Quantum Error Correction"
+      ]
     },
     "1997826": {
       "title": "Digital Quantum Simulation of the Schwinger Model and Symmetry Protection with Trapped Ions",
@@ -2655,7 +2678,9 @@
         "Simulation of Quantum Systems - Real-Time Dynamics",
         "Quantum Computing Methods - Benchmarking and Resource Estimation"
       ],
-      "methods": []
+      "methods": [
+        "Noise Mitigation"
+      ]
     },
     "2001819": {
       "title": "Quantum integration of elementary particle processes",
@@ -2674,7 +2699,8 @@
         "Quantum Search, Optimization and Estimation - Numerical Integration and Statistical Inference"
       ],
       "methods": [
-        "Variational Quantum Algorithms (VQA)"
+        "Variational Quantum Algorithms (VQA)",
+        "Amplitude Estimation"
       ]
     },
     "2027686": {
@@ -2774,7 +2800,8 @@
         "Simulation of Quantum Systems - Equilibrium Properties and Spectra"
       ],
       "methods": [
-        "Variational Quantum Algorithms (VQA)"
+        "Variational Quantum Algorithms (VQA)",
+        "Noise Mitigation"
       ]
     },
     "2044813": {
@@ -2825,7 +2852,7 @@
       "source": "https://inspirehep.net/literature/2048957",
       "abstract_available": true,
       "entry": "computing primary",
-      "reason": "The white paper surveys tensor network applications across several computational tasks in high energy physics.",
+      "reason": "The report covers tensor network calculations in field theory and quantum gravity, mappings to quantum simulators and representations of quantum circuits.",
       "provisional": false,
       "change": "primary label",
       "before": [
@@ -2887,7 +2914,7 @@
       "source": "https://inspirehep.net/literature/2054075",
       "abstract_available": true,
       "entry": "computing primary",
-      "reason": "The review spans learning and optimization for high-energy physics data analysis.",
+      "reason": "The review covers track and jet assignments alongside classifiers, anomaly detection and generative models trained on data.",
       "provisional": false,
       "change": "primary label",
       "before": [
@@ -2920,7 +2947,8 @@
         "Simulation of Quantum Systems - Quantum Sampling"
       ],
       "methods": [
-        "Tensor Networks"
+        "Tensor Networks",
+        "Quantum Walks"
       ]
     },
     "2064292": {
@@ -2930,7 +2958,7 @@
       "source": "https://inspirehep.net/literature/2064292",
       "abstract_available": true,
       "entry": "computing primary",
-      "reason": "The white paper compares architectures, algorithms and tensor methods for high-energy physics.",
+      "reason": "The report surveys physics targets from collider events to nonequilibrium matter, the algorithms for simulating them and the hardware resources they require.",
       "provisional": false,
       "change": "primary label",
       "before": [
@@ -3017,7 +3045,8 @@
         "Simulation of Quantum Systems - Equilibrium Properties and Spectra"
       ],
       "methods": [
-        "Variational Quantum Algorithms (VQA)"
+        "Variational Quantum Algorithms (VQA)",
+        "Noise Mitigation"
       ]
     },
     "2077565": {
@@ -3325,7 +3354,9 @@
       "proposed": [
         "Simulation of Quantum Systems - Quantum Sampling"
       ],
-      "methods": []
+      "methods": [
+        "Quantum Walks"
+      ]
     },
     "2136025": {
       "title": "Medium induced jet broadening in a quantum computer",
@@ -3352,7 +3383,7 @@
       "source": "https://inspirehep.net/literature/2151492",
       "abstract_available": true,
       "entry": "computing primary",
-      "reason": "The Snowmass computing report addresses several classes of algorithms.",
+      "reason": "The report surveys the role of quantum computing across the high-energy physics program, including its connections to sensing and quantum networks.",
       "provisional": false,
       "change": "primary label",
       "before": [
@@ -3592,7 +3623,9 @@
       "proposed": [
         "Simulation of Quantum Systems - Real-Time Dynamics"
       ],
-      "methods": []
+      "methods": [
+        "Noise Mitigation"
+      ]
     },
     "2182416": {
       "title": "Generalized Parton Distribution Functions via Quantum Simulation of Quantum Field Theory in Light-front Coordinates",
@@ -3761,7 +3794,9 @@
       "proposed": [
         "Quantum Computing Methods - Error Control"
       ],
-      "methods": []
+      "methods": [
+        "Quantum Error Correction"
+      ]
     },
     "2626691": {
       "title": "Unravelling physics beyond the standard model with classical and quantum anomaly detection",
@@ -3807,7 +3842,7 @@
       "source": "https://inspirehep.net/literature/2628722",
       "abstract_available": true,
       "entry": "computing primary",
-      "reason": "The review assesses algorithms, resources and hardware for field theory calculations.",
+      "reason": "The review compares computing platforms and resource requirements, with separate examples of hadron mass calculations and real-time gauge dynamics.",
       "provisional": false,
       "change": "primary label",
       "before": [
@@ -3920,7 +3955,7 @@
       "source": "https://inspirehep.net/literature/2637668",
       "abstract_available": true,
       "entry": "computing primary",
-      "reason": "The planning report discusses a broad nuclear quantum computing program.",
+      "reason": "The nuclear physics roadmap sets out an agenda for quantum sensing, simulation and the development of hardware and algorithms.",
       "provisional": false,
       "change": "primary label",
       "before": [
@@ -4053,7 +4088,9 @@
         "Quantum Computing Methods - Error Control",
         "Simulation of Quantum Systems - Equilibrium Properties and Spectra"
       ],
-      "methods": []
+      "methods": [
+        "Noise Mitigation"
+      ]
     },
     "2656704": {
       "title": "Boosted Ensembles of Qubit and Continuous Variable Quantum Support Vector Machines for B Meson Flavour Tagging",
@@ -4201,7 +4238,7 @@
       "source": "https://inspirehep.net/literature/2675039",
       "abstract_available": true,
       "entry": "computing primary",
-      "reason": "The survey spans computational approaches to both static and dynamical field theory.",
+      "reason": "The review connects field encodings and simulator design to calculations of static properties and real-time evolution in the Standard Model.",
       "provisional": false,
       "change": "primary label",
       "before": [
@@ -4220,7 +4257,7 @@
       "source": "https://inspirehep.net/literature/2675145",
       "abstract_available": true,
       "entry": "computing primary",
-      "reason": "The working group surveys learning, optimization and other applications across high-energy physics.",
+      "reason": "The working group assesses theoretical simulations, machine learning for experimental data and optimization problems in high-energy physics.",
       "provisional": false,
       "change": "primary label",
       "before": [
@@ -4310,7 +4347,8 @@
       ],
       "methods": [
         "Variational Quantum Algorithms (VQA)",
-        "Tensor Networks"
+        "Tensor Networks",
+        "Noise Mitigation"
       ]
     },
     "2689337": {
@@ -4348,7 +4386,9 @@
       "proposed": [
         "Quantum Computing Methods - Error Control"
       ],
-      "methods": []
+      "methods": [
+        "Noise Mitigation"
+      ]
     },
     "2711221": {
       "title": "Charged particle reconstruction for future high energy colliders with Quantum Approximate Optimization Algorithm",
@@ -4458,7 +4498,9 @@
       "proposed": [
         "Quantum Search, Optimization and Estimation - Search and Combinatorial Optimization"
       ],
-      "methods": []
+      "methods": [
+        "Amplitude Amplification"
+      ]
     },
     "2723906": {
       "title": "Quantum Enhancement in Dark Matter Detection with Quantum Computation",
@@ -4593,7 +4635,8 @@
         "Quantum Search, Optimization and Estimation - Numerical Integration and Statistical Inference"
       ],
       "methods": [
-        "Variational Quantum Algorithms (VQA)"
+        "Variational Quantum Algorithms (VQA)",
+        "Amplitude Estimation"
       ]
     },
     "2747172": {
@@ -4615,7 +4658,8 @@
       ],
       "methods": [
         "Variational Quantum Algorithms (VQA)",
-        "Tensor Networks"
+        "Tensor Networks",
+        "Noise Mitigation"
       ]
     },
     "2747173": {
@@ -4673,7 +4717,9 @@
       "proposed": [
         "Quantum Computing Methods - Error Control"
       ],
-      "methods": []
+      "methods": [
+        "Noise Mitigation"
+      ]
     },
     "2752456": {
       "title": "Quantum algorithms in particle physics",
@@ -4682,7 +4728,7 @@
       "source": "https://inspirehep.net/literature/2752456",
       "abstract_available": true,
       "entry": "computing primary",
-      "reason": "This overview spans the search for causal loop configurations and the numerical integration of amplitudes.",
+      "reason": "Jet clustering and the search for causal configurations of loop diagrams occupy the two main sections. Numerical integration is a further topic in the same research area.",
       "provisional": false,
       "change": "primary label",
       "before": [
@@ -4690,9 +4736,12 @@
         "Quantum Machine Learning - Variational Quantum Algorithms"
       ],
       "proposed": [
-        "Cross-Topic Overviews"
+        "Quantum Search, Optimization and Estimation - Search and Combinatorial Optimization"
       ],
-      "methods": []
+      "methods": [
+        "Amplitude Amplification",
+        "Amplitude Estimation"
+      ]
     },
     "2753138": {
       "title": "Nuclear scattering via quantum computing",
@@ -4731,7 +4780,8 @@
         "Quantum Computing Methods - State Preparation Protocols"
       ],
       "methods": [
-        "Variational Quantum Algorithms (VQA)"
+        "Variational Quantum Algorithms (VQA)",
+        "Noise Mitigation"
       ]
     },
     "2753918": {
@@ -4866,7 +4916,9 @@
       "proposed": [
         "Quantum Computing Methods - Error Control"
       ],
-      "methods": []
+      "methods": [
+        "Quantum Error Correction"
+      ]
     },
     "2766870": {
       "title": "Jet Discrimination with Quantum Complete Graph Neural Network",
@@ -5008,7 +5060,7 @@
       "source": "https://inspirehep.net/literature/2785199",
       "abstract_available": true,
       "entry": "computing primary",
-      "reason": "The graph network predicts track segments from hits under realistic processor noise.",
+      "reason": "A hybrid graph neural network reconstructs synthetic particle decay trees. The study tests how processor noise affects its predictions.",
       "provisional": false,
       "change": "primary label",
       "before": [
@@ -5388,7 +5440,7 @@
       "source": "https://inspirehep.net/literature/2820252",
       "abstract_available": true,
       "entry": "computing primary",
-      "reason": "This overview of quantum-centric computing includes learning and linear algebra applications.",
+      "reason": "The roadmap describes how to integrate quantum and classical processors, manage workloads and program hybrid systems. Particle physics provides a use case.",
       "provisional": false,
       "change": "primary label",
       "before": [
@@ -5397,7 +5449,7 @@
         "Quantum Algorithms - Linear Systems and Matrix Inversion"
       ],
       "proposed": [
-        "Cross-Topic Overviews"
+        "Quantum Computing Methods - Simulator and System Design"
       ],
       "methods": []
     },
@@ -5594,7 +5646,9 @@
       "proposed": [
         "Simulation of Quantum Systems - Real-Time Dynamics"
       ],
-      "methods": []
+      "methods": [
+        "Noise Mitigation"
+      ]
     },
     "2840555": {
       "title": "Towards Designing Scalable Quantum-Enhanced Generative Networks for Neutrino Physics Experiments with Liquid Argon Time Projection Chambers",
@@ -5789,7 +5843,9 @@
         "Quantum Computing Methods - Quantum Circuits and Subroutines",
         "Quantum Computing Methods - Error Control"
       ],
-      "methods": []
+      "methods": [
+        "Noise Mitigation"
+      ]
     },
     "2849124": {
       "title": "Efficient Quantum Simulation of QCD Jets on the Light Front",
@@ -5836,7 +5892,7 @@
       "source": "https://inspirehep.net/literature/2850186",
       "abstract_available": true,
       "entry": "computing primary",
-      "reason": "The authors construct an evolution algorithm for SU(N) Yang-Mills theories and develop the orbifold formulation that gives them one truncated Hamiltonian.",
+      "reason": "The orbifold lattice formulation gives a common representation for SU(N) Yang-Mills theories. The authors also construct explicit time-evolution circuits to demonstrate it.",
       "provisional": false,
       "change": "primary label",
       "before": [
@@ -5844,8 +5900,8 @@
         "Quantum Algorithms - Hamiltonian Simulation and Time Evolution"
       ],
       "proposed": [
-        "Simulation of Quantum Systems - Real-Time Dynamics",
-        "Quantum Computing Methods - Representations and Encodings"
+        "Quantum Computing Methods - Representations and Encodings",
+        "Simulation of Quantum Systems - Real-Time Dynamics"
       ],
       "methods": []
     },
@@ -5942,7 +5998,9 @@
       "proposed": [
         "Quantum Computing Methods - Error Control"
       ],
-      "methods": []
+      "methods": [
+        "Noise Mitigation"
+      ]
     },
     "2858748": {
       "title": "Grassmann tensor renormalization group for the massive Schwinger model with a $θ$ term using staggered fermions",
@@ -6057,7 +6115,9 @@
       "proposed": [
         "Quantum Computing Methods - Error Control"
       ],
-      "methods": []
+      "methods": [
+        "Noise Mitigation"
+      ]
     },
     "2873823": {
       "title": "Quantum Simulation of non-Abelian Lattice Gauge Theories: a variational approach to $\\mathbb{D}_8$",
@@ -6156,7 +6216,10 @@
       "proposed": [
         "Quantum Search, Optimization and Estimation - Numerical Integration and Statistical Inference"
       ],
-      "methods": []
+      "methods": [
+        "Quantum Walks",
+        "Amplitude Estimation"
+      ]
     },
     "2893520": {
       "title": "A Novel Quantum Realization of Jet Clustering in High-Energy Physics Experiments",
@@ -6212,7 +6275,9 @@
       "proposed": [
         "Simulation of Quantum Systems - Real-Time Dynamics"
       ],
-      "methods": []
+      "methods": [
+        "Noise Mitigation"
+      ]
     },
     "2900982": {
       "title": "Efficient Truncations of SU($N_c$) Lattice Gauge Theory for Quantum Simulation",
@@ -6465,7 +6530,9 @@
       "proposed": [
         "Simulation of Quantum Systems - Real-Time Dynamics"
       ],
-      "methods": []
+      "methods": [
+        "Noise Mitigation"
+      ]
     },
     "2931674": {
       "title": "Real-time Estimators for Scattering Observables: A full account of finite volume errors for quantum simulation",
@@ -6778,7 +6845,7 @@
       "source": "https://inspirehep.net/literature/2957684",
       "abstract_available": true,
       "entry": "computing primary",
-      "reason": "The overview covers quantum computation and tensor methods for several hadronic observables.",
+      "reason": "The review compares three ways to extract the hadron mass spectrum of the two-flavor Schwinger model. All three address the same observable.",
       "provisional": false,
       "change": "primary label",
       "before": [
@@ -6786,7 +6853,7 @@
         "Quantum Algorithms - Hamiltonian Simulation and Time Evolution"
       ],
       "proposed": [
-        "Cross-Topic Overviews"
+        "Simulation of Quantum Systems - Equilibrium Properties and Spectra"
       ],
       "methods": [
         "Tensor Networks"
@@ -6867,7 +6934,8 @@
         "Simulation of Quantum Systems - Equilibrium Properties and Spectra"
       ],
       "methods": [
-        "Variational Quantum Algorithms (VQA)"
+        "Variational Quantum Algorithms (VQA)",
+        "Noise Mitigation"
       ]
     },
     "2969505": {
@@ -6947,7 +7015,8 @@
         "Simulation of Quantum Systems - Equilibrium Properties and Spectra"
       ],
       "methods": [
-        "Variational Quantum Algorithms (VQA)"
+        "Variational Quantum Algorithms (VQA)",
+        "Noise Mitigation"
       ]
     },
     "2983512": {
@@ -7011,7 +7080,8 @@
         "Quantum Computing Methods - Representations and Encodings"
       ],
       "methods": [
-        "Variational Quantum Algorithms (VQA)"
+        "Variational Quantum Algorithms (VQA)",
+        "Noise Mitigation"
       ]
     },
     "3040590": {
@@ -7064,7 +7134,7 @@
       "source": "https://inspirehep.net/literature/3063252",
       "abstract_available": true,
       "entry": "computing primary",
-      "reason": "The overview covers matter, probes and spin observables across computational tasks.",
+      "reason": "The overview covers nuclear matrix elements, the evolution of probes in matter and tests of entanglement through spin correlations.",
       "provisional": false,
       "change": "primary label",
       "before": [
@@ -7200,7 +7270,7 @@
       "source": "https://inspirehep.net/literature/3075216",
       "abstract_available": true,
       "entry": "computing primary",
-      "reason": "The author surveys applications of quantum computers to hadron structure, spectroscopy and dynamics.",
+      "reason": "The review covers the equation of state of dense matter, jet fragmentation and event generation, together with alternative encodings of quarks and gluons.",
       "provisional": false,
       "change": "primary label",
       "before": [
@@ -7249,7 +7319,9 @@
       "proposed": [
         "Quantum Metrology - Entanglement-Enhanced Sensing"
       ],
-      "methods": []
+      "methods": [
+        "Noise Mitigation"
+      ]
     },
     "3080921": {
       "title": "Quantum Boltzmann Machines for Sample-Efficient Reinforcement Learning",
@@ -7300,7 +7372,7 @@
       "source": "https://inspirehep.net/literature/3085415",
       "abstract_available": true,
       "entry": "computing primary",
-      "reason": "The review covers several computational approaches to pattern recognition at colliders.",
+      "reason": "The review covers both direct optimization of track and jet assignments and models trained to recognize compatible detector hits, including neural networks and kernels.",
       "provisional": false,
       "change": "primary label",
       "before": [
@@ -7391,7 +7463,8 @@
       ],
       "methods": [
         "Analog Quantum Simulation",
-        "Tensor Networks"
+        "Tensor Networks",
+        "Noise Mitigation"
       ]
     },
     "3103920": {
@@ -7855,7 +7928,9 @@
       "proposed": [
         "Quantum Sensors - Superconducting and Solid-State Platforms"
       ],
-      "methods": []
+      "methods": [
+        "Quantum Error Correction"
+      ]
     },
     "3162363": {
       "title": "Qubit-efficient variational algorithm for nuclear structure",
@@ -7874,7 +7949,8 @@
         "Quantum Computing Methods - Benchmarking and Resource Estimation"
       ],
       "methods": [
-        "Variational Quantum Algorithms (VQA)"
+        "Variational Quantum Algorithms (VQA)",
+        "Noise Mitigation"
       ]
     },
     "3164532": {

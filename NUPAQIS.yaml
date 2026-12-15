@@ -108,6 +108,7 @@
 - ID: 3079074
   NUPA_Categories: Dark Matter - Axion-Photon Coupling; Dark Matter - Dark Photons and Hidden Sectors
   QIS_Categories: Quantum Metrology - Entanglement-Enhanced Sensing
+  QIS_Methods: Noise Mitigation
 
 - ID: 2613294
   NUPA_Categories: Dark Matter - Axion-Photon Coupling
@@ -388,6 +389,7 @@
 - ID: 3157169
   NUPA_Categories: Dark Matter - Axion-Photon Coupling
   QIS_Categories: Quantum Sensors - Superconducting and Solid-State Platforms
+  QIS_Methods: Quantum Error Correction
 
 - ID: 3173033
   NUPA_Categories: Dark Matter - Axion-Photon Coupling
@@ -968,6 +970,7 @@
 - ID: 1976537
   NUPA_Categories: Data Analysis - Event Classification
   QIS_Categories: Quantum Search, Optimization and Estimation - Search and Combinatorial Optimization
+  QIS_Methods: Amplitude Amplification
 
 - ID: 1853006
   NUPA_Categories: Data Analysis - Event Classification
@@ -1101,11 +1104,12 @@
 - ID: 1863769
   NUPA_Categories: Data Analysis - Event Generation and Simulation
   QIS_Categories: Quantum Search, Optimization and Estimation - Search and Combinatorial Optimization
+  QIS_Methods: Amplitude Amplification
 
 - ID: 2744332
   NUPA_Categories: Data Analysis - Event Generation and Simulation
   QIS_Categories: Quantum Search, Optimization and Estimation - Numerical Integration and Statistical Inference
-  QIS_Methods: Variational Quantum Algorithms (VQA)
+  QIS_Methods: Variational Quantum Algorithms (VQA); Amplitude Estimation
 
 - ID: 1728687
   NUPA_Categories: Data Analysis - Event Generation and Simulation
@@ -1118,7 +1122,7 @@
 - ID: 2054717
   NUPA_Categories: Data Analysis - Event Generation and Simulation
   QIS_Categories: Simulation of Quantum Systems - Quantum Sampling
-  QIS_Methods: Tensor Networks
+  QIS_Methods: Tensor Networks; Quantum Walks
 
 - ID: 2064292
   Paper_Type: Whitepaper
@@ -1129,6 +1133,7 @@
 - ID: 2121169
   NUPA_Categories: Data Analysis - Event Generation and Simulation
   QIS_Categories: Simulation of Quantum Systems - Quantum Sampling
+  QIS_Methods: Quantum Walks
 
 - ID: 2151492
   Paper_Type: Whitepaper
@@ -1142,10 +1147,12 @@
 - ID: 1933807
   NUPA_Categories: Data Analysis - Event Generation and Simulation
   QIS_Categories: Simulation of Quantum Systems - Quantum Sampling
+  QIS_Methods: Quantum Walks
 
 - ID: 2892342
   NUPA_Categories: Data Analysis - Event Generation and Simulation; Experimental Techniques - Detector Technologies
   QIS_Categories: Quantum Search, Optimization and Estimation - Numerical Integration and Statistical Inference
+  QIS_Methods: Quantum Walks; Amplitude Estimation
 
 - ID: 2673374
   NUPA_Categories: Data Analysis - Event Generation and Simulation; Lattice Field Theories - Gauge Theories; Lattice Field Theories - Schwinger Model
@@ -1165,7 +1172,7 @@
 - ID: 2001819
   NUPA_Categories: Data Analysis - Event Generation and Simulation
   QIS_Categories: Quantum Search, Optimization and Estimation - Numerical Integration and Statistical Inference
-  QIS_Methods: Variational Quantum Algorithms (VQA)
+  QIS_Methods: Variational Quantum Algorithms (VQA); Amplitude Estimation
 
 - ID: 2089215
   NUPA_Categories: Data Analysis - Event Generation and Simulation
@@ -1190,7 +1197,7 @@
 - ID: 2820252
   Paper_Type: Review
   NUPA_Categories: Data Analysis - Event Generation and Simulation; Experimental Techniques - Detector Technologies; Data Analysis - Event Classification
-  QIS_Categories: Cross-Topic Overviews
+  QIS_Categories: Quantum Computing Methods - Simulator and System Design
 
 - ID: 2840555
   NUPA_Categories: Data Analysis - Event Generation and Simulation
@@ -1267,7 +1274,7 @@
 - ID: 1751122
   NUPA_Categories: Data Analysis - Jet Reconstruction
   QIS_Categories: Quantum Search, Optimization and Estimation - Search and Combinatorial Optimization
-  QIS_Methods: Quantum Annealing
+  QIS_Methods: Quantum Annealing; Amplitude Amplification
 
 - ID: 2153724
   NUPA_Categories: Data Analysis - Jet Reconstruction
@@ -1276,7 +1283,8 @@
 - ID: 2752456
   Paper_Type: Review
   NUPA_Categories: Data Analysis - Jet Reconstruction; Data Analysis - Event Generation and Simulation
-  QIS_Categories: Cross-Topic Overviews
+  QIS_Categories: Quantum Search, Optimization and Estimation - Search and Combinatorial Optimization
+  QIS_Methods: Amplitude Amplification; Amplitude Estimation
 
 - ID: 2893520
   NUPA_Categories: Data Analysis - Jet Reconstruction
@@ -1376,10 +1384,12 @@
 - ID: 1860508
   NUPA_Categories: Data Analysis - Track Reconstruction
   QIS_Categories: Quantum Computing Methods - Benchmarking and Resource Estimation
+  QIS_Methods: Amplitude Amplification
 
 - ID: 2717866
   NUPA_Categories: Data Analysis - Track Reconstruction
   QIS_Categories: Quantum Search, Optimization and Estimation - Search and Combinatorial Optimization
+  QIS_Methods: Amplitude Amplification
 
 - ID: 2684188
   NUPA_Categories: Data Analysis - Track Reconstruction
@@ -1393,7 +1403,7 @@
 - ID: 1832545
   Paper_Type: Review
   NUPA_Categories: Data Analysis - Track Reconstruction; Data Analysis - Event Classification
-  QIS_Categories: Cross-Topic Overviews
+  QIS_Categories: Quantum Search, Optimization and Estimation - Search and Combinatorial Optimization
 
 - ID: 1834498
   NUPA_Categories: Data Analysis - Track Reconstruction
@@ -1492,6 +1502,7 @@
 - ID: 2702829
   NUPA_Categories: Experimental Techniques - Detector Technologies
   QIS_Categories: Quantum Computing Methods - Error Control
+  QIS_Methods: Noise Mitigation
 
 - ID: 1724800
   Paper_Type: Whitepaper
@@ -1562,6 +1573,7 @@
 - ID: 2836984
   NUPA_Categories: Field Theory - Cosmological Backgrounds
   QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics
+  QIS_Methods: Noise Mitigation
 
 - ID: 3152384
   NUPA_Categories: Field Theory - Cosmological Backgrounds
@@ -1581,7 +1593,7 @@
 - ID: 1765494
   NUPA_Categories: Field Theory - Effective Field Theories
   QIS_Categories: Simulation of Quantum Systems - Matrix Elements and Correlation Functions; Simulation of Quantum Systems - Equilibrium Properties and Spectra
-  QIS_Methods: Variational Quantum Algorithms (VQA)
+  QIS_Methods: Variational Quantum Algorithms (VQA); Noise Mitigation
 
 - ID: 1845763
   NUPA_Categories: Field Theory - Effective Field Theories
@@ -1934,7 +1946,7 @@
 - ID: 2753868
   NUPA_Categories: Lattice Field Theories - Gauge Theories
   QIS_Categories: Quantum Computing Methods - State Preparation Protocols
-  QIS_Methods: Variational Quantum Algorithms (VQA)
+  QIS_Methods: Variational Quantum Algorithms (VQA); Noise Mitigation
 
 - ID: 2757972
   NUPA_Categories: Lattice Field Theories - Gauge Theories
@@ -1956,6 +1968,7 @@
 - ID: 2847530
   NUPA_Categories: Lattice Field Theories - Gauge Theories
   QIS_Categories: Quantum Computing Methods - Quantum Circuits and Subroutines; Quantum Computing Methods - Error Control
+  QIS_Methods: Noise Mitigation
 
 - ID: 2850049
   NUPA_Categories: Lattice Field Theories - Gauge Theories
@@ -1974,6 +1987,7 @@
 - ID: 2931439
   NUPA_Categories: Lattice Field Theories - Gauge Theories
   QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics
+  QIS_Methods: Noise Mitigation
 
 - ID: 2954838
   NUPA_Categories: Lattice Field Theories - Gauge Theories
@@ -1988,7 +2002,7 @@
 - ID: 3098812
   NUPA_Categories: Lattice Field Theories - Gauge Theories
   QIS_Categories: Quantum Computing Methods - Simulator and System Design
-  QIS_Methods: Analog Quantum Simulation; Tensor Networks
+  QIS_Methods: Analog Quantum Simulation; Tensor Networks; Noise Mitigation
 
 - ID: 3142476
   NUPA_Categories: Lattice Field Theories - Gauge Theories
@@ -2101,24 +2115,28 @@
 - ID: 2957684
   Paper_Type: Review
   NUPA_Categories: Lattice Field Theories - Gauge Theories
-  QIS_Categories: Cross-Topic Overviews
+  QIS_Categories: Simulation of Quantum Systems - Equilibrium Properties and Spectra
   QIS_Methods: Tensor Networks
 
 - ID: 1988127
   NUPA_Categories: Lattice Field Theories - Gauge Theories
   QIS_Categories: Quantum Computing Methods - Error Control
+  QIS_Methods: Quantum Error Correction
 
 - ID: 2626033
   NUPA_Categories: Lattice Field Theories - Gauge Theories
   QIS_Categories: Quantum Computing Methods - Error Control
+  QIS_Methods: Quantum Error Correction
 
 - ID: 2762067
   NUPA_Categories: Lattice Field Theories - Gauge Theories
   QIS_Categories: Quantum Computing Methods - Error Control
+  QIS_Methods: Quantum Error Correction
 
 - ID: 2858246
   NUPA_Categories: Lattice Field Theories - Gauge Theories
   QIS_Categories: Quantum Computing Methods - Error Control
+  QIS_Methods: Noise Mitigation
 
 - ID: 694221
   NUPA_Categories: Lattice Field Theories - Gauge Theories
@@ -2163,6 +2181,7 @@
 - ID: 2656563
   NUPA_Categories: Lattice Field Theories - Gauge Theories
   QIS_Categories: Quantum Computing Methods - Error Control; Simulation of Quantum Systems - Equilibrium Properties and Spectra
+  QIS_Methods: Noise Mitigation
 
 - ID: 2803471
   NUPA_Categories: Lattice Field Theories - Gauge Theories
@@ -2283,7 +2302,7 @@
 
 - ID: 2850186
   NUPA_Categories: Lattice Field Theories - Gauge Theories
-  QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics; Quantum Computing Methods - Representations and Encodings
+  QIS_Categories: Quantum Computing Methods - Representations and Encodings; Simulation of Quantum Systems - Real-Time Dynamics
 
 - ID: 2983512
   NUPA_Categories: Lattice Field Theories - Gauge Theories
@@ -2364,6 +2383,7 @@
 - ID: 1917079
   NUPA_Categories: Lattice Field Theories - Scalar and Fermion Theories; Lattice Field Theories - Gauge Theories
   QIS_Categories: Quantum Computing Methods - Error Control
+  QIS_Methods: Quantum Error Correction
 
 - ID: 945972
   NUPA_Categories: Lattice Field Theories - Scalar and Fermion Theories
@@ -2380,6 +2400,7 @@
 - ID: 2177490
   NUPA_Categories: Lattice Field Theories - Scalar and Fermion Theories
   QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics
+  QIS_Methods: Noise Mitigation
 
 - ID: 2809322
   NUPA_Categories: Lattice Field Theories - Scalar and Fermion Theories
@@ -2439,6 +2460,7 @@
 - ID: 1997826
   NUPA_Categories: Lattice Field Theories - Schwinger Model; Lattice Field Theories - Gauge Theories
   QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics; Quantum Computing Methods - Benchmarking and Resource Estimation
+  QIS_Methods: Noise Mitigation
 
 - ID: 2831853
   NUPA_Categories: Lattice Field Theories - Schwinger Model
@@ -2502,12 +2524,12 @@
 - ID: 2686627
   NUPA_Categories: Lattice Field Theories - Schwinger Model; Lattice Field Theories - Gauge Theories
   QIS_Categories: Quantum Computing Methods - State Preparation Protocols
-  QIS_Methods: Variational Quantum Algorithms (VQA); Tensor Networks
+  QIS_Methods: Variational Quantum Algorithms (VQA); Tensor Networks; Noise Mitigation
 
 - ID: 2747172
   NUPA_Categories: Lattice Field Theories - Schwinger Model; Lattice Field Theories - Gauge Theories
   QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics
-  QIS_Methods: Variational Quantum Algorithms (VQA); Tensor Networks
+  QIS_Methods: Variational Quantum Algorithms (VQA); Tensor Networks; Noise Mitigation
 
 - ID: 2808167
   NUPA_Categories: Lattice Field Theories - Schwinger Model
@@ -2562,10 +2584,12 @@
 - ID: 1805462
   NUPA_Categories: Lattice Field Theories - Schwinger Model
   QIS_Categories: Quantum Computing Methods - Error Control
+  QIS_Methods: Noise Mitigation
 
 - ID: 2871162
   NUPA_Categories: Lattice Field Theories - Schwinger Model
   QIS_Categories: Quantum Computing Methods - Error Control
+  QIS_Methods: Noise Mitigation
 
 - ID: 2779997
   NUPA_Categories: Lattice Field Theories - Schwinger Model
@@ -2664,6 +2688,7 @@
 - ID: 1848445
   NUPA_Categories: Neutrino Physics - Collective Flavor Dynamics
   QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics
+  QIS_Methods: Noise Mitigation
 
 - ID: 1856576
   NUPA_Categories: Neutrino Physics - Collective Flavor Dynamics
@@ -2688,6 +2713,7 @@
 - ID: 2896308
   NUPA_Categories: Neutrino Physics - Collective Flavor Dynamics
   QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics
+  QIS_Methods: Noise Mitigation
 
 - ID: 2960970
   NUPA_Categories: Neutrino Physics - Collective Flavor Dynamics
@@ -3320,6 +3346,7 @@
 - ID: 1960204
   NUPA_Categories: Nuclear Many-Body Physics - Nuclear Reactions and Response
   QIS_Categories: Simulation of Quantum Systems - Matrix Elements and Correlation Functions
+  QIS_Methods: Noise Mitigation
 
 - ID: 2165975
   NUPA_Categories: Nuclear Many-Body Physics - Nuclear Reactions and Response
@@ -3340,6 +3367,7 @@
 - ID: 2750978
   NUPA_Categories: Nuclear Many-Body Physics - Nuclear Reactions and Response
   QIS_Categories: Quantum Computing Methods - Error Control
+  QIS_Methods: Noise Mitigation
 
 - ID: 2753138
   NUPA_Categories: Nuclear Many-Body Physics - Nuclear Reactions and Response
@@ -3479,7 +3507,7 @@
 - ID: 1828963
   NUPA_Categories: Nuclear Many-Body Physics - Nuclear Structure
   QIS_Categories: Simulation of Quantum Systems - Equilibrium Properties and Spectra
-  QIS_Methods: Variational Quantum Algorithms (VQA)
+  QIS_Methods: Variational Quantum Algorithms (VQA); Noise Mitigation
 
 - ID: 1942116
   NUPA_Categories: Nuclear Many-Body Physics - Nuclear Structure
@@ -3489,7 +3517,7 @@
 - ID: 2044795
   NUPA_Categories: Nuclear Many-Body Physics - Nuclear Structure
   QIS_Categories: Simulation of Quantum Systems - Equilibrium Properties and Spectra
-  QIS_Methods: Variational Quantum Algorithms (VQA)
+  QIS_Methods: Variational Quantum Algorithms (VQA); Noise Mitigation
 
 - ID: 2044813
   NUPA_Categories: Nuclear Many-Body Physics - Nuclear Structure
@@ -3499,7 +3527,7 @@
 - ID: 2075440
   NUPA_Categories: Nuclear Many-Body Physics - Nuclear Structure
   QIS_Categories: Simulation of Quantum Systems - Equilibrium Properties and Spectra
-  QIS_Methods: Variational Quantum Algorithms (VQA)
+  QIS_Methods: Variational Quantum Algorithms (VQA); Noise Mitigation
 
 - ID: 2087104
   NUPA_Categories: Nuclear Many-Body Physics - Nuclear Structure
@@ -3547,17 +3575,17 @@
 - ID: 2968937
   NUPA_Categories: Nuclear Many-Body Physics - Nuclear Structure
   QIS_Categories: Simulation of Quantum Systems - Equilibrium Properties and Spectra
-  QIS_Methods: Variational Quantum Algorithms (VQA)
+  QIS_Methods: Variational Quantum Algorithms (VQA); Noise Mitigation
 
 - ID: 2973345
   NUPA_Categories: Nuclear Many-Body Physics - Nuclear Structure
   QIS_Categories: Simulation of Quantum Systems - Equilibrium Properties and Spectra
-  QIS_Methods: Variational Quantum Algorithms (VQA)
+  QIS_Methods: Variational Quantum Algorithms (VQA); Noise Mitigation
 
 - ID: 3033949
   NUPA_Categories: Nuclear Many-Body Physics - Nuclear Structure
   QIS_Categories: Quantum Computing Methods - Representations and Encodings
-  QIS_Methods: Variational Quantum Algorithms (VQA)
+  QIS_Methods: Variational Quantum Algorithms (VQA); Noise Mitigation
 
 - ID: 3130748
   NUPA_Categories: Nuclear Many-Body Physics - Nuclear Structure
@@ -3572,7 +3600,7 @@
 - ID: 3162363
   NUPA_Categories: Nuclear Many-Body Physics - Nuclear Structure
   QIS_Categories: Quantum Computing Methods - Benchmarking and Resource Estimation
-  QIS_Methods: Variational Quantum Algorithms (VQA)
+  QIS_Methods: Variational Quantum Algorithms (VQA); Noise Mitigation
 
 - ID: 3186373
   NUPA_Categories: Nuclear Many-Body Physics - Nuclear Structure
@@ -4270,6 +4298,7 @@
 - ID: 1821937
   NUPA_Categories: Quantum Chromodynamics - Heavy-Ion Collisions and Quark-Gluon Plasma; Quantum Chromodynamics - Jets and Hadronization
   QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics
+  QIS_Methods: Noise Mitigation
 
 - ID: 1857844
   NUPA_Categories: Quantum Chromodynamics - Heavy-Ion Collisions and Quark-Gluon Plasma; Quantum Chromodynamics - Jets and Hadronization

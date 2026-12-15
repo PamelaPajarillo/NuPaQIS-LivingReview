@@ -37,18 +37,20 @@ list_subcategories_to_md(OUTPUT_FILE_MAIN, categories_nupa, descrip_nupa, "NUPA"
 OUTPUT_FILE_MAIN.write("##  $\\textbf{\color{#9BC53D}{Quantum Information Science (QIS) Topics}}$\n\n")
 COMPUTING_GUIDE = (
     "For quantum computing papers, start with the goal of the calculation. "
-    "Simulation of Quantum Systems groups calculations of physical properties and dynamics. "
+    "Simulation of Quantum Systems covers calculations on quantum devices and classical calculations based on quantum information theory, such as tensor network simulations. "
     "Quantum Machine Learning covers models learned from data or feedback. "
     "Quantum Search, Optimization and Estimation groups problems such as assigning hits to tracks and evaluating integrals. "
     "Use Quantum Computing Methods when the central result is a component, a design or an assessment of performance. "
-    "Cross-Topic Overviews collects surveys that span several questions. "
-    "Five method tags mark the approach to computation and let readers follow it across topics."
+    "Reserve Cross-Topic Overviews for reviews and white papers that span multiple QIS research areas without a dominant question. "
+    "Use QIS Methods to find papers that use the same method across topics."
 )
 OUTPUT_FILE_MAIN.write(COMPUTING_GUIDE + " [Read about QIS methods](#qis-methods).\n\n")
 list_subcategories_to_md(OUTPUT_FILE_MAIN, categories_qis, descrip_qis, "QIS")
 
 OUTPUT_FILE_MAIN.write("## QIS Methods\n\n")
-OUTPUT_FILE_MAIN.write("These notes explain the five approaches to computation used as method tags in the paper lists.\n\n")
+OUTPUT_FILE_MAIN.write("The optional `QIS_Methods` field records how a paper tackles its research question. "
+                       "A paper can carry several tags, such as Quantum Walks and Amplitude Estimation. "
+                       "Only its primary categories determine its position in the heatmap.\n\n")
 for name, description in method_descriptions.items():
     OUTPUT_FILE_MAIN.write(f'<a name="{method_anchor(name)}"></a>\n\n<details>\n')
     OUTPUT_FILE_MAIN.write(f'<summary><b>{html.escape(name)}</b> <code>Expand for Description</code></summary>\n\n')
