@@ -23,7 +23,7 @@ import subprocess
 import xml.etree.ElementTree as ET
 from datetime import date, timezone, datetime
 
-from utils import get_categories, get_dataframe, get_method_descriptions
+from utils import get_categories, get_dataframe, get_method_descriptions, get_ai_text
 
 YAML_FILE = 'NUPAQIS.yaml'
 CATEGORIES_YAML = 'NUPAQIS_CATEGORIES.yaml'
@@ -276,6 +276,7 @@ def main():
         'nupa': build_categories(nupa, nupa_desc, nupa_group),
         'qis': build_categories(qis, qis_desc, qis_group),
         'qis_methods': get_method_descriptions(),
+        'ai_text': get_ai_text(CATEGORIES_YAML),
     }
 
     os.makedirs(OUT_DIR, exist_ok=True)

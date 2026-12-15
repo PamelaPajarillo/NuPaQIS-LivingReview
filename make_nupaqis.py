@@ -37,19 +37,18 @@ list_subcategories_to_md(OUTPUT_FILE_MAIN, categories_nupa, descrip_nupa, "NUPA"
 OUTPUT_FILE_MAIN.write("##  $\\textbf{\color{#9BC53D}{Quantum Information Science (QIS) Topics}}$\n\n")
 COMPUTING_GUIDE = (
     "For quantum computing papers, start with the goal of the calculation. "
-    "Quantum Simulation groups calculations of physical properties and dynamics. "
+    "Simulation of Quantum Systems groups calculations of physical properties and dynamics. "
     "Quantum Machine Learning covers models learned from data or feedback. "
     "Quantum Search, Optimization and Estimation groups problems such as assigning hits to tracks and evaluating integrals. "
     "Use Quantum Computing Methods when the central result is a component, a design or an assessment of performance. "
     "Cross-Topic Overviews collects surveys that span several questions. "
-    "Method tags let readers follow a technique across topics."
+    "Five method tags mark the approach to computation and let readers follow it across topics."
 )
 OUTPUT_FILE_MAIN.write(COMPUTING_GUIDE + " [Read about QIS methods](#qis-methods).\n\n")
 list_subcategories_to_md(OUTPUT_FILE_MAIN, categories_qis, descrip_qis, "QIS")
 
 OUTPUT_FILE_MAIN.write("## QIS Methods\n\n")
-OUTPUT_FILE_MAIN.write("These notes explain techniques used across research topics. "
-                       "Each heading matches a method tag in the paper lists.\n\n")
+OUTPUT_FILE_MAIN.write("These notes explain the five approaches to computation used as method tags in the paper lists.\n\n")
 for name, description in method_descriptions.items():
     OUTPUT_FILE_MAIN.write(f'<a name="{method_anchor(name)}"></a>\n\n<details>\n')
     OUTPUT_FILE_MAIN.write(f'<summary><b>{html.escape(name)}</b> <code>Expand for Description</code></summary>\n\n')

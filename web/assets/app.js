@@ -755,6 +755,7 @@
   function renderDescriptions() {
     var written = 0, stubs = 0, words = 0;
     var query = state.query;
+    var aiText = new Set(data.categories.ai_text || []);
 
     el.descriptions.innerHTML = '';
     el.contents.innerHTML = '';
@@ -818,6 +819,8 @@
         ]);
         if (category.status === 'stub') {
           head.appendChild(node('span', { class: 'badge badge-stub', text: 'not yet written' }));
+        } else if (aiText.has(category.name)) {
+          head.appendChild(node('span', { class: 'badge badge-ai', text: 'includes AI-written text' }));
         }
 
         var papersLink = node('a', {

@@ -764,7 +764,16 @@ def get_dataframe(yaml_file, categories_hep, categories_qis):
 def get_method_descriptions():
     """Read notes keyed by the exact tags used in QIS_Methods."""
     with open('NUPAQIS_METHODS.yaml', encoding='utf-8') as file:
-        return yaml.safe_load(file)
+        return {name: entry['Description'] for name, entry in yaml.safe_load(file).items()}
+
+
+def get_ai_text(categories_yaml):
+    """Names of the topics and methods whose description includes text written by AI."""
+    with open(categories_yaml, encoding='utf-8') as file:
+        names = [entry['Category'] for document in yaml.safe_load_all(file)
+                 for entry in document or [] if entry.get('AI_Text')]
+    with open('NUPAQIS_METHODS.yaml', encoding='utf-8') as file:
+        return names + [name for name, entry in yaml.safe_load(file).items() if entry.get('AI_Text')]
 
 
 def method_anchor(name):

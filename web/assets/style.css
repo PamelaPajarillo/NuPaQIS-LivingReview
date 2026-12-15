@@ -1040,6 +1040,7 @@ a:hover { color: var(--link-hover); }
 }
 
 .badge-stub { background: #3A3320; color: #E8D9A6; }
+.badge-ai { background: #1F3A2C; color: #B5E0C3; }
 
 .desc-todo { color: var(--ink-soft); font-style: italic; margin: 0 0 0.9rem; }
 
@@ -1576,6 +1577,7 @@ mjx-container svg { vertical-align: -0.12em; }
 }
 
 :root[data-theme="light"] .badge-stub { background: #EFE5C8; color: #6B5A25; }
+:root[data-theme="light"] .badge-ai { background: #DCEBDD; color: #2F5D3C; }
 :root[data-theme="light"] .desc > summary:hover { background: #F5F2E8; }
 :root[data-theme="light"] .topic-define { background: rgba(0, 0, 0, 0.04); }
 :root[data-theme="light"] .topic-list li { border-bottom-color: rgba(0, 0, 0, 0.05); }

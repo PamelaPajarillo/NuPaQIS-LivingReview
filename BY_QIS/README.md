@@ -3,9 +3,9 @@
 [![QIS_TO_NUPA](https://img.shields.io/badge/Link_to-Living_Review_by_Nuclear_and_Particle_Physics-5BC0EB)](/BY_NUPA#a-living-review-of-quantum-information-science-in-nuclear-and-particle-physics-organized-by-nupa-topics) 	
 [![QIS_TO_MAIN](https://img.shields.io/badge/Link_to-Living_Review_Home_-FDE74C)](/../../#readme) 
 
-For quantum computing papers, start with the goal of the calculation. Quantum Simulation groups calculations of physical properties and dynamics. Quantum Machine Learning covers models learned from data or feedback. Quantum Search, Optimization and Estimation groups problems such as assigning hits to tracks and evaluating integrals. Use Quantum Computing Methods when the central result is a component, a design or an assessment of performance. Cross-Topic Overviews collects surveys that span several questions. Method tags let readers follow a technique across topics. [Read about QIS methods](../README.md#qis-methods).
+For quantum computing papers, start with the goal of the calculation. Simulation of Quantum Systems groups calculations of physical properties and dynamics. Quantum Machine Learning covers models learned from data or feedback. Quantum Search, Optimization and Estimation groups problems such as assigning hits to tracks and evaluating integrals. Use Quantum Computing Methods when the central result is a component, a design or an assessment of performance. Cross-Topic Overviews collects surveys that span several questions. Five method tags mark the approach to computation and let readers follow it across topics. [Read about QIS methods](../README.md#qis-methods).
 
-##  $\textbf{{\color{#5BC0EB}Quantum Simulation - Equilibrium Properties and Spectra}}$
+##  $\textbf{{\color{#5BC0EB}Simulation of Quantum Systems - Equilibrium Properties and Spectra}}$
 
 ###  $\textbf{{\color{#9BC53D}Field Theory - Effective Field Theories}}$
 
@@ -56,7 +56,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1017450"> Mari Carmen Bañuls</a>, <a href="https://inspirehep.net/authors/1052612"> Krzysztof Cichy</a>, <a href="https://inspirehep.net/authors/1061696"> J. Ignacio Cirac</a>, <a href="https://inspirehep.net/authors/1004503"> Karl Jansen</a>, <a href="https://inspirehep.net/authors/1065656"> Hana Saito</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/1310.4118">arXiv:1310.4118</a>:</strong> 15 October 2013
 + <strong>Published in <a href="https://doi.org/10.22323/1.187.0332">PoS</a>:</strong> 2014
-+ <strong>Methods:</strong> Tensor Networks</details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-tensor-networks">Tensor Networks</a></details>
 
 <details>
 <summary> (2018) <b>Three-dimensional finite temperature Z$_2$ gauge theory with tensor network scheme</b> [<a href="https://arxiv.org/abs/1808.08025">arXiv</a>] [<a href="https://doi.org/10.1007/JHEP08(2019)023">DOI</a>] [<a href="https://inspirehep.net/literature/1691209">INSPIRE</a>] <code>Expand</code> </summary>
@@ -64,7 +64,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1001514"> Yoshinobu Kuramashi</a>, <a href="https://inspirehep.net/authors/1844140"> Yusuke Yoshimura</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/1808.08025">arXiv:1808.08025</a>:</strong> 24 August 2018
 + <strong>Published in <a href="https://doi.org/10.1007/JHEP08(2019)023">JHEP</a>:</strong> 05 August 2019
-+ <strong>Methods:</strong> Tensor Networks</details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-tensor-networks">Tensor Networks</a></details>
 
 <details>
 <summary> (2019) <b>Tensor Network Simulation of compact one-dimensional lattice Quantum Chromodynamics at finite density</b> [<a href="https://arxiv.org/abs/1901.04403">arXiv</a>] [<a href="https://doi.org/10.1103/PhysRevD.100.074512">DOI</a>] [<a href="https://inspirehep.net/literature/1713518">INSPIRE</a>] <code>Expand</code> </summary>
@@ -72,7 +72,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1927686"> Pietro Silvi</a>, <a href="https://inspirehep.net/authors/2593129"> Yannick Sauer</a>, <a href="https://inspirehep.net/authors/2492623"> Ferdinand Tschirsich</a>, <a href="https://inspirehep.net/authors/1953270"> Simone Montangero</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/1901.04403">arXiv:1901.04403</a>:</strong> 14 January 2019
 + <strong>Published in <a href="https://doi.org/10.1103/PhysRevD.100.074512">Phys. Rev. D 100, 074512 (2019)</a>:</strong> 29 October 2019
-+ <strong>Methods:</strong> Tensor Networks</details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-tensor-networks">Tensor Networks</a></details>
 
 <details>
 <summary> (2022) <b>Preparations for Quantum Simulations of Quantum Chromodynamics in 1+1 Dimensions: (I) Axial Gauge</b> [<a href="https://arxiv.org/abs/2207.01731">arXiv</a>] [<a href="https://doi.org/10.1103/PhysRevD.107.054512">DOI</a>] [<a href="https://inspirehep.net/literature/2106012">INSPIRE</a>] <code>Expand</code> </summary>
@@ -88,7 +88,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/2053522"> I-Chi Chen</a>, <a href="https://inspirehep.net/authors/2051427"> João C. Getelina</a>, <a href="https://inspirehep.net/authors/2268996"> Klée Pollock</a>, <a href="https://inspirehep.net/authors/1907763"> Aleksei Khindanov</a>, <a href="https://inspirehep.net/authors/1342387"> Srimoyee Sen</a>, <a href="https://inspirehep.net/authors/2033316"> Yong-Xin Yao</a>, <a href="https://inspirehep.net/authors/1233796"> Thomas Iadecola</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2407.11949">arXiv:2407.11949</a>:</strong> 16 July 2024
 + <strong>Published in <a href="https://doi.org/10.1038/s42005-025-02281-0">Commun.Phys.</a>:</strong> 26 September 2025
-+ <strong>Methods:</strong> Tensor Networks; <a href="../README.md#qis-method-variational-quantum-algorithms-vqa">Variational Quantum Algorithms (VQA)</a></details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-tensor-networks">Tensor Networks</a>; <a href="../README.md#qis-method-variational-quantum-algorithms-vqa">Variational Quantum Algorithms (VQA)</a></details>
 
 <details>
 <summary> (2021) <b>SU(2) hadrons on a quantum computer</b> [<a href="https://arxiv.org/abs/2102.08920">arXiv</a>] [<a href="https://doi.org/10.1038/s41467-021-26825-4">DOI</a>] [<a href="https://inspirehep.net/literature/1847158">INSPIRE</a>] <code>Expand</code> </summary>
@@ -112,7 +112,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1967374"> Fariha Azad</a>, <a href="https://inspirehep.net/authors/2639466"> Matteo Inajetovic</a>, <a href="https://inspirehep.net/authors/1885408"> Stefan Kühn</a>, <a href="https://inspirehep.net/authors/1965417"> Anna Pappa</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2507.19203">arXiv:2507.19203</a>:</strong> 25 July 2025
 + <strong>Published in <a href="https://doi.org/10.1103/rvrq-1scy">Phys.Rev.D</a>:</strong> 01 October 2026
-+ <strong>Methods:</strong> <a href="../README.md#qis-method-variational-quantum-algorithms-vqa">Variational Quantum Algorithms (VQA)</a>; Tensor Networks</details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-variational-quantum-algorithms-vqa">Variational Quantum Algorithms (VQA)</a>; <a href="../README.md#qis-method-tensor-networks">Tensor Networks</a></details>
 
 ###  $\textbf{{\color{#9BC53D}Lattice Field Theories - Schwinger Model}}$
 
@@ -135,7 +135,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1017450"> M.C. Bañuls</a>, <a href="https://inspirehep.net/authors/1052612"> K. Cichy</a>, <a href="https://inspirehep.net/authors/1004503"> K. Jansen</a>, <a href="https://inspirehep.net/authors/1061696"> J.I. Cirac</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/1305.3765">arXiv:1305.3765</a>:</strong> 16 May 2013
 + <strong>Published in <a href="https://doi.org/10.1007/JHEP11(2013)158">JHEP</a>:</strong> 2013
-+ <strong>Methods:</strong> Tensor Networks</details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-tensor-networks">Tensor Networks</a></details>
 
 <details>
 <summary> (2014) <b>The temperature dependence of the chiral condensate in the Schwinger model with Matrix Product States</b> [<a href="https://arxiv.org/abs/1412.0596">arXiv</a>] [<a href="https://doi.org/10.22323/1.214.0302">DOI</a>] [<a href="https://inspirehep.net/literature/1331799">INSPIRE</a>] <code>Expand</code> </summary>
@@ -143,7 +143,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1065656"> Hana Saito</a>, <a href="https://inspirehep.net/authors/1017450"> Mari Carmen Bañuls</a>, <a href="https://inspirehep.net/authors/1052612"> Krzysztof Cichy</a>, <a href="https://inspirehep.net/authors/1061696"> J. Ignacio Cirac</a>, <a href="https://inspirehep.net/authors/1004503"> Karl Jansen</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/1412.0596">arXiv:1412.0596</a>:</strong> 01 December 2014
 + <strong>Published in <a href="https://doi.org/10.22323/1.214.0302">PoS</a>:</strong> 01 December 2014
-+ <strong>Methods:</strong> Tensor Networks</details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-tensor-networks">Tensor Networks</a></details>
 
 <details>
 <summary> (2015) <b>Thermal evolution of the Schwinger model with Matrix Product Operators</b> [<a href="https://arxiv.org/abs/1505.00279">arXiv</a>] [<a href="https://doi.org/10.1103/PhysRevD.92.034519">DOI</a>] [<a href="https://inspirehep.net/literature/1366032">INSPIRE</a>] <code>Expand</code> </summary>
@@ -151,7 +151,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1017450"> M.C. Bañuls</a>, <a href="https://inspirehep.net/authors/1052612"> K. Cichy</a>, <a href="https://inspirehep.net/authors/1061696"> J.I. Cirac</a>, <a href="https://inspirehep.net/authors/1004503"> K. Jansen</a>, <a href="https://inspirehep.net/authors/1065656"> H. Saito</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/1505.00279">arXiv:1505.00279</a>:</strong> 01 May 2015
 + <strong>Published in <a href="https://doi.org/10.1103/PhysRevD.92.034519">Phys.Rev.D</a>:</strong> 28 August 2015
-+ <strong>Methods:</strong> Tensor Networks</details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-tensor-networks">Tensor Networks</a></details>
 
 <details>
 <summary> (2016) <b>Chiral condensate in the Schwinger model with Matrix Product Operators</b> [<a href="https://arxiv.org/abs/1603.05002">arXiv</a>] [<a href="https://doi.org/10.1103/PhysRevD.93.094512">DOI</a>] [<a href="https://inspirehep.net/literature/1428669">INSPIRE</a>] <code>Expand</code> </summary>
@@ -159,7 +159,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1017450"> Mari Carmen Bañuls</a>, <a href="https://inspirehep.net/authors/1052612"> Krzysztof Cichy</a>, <a href="https://inspirehep.net/authors/1004503"> Karl Jansen</a>, <a href="https://inspirehep.net/authors/1065656"> Hana Saito</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/1603.05002">arXiv:1603.05002</a>:</strong> 16 March 2016
 + <strong>Published in <a href="https://doi.org/10.1103/PhysRevD.93.094512">Phys.Rev.D</a>:</strong> 24 May 2016
-+ <strong>Methods:</strong> Tensor Networks</details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-tensor-networks">Tensor Networks</a></details>
 
 <details>
 <summary> (2016) <b>Density Induced Phase Transitions in the Schwinger Model: A Study with Matrix Product States</b> [<a href="https://arxiv.org/abs/1611.00705">arXiv</a>] [<a href="https://doi.org/10.1103/PhysRevLett.118.071601">DOI</a>] [<a href="https://inspirehep.net/literature/1495554">INSPIRE</a>] <code>Expand</code> </summary>
@@ -167,7 +167,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1017450"> Mari Carmen Bañuls</a>, <a href="https://inspirehep.net/authors/1052612"> Krzysztof Cichy</a>, <a href="https://inspirehep.net/authors/1061696"> J. Ignacio Cirac</a>, <a href="https://inspirehep.net/authors/1004503"> Karl Jansen</a>, <a href="https://inspirehep.net/authors/1885408"> Stefan Kühn</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/1611.00705">arXiv:1611.00705</a>:</strong> 02 November 2016
 + <strong>Published in <a href="https://doi.org/10.1103/PhysRevLett.118.071601">Phys.Rev.Lett.</a>:</strong> 17 February 2017
-+ <strong>Methods:</strong> Tensor Networks</details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-tensor-networks">Tensor Networks</a></details>
 
 <details>
 <summary> (2019) <b>Topological vacuum structure of the Schwinger model with matrix product states</b> [<a href="https://arxiv.org/abs/1908.00551">arXiv</a>] [<a href="https://doi.org/10.1103/PhysRevD.101.054507">DOI</a>] [<a href="https://inspirehep.net/literature/1747759">INSPIRE</a>] <code>Expand</code> </summary>
@@ -175,7 +175,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1419876"> Lena Funcke</a>, <a href="https://inspirehep.net/authors/1004503"> Karl Jansen</a>, <a href="https://inspirehep.net/authors/1885408"> Stefan Kühn</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/1908.00551">arXiv:1908.00551</a>:</strong> 01 August 2019
 + <strong>Published in <a href="https://doi.org/10.1103/PhysRevD.101.054507">Phys. Rev. D 101, 054507 (2020)</a>:</strong> 17 March 2020
-+ <strong>Methods:</strong> Tensor Networks</details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-tensor-networks">Tensor Networks</a></details>
 
 <details>
 <summary> (2023) <b>Computing the Mass Shift of Wilson and Staggered Fermions in the Lattice Schwinger Model with Matrix Product States</b> [<a href="https://arxiv.org/abs/2303.11016">arXiv</a>] [<a href="https://doi.org/10.1103/PhysRevD.108.014516">DOI</a>] [<a href="https://inspirehep.net/literature/2644172">INSPIRE</a>] <code>Expand</code> </summary>
@@ -183,7 +183,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/2513639"> Takis Angelides</a>, <a href="https://inspirehep.net/authors/1419876"> Lena Funcke</a>, <a href="https://inspirehep.net/authors/1004503"> Karl Jansen</a>, <a href="https://inspirehep.net/authors/1885408"> Stefan Kühn</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2303.11016">arXiv:2303.11016</a>:</strong> 20 March 2023
 + <strong>Published in <a href="https://doi.org/10.1103/PhysRevD.108.014516">Phys.Rev.D</a>:</strong> 01 July 2023
-+ <strong>Methods:</strong> Tensor Networks</details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-tensor-networks">Tensor Networks</a></details>
 
 <details>
 <summary> (2024) <b>DMRG study of the theta-dependent mass spectrum in the 2-flavor Schwinger model</b> [<a href="https://arxiv.org/abs/2407.11391">arXiv</a>] [<a href="https://doi.org/10.1007/JHEP09(2024)155">DOI</a>] [<a href="https://inspirehep.net/literature/2808167">INSPIRE</a>] <code>Expand</code> </summary>
@@ -191,7 +191,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1004763"> Etsuko Itou</a>, <a href="https://inspirehep.net/authors/1847736"> Akira Matsumoto</a>, <a href="https://inspirehep.net/authors/1256853"> Yuya Tanizaki</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2407.11391">arXiv:2407.11391</a>:</strong> 16 July 2024
 + <strong>Published in <a href="https://doi.org/10.1007/JHEP09(2024)155">JHEP</a>:</strong> 24 September 2024
-+ <strong>Methods:</strong> Tensor Networks</details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-tensor-networks">Tensor Networks</a></details>
 
 <details>
 <summary> (2024) <b>Precision study of the massive Schwinger model near quantum criticality</b> [<a href="https://arxiv.org/abs/2412.01902">arXiv</a>] [<a href="https://doi.org/10.1103/vf7m-kzk2">DOI</a>] [<a href="https://inspirehep.net/literature/2855351">INSPIRE</a>] <code>Expand</code> </summary>
@@ -199,7 +199,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/2102694"> Erick Arguello Cruz</a>, <a href="https://inspirehep.net/authors/1069214"> Grigory Tarnopolsky</a>, <a href="https://inspirehep.net/authors/1622813"> Yuan Xin</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2412.01902">arXiv:2412.01902</a>:</strong> 02 December 2024
 + <strong>Published in <a href="https://doi.org/10.1103/vf7m-kzk2">Phys.Rev.D</a>:</strong> 01 August 2025
-+ <strong>Methods:</strong> Tensor Networks</details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-tensor-networks">Tensor Networks</a></details>
 
 <details>
 <summary> (2024) <b>Grassmann tensor renormalization group for the massive Schwinger model with a $θ$ term using staggered fermions</b> [<a href="https://arxiv.org/abs/2412.08959">arXiv</a>] [<a href="https://doi.org/10.1007/JHEP11(2025)036">DOI</a>] [<a href="https://inspirehep.net/literature/2858748">INSPIRE</a>] <code>Expand</code> </summary>
@@ -207,7 +207,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1869775"> Hayato Kanno</a>, <a href="https://inspirehep.net/authors/1794670"> Shinichiro Akiyama</a>, <a href="https://inspirehep.net/authors/2141256"> Kotaro Murakami</a>, <a href="https://inspirehep.net/authors/1886945"> Shinji Takeda</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2412.08959">arXiv:2412.08959</a>:</strong> 12 December 2024
 + <strong>Published in <a href="https://doi.org/10.1007/JHEP11(2025)036">JHEP</a>:</strong> 10 November 2025
-+ <strong>Methods:</strong> Tensor Networks</details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-tensor-networks">Tensor Networks</a></details>
 
 <details>
 <summary> (2024) <b>Digital Quantum Simulation for Spectroscopy of Schwinger Model</b> [<a href="https://arxiv.org/abs/2404.14788">arXiv</a>] [<a href="https://doi.org/10.22323/1.453.0213">DOI</a>] [<a href="https://inspirehep.net/literature/2779997">INSPIRE</a>] <code>Expand</code> </summary>
@@ -244,8 +244,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/2080106"> Ruyu Yang</a>, <a href="https://inspirehep.net/authors/1874356"> Tianren Wang</a>, <a href="https://inspirehep.net/authors/1877321"> Bing-Nan Lu</a>, <a href="https://inspirehep.net/authors/2876599"> Ying Li</a>, <a href="https://inspirehep.net/authors/1944531"> Xiaosi Xu</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2306.08885">arXiv:2306.08885</a>:</strong> 15 June 2023
-+ <strong>Published in <a href="https://doi.org/10.1103/PhysRevA.111.012620">Phys.Rev.A</a>:</strong> 21 January 2025
-+ <strong>Methods:</strong> Classical Shadows</details>
++ <strong>Published in <a href="https://doi.org/10.1103/PhysRevA.111.012620">Phys.Rev.A</a>:</strong> 21 January 2025</details>
 
 <details>
 <summary> (2020) <b>Lipkin model on a quantum computer</b> [<a href="https://arxiv.org/abs/2011.04097">arXiv</a>] [<a href="https://doi.org/10.1103/PhysRevC.104.024305">DOI</a>] [<a href="https://inspirehep.net/literature/1828963">INSPIRE</a>] <code>Expand</code> </summary>
@@ -253,14 +252,6 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1880890"> Michael J. Cervia</a>, <a href="https://inspirehep.net/authors/1017575"> A.B. Balantekin</a>, <a href="https://inspirehep.net/authors/1013063"> S.N. Coppersmith</a>, <a href="https://inspirehep.net/authors/1004263"> Calvin W. Johnson</a>, <a href="https://inspirehep.net/authors/1059991"> Peter J. Love</a>, <a href="https://inspirehep.net/authors/1365388"> C. Poole</a>, <a href="https://inspirehep.net/authors/1880891"> K. Robbins</a>, <a href="https://inspirehep.net/authors/1880892"> M. Saffman</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2011.04097">arXiv:2011.04097</a>:</strong> 08 November 2020
 + <strong>Published in <a href="https://doi.org/10.1103/PhysRevC.104.024305">Phys. Rev. C 104, 024305 (2021)</a>:</strong> 03 August 2021
-+ <strong>Methods:</strong> <a href="../README.md#qis-method-variational-quantum-algorithms-vqa">Variational Quantum Algorithms (VQA)</a>; Noise Mitigation</details>
-
-<details>
-<summary> (2021) <b>Variational approaches to constructing the many-body nuclear ground state for quantum computing</b> [<a href="https://arxiv.org/abs/2110.06098">arXiv</a>] [<a href="https://doi.org/10.1103/PhysRevC.105.064308">DOI</a>] [<a href="https://inspirehep.net/literature/1942116">INSPIRE</a>] <code>Expand</code> </summary>
-
-+ <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1027452"> I. Stetcu</a>, <a href="https://inspirehep.net/authors/1648701"> A. Baroni</a>, <a href="https://inspirehep.net/authors/1014478"> J. Carlson</a>
-+ <strong>Posted on <a href="https://arxiv.org/abs/2110.06098">arXiv:2110.06098</a>:</strong> 12 October 2021
-+ <strong>Published in <a href="https://doi.org/10.1103/PhysRevC.105.064308">Phys. Rev. C 105, 064308 (2022)</a>:</strong> 21 June 2022
 + <strong>Methods:</strong> <a href="../README.md#qis-method-variational-quantum-algorithms-vqa">Variational Quantum Algorithms (VQA)</a></details>
 
 <details>
@@ -269,7 +260,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/2044799"> Manqoba Q. Hlatshwayo</a>, <a href="https://inspirehep.net/authors/1029289"> Yinu Zhang</a>, <a href="https://inspirehep.net/authors/1942545"> Herlik Wibowo</a>, <a href="https://inspirehep.net/authors/2021603"> Ryan LaRose</a>, <a href="https://inspirehep.net/authors/1001309"> Denis Lacroix</a>, <a href="https://inspirehep.net/authors/1026578"> Elena Litvinova</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2203.01478">arXiv:2203.01478</a>:</strong> 02 March 2022
 + <strong>Published in <a href="https://doi.org/10.1103/PhysRevC.106.024319">Phys.Rev.C</a>:</strong> 18 August 2022
-+ <strong>Methods:</strong> <a href="../README.md#qis-method-variational-quantum-algorithms-vqa">Variational Quantum Algorithms (VQA)</a>; Noise Mitigation</details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-variational-quantum-algorithms-vqa">Variational Quantum Algorithms (VQA)</a></details>
 
 <details>
 <summary> (2022) <b>Quantum computing of the $^6$Li nucleus via ordered unitary coupled cluster</b> [<a href="https://arxiv.org/abs/2205.00864">arXiv</a>] [<a href="https://doi.org/10.1103/PhysRevC.106.034325">DOI</a>] [<a href="https://inspirehep.net/literature/2075440">INSPIRE</a>] <code>Expand</code> </summary>
@@ -277,7 +268,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/2049082"> Oriel Kiss</a>, <a href="https://inspirehep.net/authors/1990556"> Michele Grossi</a>, <a href="https://inspirehep.net/authors/1965128"> Pavel Lougovski</a>, <a href="https://inspirehep.net/authors/2944795"> Federico Sanchez</a>, <a href="https://inspirehep.net/authors/1028732"> Sofia Vallecorsa</a>, <a href="https://inspirehep.net/authors/994303"> Thomas Papenbrock</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2205.00864">arXiv:2205.00864</a>:</strong> 02 May 2022
 + <strong>Published in <a href="https://doi.org/10.1103/PhysRevC.106.034325">Phys. Rev. C 106, 034325 (2022)</a>:</strong> 29 September 2022
-+ <strong>Methods:</strong> <a href="../README.md#qis-method-variational-quantum-algorithms-vqa">Variational Quantum Algorithms (VQA)</a>; Noise Mitigation</details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-variational-quantum-algorithms-vqa">Variational Quantum Algorithms (VQA)</a></details>
 
 <details>
 <summary> (2022) <b>QCSH: a Full Quantum Computer Nuclear Shell-Model Package</b> [<a href="https://arxiv.org/abs/2205.12087">arXiv</a>] [<a href="https://doi.org/10.1007/s11433-022-2044-5">DOI</a>] [<a href="https://inspirehep.net/literature/2087104">INSPIRE</a>] <code>Expand</code> </summary>
@@ -398,7 +389,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1511966"> Cameron V. Cogburn</a>, <a href="https://inspirehep.net/authors/1728369"> Sebastian Grieninger</a>, <a href="https://inspirehep.net/authors/1003098"> Dmitri E. Kharzeev</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2606.02574">arXiv:2606.02574</a>:</strong> 01 June 2026
-+ <strong>Methods:</strong> <a href="../README.md#qis-method-variational-quantum-algorithms-vqa">Variational Quantum Algorithms (VQA)</a>; Tensor Networks</details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-variational-quantum-algorithms-vqa">Variational Quantum Algorithms (VQA)</a>; <a href="../README.md#qis-method-tensor-networks">Tensor Networks</a></details>
 
 ###  $\textbf{{\color{#9BC53D}Crosslists}}$
 
@@ -418,7 +409,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1019350"> Karel Van Acoleyen</a>, <a href="https://inspirehep.net/authors/2352935"> Boye Buyens</a>, <a href="https://inspirehep.net/authors/1069574"> Jutho Haegeman</a>, <a href="https://inspirehep.net/authors/1069179"> Frank Verstraete</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/1411.0020">arXiv:1411.0020</a>:</strong> 31 October 2014
 + <strong>Published in <a href="https://doi.org/10.22323/1.214.0308">PoS</a>:</strong> 31 October 2014
-+ <strong>Methods:</strong> Tensor Networks</details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-tensor-networks">Tensor Networks</a></details>
 
 
 
@@ -428,7 +419,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1017450"> Mari Carmen Bañuls</a>, <a href="https://inspirehep.net/authors/1052612"> Krzysztof Cichy</a>, <a href="https://inspirehep.net/authors/1061696"> J. Ignacio Cirac</a>, <a href="https://inspirehep.net/authors/1004503"> Karl Jansen</a>, <a href="https://inspirehep.net/authors/1885408"> Stefan Kühn</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/1707.06434">arXiv:1707.06434</a>:</strong> 20 July 2017
 + <strong>Published in <a href="https://doi.org/10.1103/PhysRevX.7.041046">Phys.Rev.X</a>:</strong> 28 November 2017
-+ <strong>Methods:</strong> Tensor Networks</details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-tensor-networks">Tensor Networks</a></details>
 
 
 
@@ -437,8 +428,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/2849426"> Clement Charles</a>, <a href="https://inspirehep.net/authors/1645022"> Erik J. Gustafson</a>, <a href="https://inspirehep.net/authors/2426532"> Elizabeth Hardt</a>, <a href="https://inspirehep.net/authors/1645058"> Florian Herren</a>, <a href="https://inspirehep.net/authors/2960469"> Norman Hogan</a>, <a href="https://inspirehep.net/authors/1239062"> Henry Lamm</a>, <a href="https://inspirehep.net/authors/2656564"> Sara Starecheski</a>, <a href="https://inspirehep.net/authors/1021054"> Ruth S. Van de Water</a>, <a href="https://inspirehep.net/authors/1501833"> Michael L. Wagman</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2305.02361">arXiv:2305.02361</a>:</strong> 03 May 2023
-+ <strong>Published in <a href="https://doi.org/10.1103/PhysRevE.109.015307">Phys.Rev.E</a>:</strong> 26 January 2024
-+ <strong>Methods:</strong> Noise Mitigation</details>
++ <strong>Published in <a href="https://doi.org/10.1103/PhysRevE.109.015307">Phys.Rev.E</a>:</strong> 26 January 2024</details>
 
 
 
@@ -448,7 +438,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1621952"> Nouman Butt</a>, <a href="https://inspirehep.net/authors/1014253"> Simon Catterall</a>, <a href="https://inspirehep.net/authors/997658"> Yannick Meurice</a>, <a href="https://inspirehep.net/authors/1952125"> Ryo Sakai</a>, <a href="https://inspirehep.net/authors/1277630"> Judah Unmuth-Yockey</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/1911.01285">arXiv:1911.01285</a>:</strong> 20 November 2019
 + <strong>Published in <a href="https://doi.org/10.1103/PhysRevD.101.094509">Phys.Rev.D</a>:</strong> 27 May 2020
-+ <strong>Methods:</strong> Tensor Networks</details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-tensor-networks">Tensor Networks</a></details>
 
 
 
@@ -461,7 +451,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 
 
 
-##  $\textbf{{\color{#5BC0EB}Quantum Simulation - Real-Time Dynamics}}$
+##  $\textbf{{\color{#5BC0EB}Simulation of Quantum Systems - Real-Time Dynamics}}$
 
 ###  $\textbf{{\color{#9BC53D}Data Analysis - Jet Reconstruction}}$
 
@@ -487,7 +477,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1009902"> Uwe R. Fischer</a>, <a href="https://inspirehep.net/authors/1905302"> Ralf Schutzhold</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/cond-mat/0406470">arXiv:cond-mat/0406470</a>:</strong> June 2004
 + <strong>Published in <a href="https://doi.org/10.1103/PhysRevA.70.063615">Phys.Rev.A</a>:</strong> 2004
-+ <strong>Methods:</strong> Analog Quantum Simulation</details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-analog-quantum-simulation">Analog Quantum Simulation</a></details>
 
 <details>
 <summary> (2024) <b>Stirring the false vacuum via interacting quantized bubbles on a 5564-qubit quantum annealer</b> [<a href="https://arxiv.org/abs/2406.14718">arXiv</a>] [<a href="https://doi.org/10.1038/s41567-024-02765-w">DOI</a>] [<a href="https://inspirehep.net/literature/2801254">INSPIRE</a>] <code>Expand</code> </summary>
@@ -502,7 +492,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/2801256"> Gregor Humar</a>, <a href="https://inspirehep.net/authors/1989514"> Jean-Yves Desaules</a>, <a href="https://inspirehep.net/authors/2160043"> Luka Pavešić</a>, <a href="https://inspirehep.net/authors/2064076"> Marko Ljubotina</a>, <a href="https://inspirehep.net/authors/1885823"> Zlatko Papić</a>, <a href="https://inspirehep.net/authors/2004514"> Kristel Michielsen</a>, <a href="https://inspirehep.net/authors/2046530"> Jaka Vodeb</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2606.25889">arXiv:2606.25889</a>:</strong> 24 June 2026
-+ <strong>Methods:</strong> <a href="../README.md#qis-method-quantum-annealing">Quantum Annealing</a>; Tensor Networks</details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-quantum-annealing">Quantum Annealing</a>; <a href="../README.md#qis-method-tensor-networks">Tensor Networks</a></details>
 
 <details>
 <summary> (2020) <b>On Quantum Simulation Of Cosmic Inflation</b> [<a href="https://arxiv.org/abs/2009.10921">arXiv</a>] [<a href="https://doi.org/10.1103/PhysRevD.104.086013">DOI</a>] [<a href="https://inspirehep.net/literature/1818700">INSPIRE</a>] <code>Expand</code> </summary>
@@ -516,8 +506,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/2920616"> Marco Díaz Maceda</a>, <a href="https://inspirehep.net/authors/1971765"> Carlos Sabín</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2410.02412">arXiv:2410.02412</a>:</strong> 03 October 2024
-+ <strong>Published in <a href="https://doi.org/10.1038/s41598-025-87015-6">Sci.Rep.</a>:</strong> 28 January 2025
-+ <strong>Methods:</strong> Noise Mitigation</details>
++ <strong>Published in <a href="https://doi.org/10.1038/s41598-025-87015-6">Sci.Rep.</a>:</strong> 28 January 2025</details>
 
 <details>
 <summary> (2026) <b>Time-resolved digital quantum simulation of cosmological particle creation in a de Sitter-radiation transition</b> [<a href="https://arxiv.org/abs/2605.04099">arXiv</a>] [<a href="https://doi.org/10.1103/467g-1dk1">DOI</a>] [<a href="https://inspirehep.net/literature/3152384">INSPIRE</a>] <code>Expand</code> </summary>
@@ -555,15 +544,14 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1019047"> Steven Abel</a>, <a href="https://inspirehep.net/authors/1045921"> Michael Spannowsky</a>, <a href="https://inspirehep.net/authors/1821879"> Simon Williams</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2506.17388">arXiv:2506.17388</a>:</strong> 20 June 2025
-+ <strong>Methods:</strong> <a href="../README.md#qis-method-continuous-variable-and-photonic-computing">Continuous-Variable and Photonic Computing</a>; Tensor Networks</details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-continuous-variable-and-photonic-computing">Continuous-Variable and Photonic Computing</a>; <a href="../README.md#qis-method-tensor-networks">Tensor Networks</a></details>
 
 <details>
 <summary> (2022) <b>Digital Quantum Simulation of Scalar Yukawa Coupling</b> [<a href="https://arxiv.org/abs/2211.02684">arXiv</a>] [<a href="https://doi.org/10.3390/quantum6030024">DOI</a>] [<a href="https://inspirehep.net/literature/2177490">INSPIRE</a>] <code>Expand</code> </summary>
 
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/2177491"> Thierry N. Kaldenbach</a>, <a href="https://inspirehep.net/authors/1799376"> Matthias Heller</a>, <a href="https://inspirehep.net/authors/1949323"> Gernot Alber</a>, <a href="https://inspirehep.net/authors/1329889"> Vladimir M. Stojanovic</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2211.02684">arXiv:2211.02684</a>:</strong> 04 November 2022
-+ <strong>Published in <a href="https://doi.org/10.3390/quantum6030024">Quantum Rep. 6, 366 (2024)</a>:</strong> 18 July 2024
-+ <strong>Methods:</strong> Noise Mitigation</details>
++ <strong>Published in <a href="https://doi.org/10.3390/quantum6030024">Quantum Rep. 6, 366 (2024)</a>:</strong> 18 July 2024</details>
 
 <details>
 <summary> (2020) <b>Quantum Simulation of Field Theories Without State Preparation</b> [<a href="https://arxiv.org/abs/2001.11490">arXiv</a>] [<a href="https://inspirehep.net/literature/1777907">INSPIRE</a>] <code>Expand</code><br> </summary>
@@ -607,7 +595,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1044285"> Wei-Yong Zhang</a>, <a href="https://inspirehep.net/authors/1502996"> Ying Liu</a>, <a href="https://inspirehep.net/authors/1279288"> Yanting Cheng</a>, <a href="https://inspirehep.net/authors/2161867"> Ming-Gen He</a>, <a href="https://inspirehep.net/authors/1929756"> Han-Yi Wang</a>, <a href="https://inspirehep.net/authors/2909853"> Tian-Yi Wang</a>, <a href="https://inspirehep.net/authors/982053"> Zi-Hang Zhu</a>, <a href="https://inspirehep.net/authors/1895088"> Guo-Xian Su</a>, <a href="https://inspirehep.net/authors/1338627"> Zhao-Yu Zhou</a>, <a href="https://inspirehep.net/authors/1899386"> Yong-Guang Zheng</a> et al.
 + <strong>Posted on <a href="https://arxiv.org/abs/2306.11794">arXiv:2306.11794</a>:</strong> 20 June 2023
 + <strong>Published in <a href="https://doi.org/10.1038/s41567-024-02702-x">Nature Phys.</a>:</strong> 20 December 2024
-+ <strong>Methods:</strong> Analog Quantum Simulation</details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-analog-quantum-simulation">Analog Quantum Simulation</a></details>
 
 <details>
 <summary> (2024) <b>Digital quantum simulation of a (1+1)D SU(2) lattice gauge theory with ion qudits</b> [<a href="https://arxiv.org/abs/2402.07987">arXiv</a>] [<a href="https://doi.org/10.1103/PRXQuantum.5.040309">DOI</a>] [<a href="https://inspirehep.net/literature/2757972">INSPIRE</a>] <code>Expand</code> </summary>
@@ -629,7 +617,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1632624"> Daniel Gonzalez-Cuadra</a>, <a href="https://inspirehep.net/authors/2470650"> Majd Hamdan</a>, <a href="https://inspirehep.net/authors/1662266"> Torsten V. Zache</a>, <a href="https://inspirehep.net/authors/1981660"> Boris Braverman</a>, <a href="https://inspirehep.net/authors/2175440"> Milan Kornjaca</a>, <a href="https://inspirehep.net/authors/999592"> Alexander Lukin</a>, <a href="https://inspirehep.net/authors/2670076"> Sergio H. Cantu</a>, <a href="https://inspirehep.net/authors/1966658"> Fangli Liu</a>, <a href="https://inspirehep.net/authors/1403486"> Sheng-Tao Wang</a>, <a href="https://inspirehep.net/authors/1882254"> Alexander Keesling</a> et al.
 + <strong>Posted on <a href="https://arxiv.org/abs/2410.16558">arXiv:2410.16558</a>:</strong> 21 October 2024
 + <strong>Published in <a href="https://doi.org/10.1038/s41586-025-09051-6">Nature</a>:</strong> 04 June 2025
-+ <strong>Methods:</strong> Analog Quantum Simulation</details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-analog-quantum-simulation">Analog Quantum Simulation</a></details>
 
 <details>
 <summary> (2024) <b>Probing false vacuum decay on a cold-atom gauge-theory quantum simulator</b> [<a href="https://arxiv.org/abs/2411.12565">arXiv</a>] [<a href="https://doi.org/10.1103/vhnm-j9bw">DOI</a>] [<a href="https://inspirehep.net/literature/2850049">INSPIRE</a>] <code>Expand</code> </summary>
@@ -637,7 +625,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/982053"> Zi-Hang Zhu</a>, <a href="https://inspirehep.net/authors/1502996"> Ying Liu</a>, <a href="https://inspirehep.net/authors/1889532"> Gianluca Lagnese</a>, <a href="https://inspirehep.net/authors/1889533"> Federica Maria Surace</a>, <a href="https://inspirehep.net/authors/1044285"> Wei-Yong Zhang</a>, <a href="https://inspirehep.net/authors/2161867"> Ming-Gen He</a>, <a href="https://inspirehep.net/authors/1877311"> Jad C. Halimeh</a>, <a href="https://inspirehep.net/authors/1272246"> Marcello Dalmonte</a>, <a href="https://inspirehep.net/authors/1912003"> Siddhardh C. Morampudi</a>, <a href="https://inspirehep.net/authors/983566"> Frank Wilczek</a> et al.
 + <strong>Posted on <a href="https://arxiv.org/abs/2411.12565">arXiv:2411.12565</a>:</strong> 19 November 2024
 + <strong>Published in <a href="https://doi.org/10.1103/vhnm-j9bw">Phys.Rev.Lett.</a>:</strong> 01 October 2026
-+ <strong>Methods:</strong> Analog Quantum Simulation</details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-analog-quantum-simulation">Analog Quantum Simulation</a></details>
 
 <details>
 <summary> (2025) <b>Statistical Localization in a Rydberg Simulator of $U(1)$ Lattice Gauge Theory</b> [<a href="https://arxiv.org/abs/2505.18143">arXiv</a>] [<a href="https://doi.org/10.1038/s41567-026-03183-w">DOI</a>] [<a href="https://inspirehep.net/literature/2924433">INSPIRE</a>] <code>Expand</code> </summary>
@@ -645,7 +633,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/2153122"> Prithvi Raj Datla</a>, <a href="https://inspirehep.net/authors/1951164"> Luheng Zhao</a>, <a href="https://inspirehep.net/authors/1882259"> Wen Wei Ho</a>, <a href="https://inspirehep.net/authors/1722450"> Natalie Klco</a>, <a href="https://inspirehep.net/authors/1951170"> Huanqian Loh</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2505.18143">arXiv:2505.18143</a>:</strong> 23 May 2025
 + <strong>Published in <a href="https://doi.org/10.1038/s41567-026-03183-w">Nature Physics (2026): 1-7</a>:</strong> 18 February 2026
-+ <strong>Methods:</strong> Analog Quantum Simulation</details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-analog-quantum-simulation">Analog Quantum Simulation</a></details>
 
 <details>
 <summary> (2025) <b>Observation of hadron scattering in a lattice gauge theory on a quantum computer</b> [<a href="https://arxiv.org/abs/2505.20387">arXiv</a>] [<a href="https://inspirehep.net/literature/2925564">INSPIRE</a>] <code>Expand</code><br> </summary>
@@ -658,8 +646,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1991921"> Ivan A. Chernyshev</a>, <a href="https://inspirehep.net/authors/1897377"> Roland C. Farrell</a>, <a href="https://inspirehep.net/authors/1789348"> Marc Illa</a>, <a href="https://inspirehep.net/authors/990160"> Martin J. Savage</a>, <a href="https://inspirehep.net/authors/1949385"> Andrii Maksymov</a>, <a href="https://inspirehep.net/authors/2755582"> Felix Tripier</a>, <a href="https://inspirehep.net/authors/1629920"> Miguel Angel Lopez-Ruiz</a>, <a href="https://inspirehep.net/authors/1871165"> Andrew Arrasmith</a>, <a href="https://inspirehep.net/authors/2708598"> Yvette de Sereville</a>, <a href="https://inspirehep.net/authors/1958981"> Aharon Brodutch</a> et al.
 + <strong>Posted on <a href="https://arxiv.org/abs/2506.05757">arXiv:2506.05757</a>:</strong> 06 June 2025
-+ <strong>Published in <a href="https://doi.org/10.1038/s41467-026-68536-8">Nature Commun.</a>:</strong> 23 January 2026
-+ <strong>Methods:</strong> Noise Mitigation</details>
++ <strong>Published in <a href="https://doi.org/10.1038/s41467-026-68536-8">Nature Commun.</a>:</strong> 23 January 2026</details>
 
 <details>
 <summary> (2025) <b>Real-Time Observation of Aharonov-Bohm Interference in a $\mathbb{Z}_2$ Lattice Gauge Theory on a Hybrid Qubit-Oscillator Quantum Computer</b> [<a href="https://arxiv.org/abs/2507.19588">arXiv</a>] [<a href="https://doi.org/10.1038/s41567-026-03400-6">DOI</a>] [<a href="https://inspirehep.net/literature/2954838">INSPIRE</a>] <code>Expand</code> </summary>
@@ -667,14 +654,14 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/2121161"> S. Saner</a>, <a href="https://inspirehep.net/authors/2121160"> O. Băzăvan</a>, <a href="https://inspirehep.net/authors/983947"> D.J. Webb</a>, <a href="https://inspirehep.net/authors/1972262"> G. Araneda</a>, <a href="https://inspirehep.net/authors/1916773"> C.J. Ballance</a>, <a href="https://inspirehep.net/authors/1972258"> R. Srinivas</a>, <a href="https://inspirehep.net/authors/1059723"> D.M. Lucas</a>, <a href="https://inspirehep.net/authors/1065355"> A. Bermúdez</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2507.19588">arXiv:2507.19588</a>:</strong> 25 July 2025
 + <strong>Published in <a href="https://doi.org/10.1038/s41567-026-03400-6">Nature Phys.</a>:</strong> 25 September 2026
-+ <strong>Methods:</strong> Analog Quantum Simulation</details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-analog-quantum-simulation">Analog Quantum Simulation</a></details>
 
 <details>
 <summary> (2025) <b>Real-time scattering and freeze-out dynamics in Rydberg-atom lattice gauge theory</b> [<a href="https://arxiv.org/abs/2508.06639">arXiv</a>] [<a href="https://inspirehep.net/literature/2958959">INSPIRE</a>] <code>Expand</code><br> </summary>
 
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/2133637"> De-Sheng Xiang</a>, <a href="https://inspirehep.net/authors/1069131"> Peng Zhou</a>, <a href="https://inspirehep.net/authors/1964092"> Chang Liu</a>, <a href="https://inspirehep.net/authors/3204214"> Hao-Xiang Liu</a>, <a href="https://inspirehep.net/authors/1943384"> Yao-Wen Zhang</a>, <a href="https://inspirehep.net/authors/2007658"> Dong Yuan</a>, <a href="https://inspirehep.net/authors/1916252"> Kuan Zhang</a>, <a href="https://inspirehep.net/authors/2062474"> Biao Xu</a>, <a href="https://inspirehep.net/authors/1272246"> Marcello Dalmonte</a>, <a href="https://inspirehep.net/authors/1908034"> Dong-Ling Deng</a> et al.
 + <strong>Posted on <a href="https://arxiv.org/abs/2508.06639">arXiv:2508.06639</a>:</strong> 08 August 2025
-+ <strong>Methods:</strong> Analog Quantum Simulation</details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-analog-quantum-simulation">Analog Quantum Simulation</a></details>
 
 <details>
 <summary> (2026) <b>Observation of glueball excitations and string breaking in a $2+1$D $\mathbb{Z}_2$ lattice gauge theory on a trapped-ion quantum computer</b> [<a href="https://arxiv.org/abs/2604.07435">arXiv</a>] [<a href="https://inspirehep.net/literature/3142476">INSPIRE</a>] <code>Expand</code><br> </summary>
@@ -694,7 +681,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/2598776"> Tyler A. Cochran</a>, <a href="https://inspirehep.net/authors/1924248"> Bernhard Jobst</a>, <a href="https://inspirehep.net/authors/1695302"> Eliott Rosenberg</a>, <a href="https://inspirehep.net/authors/1976730"> Yuri D. Lensky</a>, <a href="https://inspirehep.net/authors/2175437"> Gaurav Gyawali</a>, <a href="https://inspirehep.net/authors/2651177"> Norhan Eassa</a>, <a href="https://inspirehep.net/authors/1070507"> Melissa Will</a>, <a href="https://inspirehep.net/authors/1073904"> Murphy Yuezhen Niu</a>, <a href="https://inspirehep.net/authors/1920536"> William D. Oliver</a>, <a href="https://inspirehep.net/authors/1969292"> Aaron Szasz</a> et al.
 + <strong>Posted on <a href="https://arxiv.org/abs/2409.17142">arXiv:2409.17142</a>:</strong> 25 September 2024
 + <strong>Published in <a href="https://doi.org/10.1038/s41586-025-08999-9">Nature</a>:</strong> 04 June 2025
-+ <strong>Methods:</strong> <a href="../README.md#qis-method-variational-quantum-algorithms-vqa">Variational Quantum Algorithms (VQA)</a>; Tensor Networks</details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-variational-quantum-algorithms-vqa">Variational Quantum Algorithms (VQA)</a>; <a href="../README.md#qis-method-tensor-networks">Tensor Networks</a></details>
 
 <details>
 <summary> (2005) <b>Simulating lattice gauge theories on a quantum computer.</b> [<a href="https://arxiv.org/abs/quant-ph/0510027">arXiv</a>] [<a href="https://doi.org/10.1103/PhysRevA.73.022328">DOI</a>] [<a href="https://inspirehep.net/literature/694221">INSPIRE</a>] <code>Expand</code> </summary>
@@ -716,7 +703,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1338627"> Zhao-Yu Zhou</a>, <a href="https://inspirehep.net/authors/1895088"> Guo-Xian Su</a>, <a href="https://inspirehep.net/authors/1877311"> Jad C. Halimeh</a>, <a href="https://inspirehep.net/authors/1892214"> Robert Ott</a>, <a href="https://inspirehep.net/authors/1511807"> Hui Sun</a>, <a href="https://inspirehep.net/authors/1272244"> Philipp Hauke</a>, <a href="https://inspirehep.net/authors/1077700"> Bing Yang</a>, <a href="https://inspirehep.net/authors/1895089"> Zhen-Sheng Yuan</a>, <a href="https://inspirehep.net/authors/1016653"> Jürgen Berges</a>, <a href="https://inspirehep.net/authors/1061802"> Jian-Wei Pan</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2107.13563">arXiv:2107.13563</a>:</strong> 28 July 2021
 + <strong>Published in <a href="https://doi.org/10.1126/science.abl6277">Science 377, 311-314 (2022)</a>:</strong> 15 July 2022
-+ <strong>Methods:</strong> Analog Quantum Simulation</details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-analog-quantum-simulation">Analog Quantum Simulation</a></details>
 
 <details>
 <summary> (2025) <b>Quantum computation of hadron scattering in a lattice gauge theory</b> [<a href="https://arxiv.org/abs/2505.20408">arXiv</a>] [<a href="https://inspirehep.net/literature/2925572">INSPIRE</a>] <code>Expand</code><br> </summary>
@@ -730,7 +717,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/2770309"> Yahui Chai</a>, <a href="https://inspirehep.net/authors/2878679"> Yibin Guo</a>, <a href="https://inspirehep.net/authors/1885408"> Stefan Kühn</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2505.21240">arXiv:2505.21240</a>:</strong> 27 May 2025
 + <strong>Published in <a href="https://doi.org/10.1103/f93h-rlzy">Phys.Rev.Res.</a>:</strong> 11 September 2026
-+ <strong>Methods:</strong> Tensor Networks</details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-tensor-networks">Tensor Networks</a></details>
 
 <details>
 <summary> (2026) <b>Non-Abelian String-Breaking Dynamics on a Qudit Quantum Computer</b> [<a href="https://arxiv.org/abs/2605.05841">arXiv</a>] [<a href="https://inspirehep.net/literature/3152851">INSPIRE</a>] <code>Expand</code><br> </summary>
@@ -743,6 +730,20 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1893457"> Angus Kan</a>, <a href="https://inspirehep.net/authors/1893458"> Yunseong Nam</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2107.12769">arXiv:2107.12769</a>:</strong> 27 July 2021</details>
+
+<details>
+<summary> (2022) <b>General quantum algorithms for Hamiltonian simulation with applications to a non-Abelian lattice gauge theory</b> [<a href="https://arxiv.org/abs/2212.14030">arXiv</a>] [<a href="https://doi.org/10.22331/q-2023-12-20-1213">DOI</a>] [<a href="https://inspirehep.net/literature/2618622">INSPIRE</a>] <code>Expand</code> </summary>
+
++ <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1078382"> Zohreh Davoudi</a>, <a href="https://inspirehep.net/authors/1059168"> Alexander F. Shaw</a>, <a href="https://inspirehep.net/authors/1589984"> Jesse R. Stryker</a>
++ <strong>Posted on <a href="https://arxiv.org/abs/2212.14030">arXiv:2212.14030</a>:</strong> 28 December 2022
++ <strong>Published in <a href="https://doi.org/10.22331/q-2023-12-20-1213">Quantum 7, 1213 (2023)</a>:</strong> 20 December 2023</details>
+
+<details>
+<summary> (2024) <b>A universal framework for the quantum simulation of Yang-Mills theory</b> [<a href="https://arxiv.org/abs/2411.13161">arXiv</a>] [<a href="https://doi.org/10.1038/s42005-025-02421-6">DOI</a>] [<a href="https://inspirehep.net/literature/2850186">INSPIRE</a>] <code>Expand</code> </summary>
+
++ <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1877311"> Jad C. Halimeh</a>, <a href="https://inspirehep.net/authors/1028942"> Masanori Hanada</a>, <a href="https://inspirehep.net/authors/1042229"> Shunji Matsuura</a>, <a href="https://inspirehep.net/authors/995443"> Franco Nori</a>, <a href="https://inspirehep.net/authors/1059041"> Enrico Rinaldi</a>, <a href="https://inspirehep.net/authors/990041"> Andreas Schäfer</a>
++ <strong>Posted on <a href="https://arxiv.org/abs/2411.13161">arXiv:2411.13161</a>:</strong> 20 November 2024
++ <strong>Published in <a href="https://doi.org/10.1038/s42005-025-02421-6">Commun.Phys.</a>:</strong> 19 February 2026</details>
 
 <details>
 <summary> (2026) <b>Onset of thermalization of q-deformed SU(2) Yang-Mills theory on a trapped-ion quantum computer</b> [<a href="https://arxiv.org/abs/2601.13530">arXiv</a>] [<a href="https://doi.org/10.1103/vlpv-n8dy">DOI</a>] [<a href="https://inspirehep.net/literature/3109674">INSPIRE</a>] <code>Expand</code> </summary>
@@ -766,7 +767,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/2352935"> Boye Buyens</a>, <a href="https://inspirehep.net/authors/1069574"> Jutho Haegeman</a>, <a href="https://inspirehep.net/authors/1061742"> Florian Hebenstreit</a>, <a href="https://inspirehep.net/authors/1069179"> Frank Verstraete</a>, <a href="https://inspirehep.net/authors/1019350"> Karel Van Acoleyen</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/1612.00739">arXiv:1612.00739</a>:</strong> 02 December 2016
 + <strong>Published in <a href="https://doi.org/10.1103/PhysRevD.96.114501">Phys.Rev.D</a>:</strong> 01 December 2017
-+ <strong>Methods:</strong> Tensor Networks</details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-tensor-networks">Tensor Networks</a></details>
 
 <details>
 <summary> (2024) <b>Quantum Simulations of Hadron Dynamics in the Schwinger Model using 112 Qubits</b> [<a href="https://arxiv.org/abs/2401.08044">arXiv</a>] [<a href="https://doi.org/10.1103/PhysRevD.109.114510">DOI</a>] [<a href="https://inspirehep.net/literature/2747172">INSPIRE</a>] <code>Expand</code> </summary>
@@ -774,7 +775,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1897377"> Roland C. Farrell</a>, <a href="https://inspirehep.net/authors/1789348"> Marc Illa</a>, <a href="https://inspirehep.net/authors/1991920"> Anthony N. Ciavarella</a>, <a href="https://inspirehep.net/authors/990160"> Martin J. Savage</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2401.08044">arXiv:2401.08044</a>:</strong> 15 January 2024
 + <strong>Published in <a href="https://doi.org/10.1103/PhysRevD.109.114510">Phys.Rev.D 109 (2024) 11, 114510</a>:</strong> 01 June 2024
-+ <strong>Methods:</strong> <a href="../README.md#qis-method-variational-quantum-algorithms-vqa">Variational Quantum Algorithms (VQA)</a>; Tensor Networks</details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-variational-quantum-algorithms-vqa">Variational Quantum Algorithms (VQA)</a>; <a href="../README.md#qis-method-tensor-networks">Tensor Networks</a></details>
 
 <details>
 <summary> (2025) <b>Universality and emergent effective fluid from jets and string breaking in the massive Schwinger model using tensor networks</b> [<a href="https://arxiv.org/abs/2502.12901">arXiv</a>] [<a href="https://doi.org/10.1103/gvr2-gqys">DOI</a>] [<a href="https://inspirehep.net/literature/2890866">INSPIRE</a>] <code>Expand</code> </summary>
@@ -782,7 +783,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1004523"> Romuald A. Janik</a>, <a href="https://inspirehep.net/authors/995380"> Maciej A. Nowak</a>, <a href="https://inspirehep.net/authors/1949335"> Marek M. Rams</a>, <a href="https://inspirehep.net/authors/982428"> Ismail Zahed</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2502.12901">arXiv:2502.12901</a>:</strong> 18 February 2025
 + <strong>Published in <a href="https://doi.org/10.1103/gvr2-gqys">Phys.Rev.Lett.</a>:</strong> 20 November 2025
-+ <strong>Methods:</strong> Tensor Networks</details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-tensor-networks">Tensor Networks</a></details>
 
 <details>
 <summary> (2025) <b>Thermalization from quantum entanglement: jet simulations in the massive Schwinger model</b> [<a href="https://arxiv.org/abs/2506.14983">arXiv</a>] [<a href="https://doi.org/10.1103/sgrx-jpp9">DOI</a>] [<a href="https://inspirehep.net/literature/2936538">INSPIRE</a>] <code>Expand</code> </summary>
@@ -790,21 +791,21 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1844184"> Adrien Florio</a>, <a href="https://inspirehep.net/authors/2833774"> David Frenklakh</a>, <a href="https://inspirehep.net/authors/1728369"> Sebastian Grieninger</a>, <a href="https://inspirehep.net/authors/1003098"> Dmitri E. Kharzeev</a>, <a href="https://inspirehep.net/authors/1808365"> Andrea Palermo</a>, <a href="https://inspirehep.net/authors/1409045"> Shuzhe Shi</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2506.14983">arXiv:2506.14983</a>:</strong> 17 June 2025
 + <strong>Published in <a href="https://doi.org/10.1103/sgrx-jpp9">Phys.Rev.D</a>:</strong> 01 November 2025
-+ <strong>Methods:</strong> Tensor Networks</details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-tensor-networks">Tensor Networks</a></details>
 
 <details>
 <summary> (2025) <b>Collective motion in the massive Schwinger model via Tensor Network</b> [<a href="https://arxiv.org/abs/2509.10835">arXiv</a>] [<a href="https://inspirehep.net/literature/2969505">INSPIRE</a>] <code>Expand</code><br> </summary>
 
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/3064710"> Haiyang Shao</a>, <a href="https://inspirehep.net/authors/1899324"> Shile Chen</a>, <a href="https://inspirehep.net/authors/1409045"> Shuzhe Shi</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2509.10835">arXiv:2509.10835</a>:</strong> 13 September 2025
-+ <strong>Methods:</strong> Tensor Networks</details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-tensor-networks">Tensor Networks</a></details>
 
 <details>
 <summary> (2025) <b>Onset of Bjorken Flow in Quantum Evolution of the Massive Schwinger Model</b> [<a href="https://arxiv.org/abs/2509.10855">arXiv</a>] [<a href="https://inspirehep.net/literature/2969509">INSPIRE</a>] <code>Expand</code><br> </summary>
 
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/3064710"> Haiyang Shao</a>, <a href="https://inspirehep.net/authors/1899324"> Shile Chen</a>, <a href="https://inspirehep.net/authors/1409045"> Shuzhe Shi</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2509.10855">arXiv:2509.10855</a>:</strong> 13 September 2025
-+ <strong>Methods:</strong> Tensor Networks</details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-tensor-networks">Tensor Networks</a></details>
 
 <details>
 <summary> (2020) <b>Quantum Algorithms for Simulating the Lattice Schwinger Model</b> [<a href="https://arxiv.org/abs/2002.11146">arXiv</a>] [<a href="https://doi.org/10.22331/q-2020-08-10-306">DOI</a>] [<a href="https://inspirehep.net/literature/1782360">INSPIRE</a>] <code>Expand</code> </summary>
@@ -832,7 +833,8 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1897377"> Roland C. Farrell</a>, <a href="https://inspirehep.net/authors/1789348"> Marc Illa</a>, <a href="https://inspirehep.net/authors/990160"> Martin J. Savage</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2405.06620">arXiv:2405.06620</a>:</strong> 10 May 2024
-+ <strong>Published in <a href="https://doi.org/10.1103/PhysRevC.111.015202">Phys.Rev.C 111 (2025) 1, 015202</a>:</strong> 14 January 2025</details>
++ <strong>Published in <a href="https://doi.org/10.1103/PhysRevC.111.015202">Phys.Rev.C 111 (2025) 1, 015202</a>:</strong> 14 January 2025
++ <strong>Methods:</strong> <a href="../README.md#qis-method-variational-quantum-algorithms-vqa">Variational Quantum Algorithms (VQA)</a></details>
 
 <details>
 <summary> (2025) <b>Digital quantum simulations of scattering in quantum field theories using W states</b> [<a href="https://arxiv.org/abs/2505.03111">arXiv</a>] [<a href="https://doi.org/10.1038/s41567-026-03436-8">DOI</a>] [<a href="https://inspirehep.net/literature/2918564">INSPIRE</a>] <code>Expand</code> </summary>
@@ -840,6 +842,13 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1897377"> Roland C. Farrell</a>, <a href="https://inspirehep.net/authors/2106014"> Nikita A. Zemlevskiy</a>, <a href="https://inspirehep.net/authors/1789348"> Marc Illa</a>, <a href="https://inspirehep.net/authors/992791"> John Preskill</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2505.03111">arXiv:2505.03111</a>:</strong> 05 May 2025
 + <strong>Published in <a href="https://doi.org/10.1038/s41567-026-03436-8">Nature Phys.</a>:</strong> 11 September 2026</details>
+
+<details>
+<summary> (2024) <b>Real-time Dynamics of the Schwinger Model as an Open Quantum System with Neural Density Operators</b> [<a href="https://arxiv.org/abs/2402.06607">arXiv</a>] [<a href="https://doi.org/10.1007/JHEP06(2024)211">DOI</a>] [<a href="https://inspirehep.net/literature/2756990">INSPIRE</a>] <code>Expand</code> </summary>
+
++ <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1684459"> Joshua Lin</a>, <a href="https://inspirehep.net/authors/1886969"> Di Luo</a>, <a href="https://inspirehep.net/authors/1470862"> Xiaojun Yao</a>, <a href="https://inspirehep.net/authors/1091403"> Phiala E. Shanahan</a>
++ <strong>Posted on <a href="https://arxiv.org/abs/2402.06607">arXiv:2402.06607</a>:</strong> 09 February 2024
++ <strong>Published in <a href="https://doi.org/10.1007/JHEP06(2024)211">JHEP</a>:</strong> 28 June 2024</details>
 
 <details>
 <summary> (2018) <b>Quantum-Classical Dynamical Calculations of the Schwinger Model using Quantum Computers</b> [<a href="https://arxiv.org/abs/1803.03326">arXiv</a>] [<a href="https://doi.org/10.1103/PhysRevA.98.032331">DOI</a>] [<a href="https://inspirehep.net/literature/1659289">INSPIRE</a>] <code>Expand</code> </summary>
@@ -871,7 +880,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1880890"> Michael J. Cervia</a>, <a href="https://inspirehep.net/authors/1873686"> Pooja Siwach</a>, <a href="https://inspirehep.net/authors/1670780"> Amol V. Patwardhan</a>, <a href="https://inspirehep.net/authors/1017575"> A.B. Balantekin</a>, <a href="https://inspirehep.net/authors/1013063"> S.N. Coppersmith</a>, <a href="https://inspirehep.net/authors/1004263"> Calvin W. Johnson</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2202.01865">arXiv:2202.01865</a>:</strong> 03 February 2022
 + <strong>Published in <a href="https://doi.org/10.1103/PhysRevD.105.123025">Phys. Rev. D 105, 123025 (2022)</a>:</strong> 15 June 2022
-+ <strong>Methods:</strong> Tensor Networks</details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-tensor-networks">Tensor Networks</a></details>
 
 <details>
 <summary> (2021) <b>Simulation of Collective Neutrino Oscillations on a Quantum Computer</b> [<a href="https://arxiv.org/abs/2102.12556">arXiv</a>] [<a href="https://doi.org/10.1103/PhysRevD.104.063009">DOI</a>] [<a href="https://inspirehep.net/literature/1848445">INSPIRE</a>] <code>Expand</code> </summary>
@@ -913,8 +922,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/3186153"> Luca Spagnoli</a>, <a href="https://inspirehep.net/authors/2096576"> Noah Goss</a>, <a href="https://inspirehep.net/authors/1514679"> Alessandro Roggero</a>, <a href="https://inspirehep.net/authors/1059092"> Ermal Rrapaj</a>, <a href="https://inspirehep.net/authors/1880890"> Michael J. Cervia</a>, <a href="https://inspirehep.net/authors/1670780"> Amol V. Patwardhan</a>, <a href="https://inspirehep.net/authors/1952210"> Ravi K. Naik</a>, <a href="https://inspirehep.net/authors/1017575"> A. Baha Balantekin</a>, <a href="https://inspirehep.net/authors/2847954"> Younis</a>, <a href="https://inspirehep.net/authors/990368"> David I. Santiago</a> et al.
 + <strong>Posted on <a href="https://arxiv.org/abs/2503.00607">arXiv:2503.00607</a>:</strong> 11 May 2025
-+ <strong>Published in <a href="https://doi.org/10.1103/gjr1-lf8s">Phys.Rev.D</a>:</strong> 15 May 2025
-+ <strong>Methods:</strong> Noise Mitigation</details>
++ <strong>Published in <a href="https://doi.org/10.1103/gjr1-lf8s">Phys.Rev.D</a>:</strong> 15 May 2025</details>
 
 <details>
 <summary> (2025) <b>Quantum Simulation of Collective Neutrino Oscillations in Dense Neutrino Environment</b> [<a href="https://arxiv.org/abs/2508.11610">arXiv</a>] [<a href="https://doi.org/10.1007/s11128-026-05151-y">DOI</a>] [<a href="https://inspirehep.net/literature/2960970">INSPIRE</a>] <code>Expand</code> </summary>
@@ -948,7 +956,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/2906570"> Zoha Laraib</a>, <a href="https://inspirehep.net/authors/1699129"> Sherwood Richers</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2507.02040">arXiv:2507.02040</a>:</strong> 02 July 2025
 + <strong>Published in <a href="https://doi.org/10.1103/d6w8-7j9s">Phys. Rev. D 112, L101304 , Nov 2025</a>:</strong> 14 November 2025
-+ <strong>Methods:</strong> Tensor Networks</details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-tensor-networks">Tensor Networks</a></details>
 
 <details>
 <summary> (2025) <b>Two-beam Multiparticle Many-body simulations of Inhomogeneous FFI</b> [<a href="https://arxiv.org/abs/2511.16506">arXiv</a>] [<a href="https://doi.org/10.1103/jdzt-jhy2">DOI</a>] [<a href="https://inspirehep.net/literature/3085232">INSPIRE</a>] <code>Expand</code> </summary>
@@ -956,7 +964,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/2906570"> Zoha Laraib</a>, <a href="https://inspirehep.net/authors/1699129"> Sherwood Richers</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2511.16506">arXiv:2511.16506</a>:</strong> 20 November 2025
 + <strong>Published in <a href="https://doi.org/10.1103/jdzt-jhy2">Phys. Rev. D 112, 123045, 2025</a>:</strong> 15 December 2025
-+ <strong>Methods:</strong> Tensor Networks</details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-tensor-networks">Tensor Networks</a></details>
 
 <details>
 <summary> (2023) <b>Collective neutrino oscillations on a quantum computer with hybrid quantum-classical algorithm</b> [<a href="https://arxiv.org/abs/2308.09123">arXiv</a>] [<a href="https://doi.org/10.1103/PhysRevD.108.083039">DOI</a>] [<a href="https://inspirehep.net/literature/2689337">INSPIRE</a>] <code>Expand</code> </summary>
@@ -980,7 +988,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/2027642"> Changsuk Noh</a>, <a href="https://inspirehep.net/authors/1904249"> B.M. Rodríguez-Lara</a>, <a href="https://inspirehep.net/authors/1907852"> Dimitris G. Angelakis</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/1108.0182">arXiv:1108.0182</a>:</strong> 22 June 2012
 + <strong>Published in <a href="https://doi.org/10.1088/1367-2630/14/3/033028">New J. Phys. 14, 033028 (2012)</a>:</strong> 2012
-+ <strong>Methods:</strong> Analog Quantum Simulation</details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-analog-quantum-simulation">Analog Quantum Simulation</a></details>
 
 <details>
 <summary> (2026) <b>Quantum simulation of neutrino oscillations with bosonic encoding</b> [<a href="https://arxiv.org/abs/2606.18755">arXiv</a>] [<a href="https://inspirehep.net/literature/3169576">INSPIRE</a>] <code>Expand</code><br> </summary>
@@ -1023,7 +1031,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1698205"> Stefano Longhi</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/1712.02054">arXiv:1712.02054</a>:</strong> 06 December 2017
-+ <strong>Methods:</strong> <a href="../README.md#qis-method-continuous-variable-and-photonic-computing">Continuous-Variable and Photonic Computing</a></details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-continuous-variable-and-photonic-computing">Continuous-Variable and Photonic Computing</a>; <a href="../README.md#qis-method-analog-quantum-simulation">Analog Quantum Simulation</a></details>
 
 ###  $\textbf{{\color{#9BC53D}Nuclear Many-Body Physics - Nuclear Reactions and Response}}$
 
@@ -1035,6 +1043,12 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 + <strong>Published in <a href="https://doi.org/10.1103/PhysRevA.104.012611">Phys. Rev. A 104, 012611 (2021)</a>:</strong> 23 July 2021</details>
 
 ###  $\textbf{{\color{#9BC53D}Quantum Chromodynamics - Hadron Structure and Deep Inelastic Scattering}}$
+
+<details>
+<summary> (2025) <b>Universal framework with exponential speedup for the quantum simulation of quantum field theories including QCD</b> [<a href="https://arxiv.org/abs/2506.18966">arXiv</a>] [<a href="https://inspirehep.net/literature/2938319">INSPIRE</a>] <code>Expand</code><br> </summary>
+
++ <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1877311"> Jad C. Halimeh</a>, <a href="https://inspirehep.net/authors/1028942"> Masanori Hanada</a>, <a href="https://inspirehep.net/authors/1042229"> Shunji Matsuura</a>
++ <strong>Posted on <a href="https://arxiv.org/abs/2506.18966">arXiv:2506.18966</a>:</strong> 23 June 2025</details>
 
 <details>
 <summary> (2026) <b>Quantum Simulation of QCD in Axial Gauge</b> [<a href="https://arxiv.org/abs/2608.16783">arXiv</a>] [<a href="https://doi.org/10.1103/64qx-5xts">DOI</a>] [<a href="https://inspirehep.net/literature/3191799">INSPIRE</a>] <code>Expand</code> </summary>
@@ -1050,8 +1064,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1887674"> Wibe A. De Jong</a>, <a href="https://inspirehep.net/authors/997685"> Mekena Metcalf</a>, <a href="https://inspirehep.net/authors/1343719"> James Mulligan</a>, <a href="https://inspirehep.net/authors/1042179"> Mateusz Płoskoń</a>, <a href="https://inspirehep.net/authors/1077892"> Felix Ringer</a>, <a href="https://inspirehep.net/authors/1470862"> Xiaojun Yao</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2010.03571">arXiv:2010.03571</a>:</strong> 07 October 2020
-+ <strong>Published in <a href="https://doi.org/10.1103/PhysRevD.104.L051501">Phys. Rev. D 104, 051501 (2021)</a>:</strong> 01 September 2021
-+ <strong>Methods:</strong> Noise Mitigation</details>
++ <strong>Published in <a href="https://doi.org/10.1103/PhysRevD.104.L051501">Phys. Rev. D 104, 051501 (2021)</a>:</strong> 01 September 2021</details>
 
 <details>
 <summary> (2021) <b>A quantum strategy to compute the jet quenching parameter $\hat{q}$</b> [<a href="https://arxiv.org/abs/2104.04661">arXiv</a>] [<a href="https://doi.org/10.1140/epjc/s10052-021-09674-9">DOI</a>] [<a href="https://inspirehep.net/literature/1857844">INSPIRE</a>] <code>Expand</code> </summary>
@@ -1110,7 +1123,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1889533"> Federica M. Surace</a>, <a href="https://inspirehep.net/authors/1882277"> Paolo P. Mazza</a>, <a href="https://inspirehep.net/authors/1998186"> Giuliano Giudici</a>, <a href="https://inspirehep.net/authors/1889057"> Alessio Lerose</a>, <a href="https://inspirehep.net/authors/1032135"> Andrea Gambassi</a>, <a href="https://inspirehep.net/authors/1272246"> Marcello Dalmonte</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/1902.09551">arXiv:1902.09551</a>:</strong> 25 February 2019
 + <strong>Published in <a href="https://doi.org/10.1103/PhysRevX.10.021041">Phys. Rev. X 10, 021041 (2020)</a>:</strong> 22 May 2020
-+ <strong>Methods:</strong> Analog Quantum Simulation</details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-analog-quantum-simulation">Analog Quantum Simulation</a></details>
 
 
 
@@ -1170,7 +1183,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 
 
 
-##  $\textbf{{\color{#5BC0EB}Quantum Simulation - Matrix Elements and Correlation Functions}}$
+##  $\textbf{{\color{#5BC0EB}Simulation of Quantum Systems - Matrix Elements and Correlation Functions}}$
 
 ###  $\textbf{{\color{#9BC53D}Data Analysis - Event Generation and Simulation}}$
 
@@ -1225,7 +1238,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1939893"> Manuel Schneider</a>, <a href="https://inspirehep.net/authors/1017450"> Mari Carmen Bañuls</a>, <a href="https://inspirehep.net/authors/1052612"> Krzysztof Cichy</a>, <a href="https://inspirehep.net/authors/1000210"> C.-J. David Lin</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2409.16996">arXiv:2409.16996</a>:</strong> 25 September 2024
 + <strong>Published in <a href="https://doi.org/10.22323/1.466.0024">/10.22323/1.466.0024</a>:</strong> 05 December 2024
-+ <strong>Methods:</strong> Tensor Networks</details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-tensor-networks">Tensor Networks</a></details>
 
 <details>
 <summary> (2025) <b>Parton Distribution Functions in the Schwinger model from Tensor Network States</b> [<a href="https://arxiv.org/abs/2504.07508">arXiv</a>] [<a href="https://doi.org/10.1103/lcyh-rxf3">DOI</a>] [<a href="https://inspirehep.net/literature/2910451">INSPIRE</a>] <code>Expand</code> </summary>
@@ -1233,7 +1246,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1017450"> Mari Carmen Bañuls</a>, <a href="https://inspirehep.net/authors/1052612"> Krzysztof Cichy</a>, <a href="https://inspirehep.net/authors/1000210"> C.-J. David Lin</a>, <a href="https://inspirehep.net/authors/1939893"> Manuel Schneider</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2504.07508">arXiv:2504.07508</a>:</strong> 10 April 2025
 + <strong>Published in <a href="https://doi.org/10.1103/lcyh-rxf3">Phys. Rev. D 113, L011502 (2026)</a>:</strong> 01 January 2026
-+ <strong>Methods:</strong> Tensor Networks</details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-tensor-networks">Tensor Networks</a></details>
 
 <details>
 <summary> (2025) <b>Tensor network simulations of quasi-GPDs in the massive Schwinger model</b> [<a href="https://arxiv.org/abs/2511.17752">arXiv</a>] [<a href="https://doi.org/10.1103/sz3z-8cyx">DOI</a>] [<a href="https://inspirehep.net/literature/3085861">INSPIRE</a>] <code>Expand</code> </summary>
@@ -1241,7 +1254,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1728369"> Sebastian Grieninger</a>, <a href="https://inspirehep.net/authors/1963695"> Jake Montgomery</a>, <a href="https://inspirehep.net/authors/1077892"> Felix Ringer</a>, <a href="https://inspirehep.net/authors/982428"> Ismail Zahed</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2511.17752">arXiv:2511.17752</a>:</strong> 21 November 2025
 + <strong>Published in <a href="https://doi.org/10.1103/sz3z-8cyx">Phys.Rev.D</a>:</strong> 01 April 2026
-+ <strong>Methods:</strong> Tensor Networks</details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-tensor-networks">Tensor Networks</a></details>
 
 <details>
 <summary> (2024) <b>Probing Celestial Energy and Charge Correlations through Real-Time Quantum Simulations: Insights from the Schwinger Model</b> [<a href="https://arxiv.org/abs/2409.13816">arXiv</a>] [<a href="https://doi.org/10.1103/PhysRevD.111.L031901">DOI</a>] [<a href="https://inspirehep.net/literature/2831849">INSPIRE</a>] <code>Expand</code> </summary>
@@ -1249,7 +1262,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1939919"> João Barata</a>, <a href="https://inspirehep.net/authors/1036483"> Swagato Mukherjee</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2409.13816">arXiv:2409.13816</a>:</strong> 20 September 2024
 + <strong>Published in <a href="https://doi.org/10.1103/PhysRevD.111.L031901">Phys.Rev.D</a>:</strong> 01 February 2025
-+ <strong>Methods:</strong> Tensor Networks</details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-tensor-networks">Tensor Networks</a></details>
 
 <details>
 <summary> (2025) <b>Quantum simulation of real-time current correlators and DIS-inspired observables in the Schwinger model</b> [<a href="https://arxiv.org/abs/2512.18062">arXiv</a>] [<a href="https://doi.org/10.1007/JHEP07(2026)242">DOI</a>] [<a href="https://inspirehep.net/literature/3094672">INSPIRE</a>] <code>Expand</code> </summary>
@@ -1257,7 +1270,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1615818"> Kazuki Ikeda</a>, <a href="https://inspirehep.net/authors/1045471"> Zhong-Bo Kang</a>, <a href="https://inspirehep.net/authors/1003098"> Dmitri E. Kharzeev</a>, <a href="https://inspirehep.net/authors/2094301"> Wenyang Qian</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2512.18062">arXiv:2512.18062</a>:</strong> 19 December 2025
 + <strong>Published in <a href="https://doi.org/10.1007/JHEP07(2026)242">JHEP</a>:</strong> 27 July 2026
-+ <strong>Methods:</strong> Tensor Networks</details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-tensor-networks">Tensor Networks</a></details>
 
 ###  $\textbf{{\color{#9BC53D}Nuclear Many-Body Physics - Nuclear Structure}}$
 
@@ -1282,8 +1295,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1648701"> Alessandro Baroni</a>, <a href="https://inspirehep.net/authors/1014478"> Joseph Carlson</a>, <a href="https://inspirehep.net/authors/1007218"> Rajan Gupta</a>, <a href="https://inspirehep.net/authors/1723179"> Andy C.Y. Li</a>, <a href="https://inspirehep.net/authors/1040364"> Gabriel N. Perdue</a>, <a href="https://inspirehep.net/authors/1514679"> Alessandro Roggero</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2111.02982">arXiv:2111.02982</a>:</strong> 04 November 2021
-+ <strong>Published in <a href="https://doi.org/10.1103/PhysRevD.105.074503">Phys.Rev.D</a>:</strong> 01 April 2022
-+ <strong>Methods:</strong> Noise Mitigation</details>
++ <strong>Published in <a href="https://doi.org/10.1103/PhysRevD.105.074503">Phys.Rev.D</a>:</strong> 01 April 2022</details>
 
 <details>
 <summary> (2022) <b>A Quantum Algorithm for the Linear Response of Nuclei</b> [<a href="https://arxiv.org/abs/2210.08757">arXiv</a>] [<a href="https://doi.org/10.1007/s12648-025-03627-8">DOI</a>] [<a href="https://inspirehep.net/literature/2165975">INSPIRE</a>] <code>Expand</code> </summary>
@@ -1415,7 +1427,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 
 
 
-##  $\textbf{{\color{#5BC0EB}Quantum Simulation - Quantum Sampling}}$
+##  $\textbf{{\color{#5BC0EB}Simulation of Quantum Systems - Quantum Sampling}}$
 
 ###  $\textbf{{\color{#9BC53D}Dark Matter - Dark Photons and Hidden Sectors}}$
 
@@ -1448,15 +1460,14 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1926176"> Plato Deliyannis</a>, <a href="https://inspirehep.net/authors/1982993"> James Sud</a>, <a href="https://inspirehep.net/authors/2054720"> Diana Chamaki</a>, <a href="https://inspirehep.net/authors/2054721"> Zoë Webb-Mack</a>, <a href="https://inspirehep.net/authors/1017103"> Christian W. Bauer</a>, <a href="https://inspirehep.net/authors/1067995"> Benjamin Nachman</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2203.10018">arXiv:2203.10018</a>:</strong> 18 March 2022
 + <strong>Published in <a href="https://doi.org/10.1103/PhysRevD.106.036007">Physical Review D 106, 036007 (2022)</a>:</strong> 01 August 2022
-+ <strong>Methods:</strong> Tensor Networks; <a href="../README.md#qis-method-quantum-walks">Quantum Walks</a></details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-tensor-networks">Tensor Networks</a></details>
 
 <details>
 <summary> (2022) <b>Collider Events on a Quantum Computer</b> [<a href="https://arxiv.org/abs/2207.10694">arXiv</a>] [<a href="https://doi.org/10.1007/JHEP11(2022)035">DOI</a>] [<a href="https://inspirehep.net/literature/2121169">INSPIRE</a>] <code>Expand</code> </summary>
 
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1007181"> Gösta Gustafson</a>, <a href="https://inspirehep.net/authors/1058764"> Stefan Prestel</a>, <a href="https://inspirehep.net/authors/1045921"> Michael Spannowsky</a>, <a href="https://inspirehep.net/authors/1821879"> Simon Williams</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2207.10694">arXiv:2207.10694</a>:</strong> 21 July 2022
-+ <strong>Published in <a href="https://doi.org/10.1007/JHEP11(2022)035">JHEP</a>:</strong> 07 November 2022
-+ <strong>Methods:</strong> <a href="../README.md#qis-method-quantum-walks">Quantum Walks</a></details>
++ <strong>Published in <a href="https://doi.org/10.1007/JHEP11(2022)035">JHEP</a>:</strong> 07 November 2022</details>
 
 <details>
 <summary> (2023) <b>Quantum Parton Shower with Kinematics</b> [<a href="https://arxiv.org/abs/2310.19881">arXiv</a>] [<a href="https://doi.org/10.1103/PhysRevA.109.032432">DOI</a>] [<a href="https://inspirehep.net/literature/2715777">INSPIRE</a>] <code>Expand</code> </summary>
@@ -1470,8 +1481,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1933808"> Khadeejah Bepari</a>, <a href="https://inspirehep.net/authors/1055201"> Sarah Malik</a>, <a href="https://inspirehep.net/authors/1045921"> Michael Spannowsky</a>, <a href="https://inspirehep.net/authors/1821879"> Simon Williams</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2109.13975">arXiv:2109.13975</a>:</strong> 28 September 2021
-+ <strong>Published in <a href="https://doi.org/10.1103/PhysRevD.106.056002">Phys. Rev. D 106 (2022) 056002</a>:</strong> 01 September 2022
-+ <strong>Methods:</strong> <a href="../README.md#qis-method-quantum-walks">Quantum Walks</a></details>
++ <strong>Published in <a href="https://doi.org/10.1103/PhysRevD.106.056002">Phys. Rev. D 106 (2022) 056002</a>:</strong> 01 September 2022</details>
 
 ###  $\textbf{{\color{#9BC53D}Lattice Field Theories - Scalar and Fermion Theories}}$
 
@@ -1495,15 +1505,6 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 + <strong>Posted on <a href="https://arxiv.org/abs/1404.7115">arXiv:1404.7115</a>:</strong> 28 April 2014</details>
 
 ##  $\textbf{{\color{#5BC0EB}Quantum Machine Learning - Classification and Regression}}$
-
-###  $\textbf{{\color{#9BC53D}Data Analysis - Anomaly Detection}}$
-
-<details>
-<summary> (2023) <b>Unravelling physics beyond the standard model with classical and quantum anomaly detection</b> [<a href="https://arxiv.org/abs/2301.10787">arXiv</a>] [<a href="https://doi.org/10.1088/2632-2153/ad07f7">DOI</a>] [<a href="https://inspirehep.net/literature/2626691">INSPIRE</a>] <code>Expand</code> </summary>
-
-+ <strong>Authors:</strong> <a href="https://inspirehep.net/authors/2051482"> Julian Schuhmacher</a>, <a href="https://inspirehep.net/authors/2626692"> Laura Boggia</a>, <a href="https://inspirehep.net/authors/1918516"> Vasilis Belis</a>, <a href="https://inspirehep.net/authors/1876600"> Ema Puljak</a>, <a href="https://inspirehep.net/authors/1990556"> Michele Grossi</a>, <a href="https://inspirehep.net/authors/1021028"> Maurizio Pierini</a>, <a href="https://inspirehep.net/authors/1028732"> Sofia Vallecorsa</a>, <a href="https://inspirehep.net/authors/1963538"> Francesco Tacchino</a>, <a href="https://inspirehep.net/authors/1918763"> Panagiotis Barkoutsos</a>, <a href="https://inspirehep.net/authors/1918765"> Ivano Tavernelli</a>
-+ <strong>Posted on <a href="https://arxiv.org/abs/2301.10787">arXiv:2301.10787</a>:</strong> 25 January 2023
-+ <strong>Published in <a href="https://doi.org/10.1088/2632-2153/ad07f7">Mach.Learn.Sci.Tech.</a>:</strong> 16 November 2023</details>
 
 ###  $\textbf{{\color{#9BC53D}Data Analysis - Event Classification}}$
 
@@ -1529,6 +1530,14 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 + <strong>Posted on <a href="https://arxiv.org/abs/1908.04480">arXiv:1908.04480</a>:</strong> 13 August 2019
 + <strong>Published in <a href="https://doi.org/10.1103/PhysRevA.102.062405">Phys. Rev. A 102, 062405 (2020)</a>:</strong> 05 December 2020
 + <strong>Methods:</strong> <a href="../README.md#qis-method-quantum-annealing">Quantum Annealing</a></details>
+
+<details>
+<summary> (2020) <b>Quantum Machine Learning in High Energy Physics</b> [<a href="https://arxiv.org/abs/2005.08582">arXiv</a>] [<a href="https://doi.org/10.1088/2632-2153/abc17d">DOI</a>] [<a href="https://inspirehep.net/literature/1796743">INSPIRE</a>] <code>Expand</code> </summary>
+
++ <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1054873"> Wen Guan</a>, <a href="https://inspirehep.net/authors/1040364"> Gabriel Perdue</a>, <a href="https://inspirehep.net/authors/1902058"> Arthur Pesah</a>, <a href="https://inspirehep.net/authors/1972170"> Maria Schuld</a>, <a href="https://inspirehep.net/authors/986339"> Koji Terashi</a>, <a href="https://inspirehep.net/authors/1028732"> Sofia Vallecorsa</a>, <a href="https://inspirehep.net/authors/1023557"> Jean-Roch Vlimant</a>
++ <strong>Posted on <a href="https://arxiv.org/abs/2005.08582">arXiv:2005.08582</a>:</strong> 18 May 2020
++ <strong>Published in <a href="https://doi.org/10.1088/2632-2153/abc17d">Mach.Learn.Sci.Tech.</a>:</strong> 31 March 2021
++ <strong>Methods:</strong> <a href="../README.md#qis-method-quantum-annealing">Quantum Annealing</a>; <a href="../README.md#qis-method-variational-quantum-algorithms-vqa">Variational Quantum Algorithms (VQA)</a></details>
 
 <details>
 <summary> (2021) <b>A quantum algorithm for the classification of Supersymmetric top quark events</b> [<a href="https://arxiv.org/abs/2106.00051">arXiv</a>] [<a href="https://doi.org/10.1103/PhysRevD.104.096004">DOI</a>] [<a href="https://inspirehep.net/literature/1866420">INSPIRE</a>] <code>Expand</code> </summary>
@@ -1569,6 +1578,13 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 + <strong>Methods:</strong> <a href="../README.md#qis-method-variational-quantum-algorithms-vqa">Variational Quantum Algorithms (VQA)</a></details>
 
 <details>
+<summary> (2022) <b>Challenges and opportunities in quantum machine learning for high-energy physics</b> [<a href="https://doi.org/10.1038/s42254-022-00425-7">DOI</a>] [<a href="https://inspirehep.net/literature/2085107">INSPIRE</a>] <code>Expand</code><br> </summary>
+
++ <strong>Authors:</strong> <a href="https://inspirehep.net/authors/983117"> Sau Lan Wu</a>, <a href="https://inspirehep.net/authors/1882248"> Shinjae Yoo</a>
++ <strong>Published in <a href="https://doi.org/10.1038/s42254-022-00425-7">Nature Rev.Phys.</a>:</strong> 15 February 2022
++ <strong>Methods:</strong> <a href="../README.md#qis-method-variational-quantum-algorithms-vqa">Variational Quantum Algorithms (VQA)</a></details>
+
+<details>
 <summary> (2023) <b>Application of the Quantum Kernel Algorithm on the Particle Identification at the BESIII Experiment</b> [<a href="https://doi.org/10.1088/1742-6596/2438/1/012071">DOI</a>] [<a href="https://inspirehep.net/literature/2633485">INSPIRE</a>] <code>Expand</code><br> </summary>
 
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1325230"> Teng Li</a>, <a href="https://inspirehep.net/authors/1873016"> Zhipeng Yao</a>, <a href="https://inspirehep.net/authors/1907062"> Xingtao Huang</a>, <a href="https://inspirehep.net/authors/1066304"> Jiaheng Zou</a>, <a href="https://inspirehep.net/authors/1343940"> Tao Lin</a>, <a href="https://inspirehep.net/authors/2339315"> Weidong Li</a>
@@ -1578,19 +1594,22 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 <summary> (2024) <b>Lorentz-Equivariant Quantum Graph Neural Network for High-Energy Physics</b> [<a href="https://arxiv.org/abs/2411.01641">arXiv</a>] [<a href="https://doi.org/10.1109/TAI.2025.3554461">DOI</a>] [<a href="https://inspirehep.net/literature/2845295">INSPIRE</a>] <code>Expand</code> </summary>
 
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/2679992"> Md Abrar Jahin</a>, <a href="https://inspirehep.net/authors/2839153"> Md. Akmol Masud</a>, <a href="https://inspirehep.net/authors/2845296"> Md Wahiduzzaman Suva</a>, <a href="https://inspirehep.net/authors/2679994"> M.F. Mridha</a>, <a href="https://inspirehep.net/authors/2018540"> Nilanjan Dey</a>
-+ <strong>Posted on <a href="https://arxiv.org/abs/2411.01641">arXiv:2411.01641</a>:</strong> 03 November 2024</details>
++ <strong>Posted on <a href="https://arxiv.org/abs/2411.01641">arXiv:2411.01641</a>:</strong> 03 November 2024
++ <strong>Methods:</strong> <a href="../README.md#qis-method-variational-quantum-algorithms-vqa">Variational Quantum Algorithms (VQA)</a></details>
 
 <details>
 <summary> (2024) <b>Quantum Attention for Vision Transformers in High Energy Physics</b> [<a href="https://arxiv.org/abs/2411.13520">arXiv</a>] [<a href="https://inspirehep.net/literature/2850199">INSPIRE</a>] <code>Expand</code><br> </summary>
 
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/2099729"> Alessandro Tesi</a>, <a href="https://inspirehep.net/authors/2725034"> Gopal Ramesh Dahale</a>, <a href="https://inspirehep.net/authors/1055082"> Sergei Gleyzer</a>, <a href="https://inspirehep.net/authors/1020007"> Kyoungchul Kong</a>, <a href="https://inspirehep.net/authors/1894387"> Tom Magorsch</a>, <a href="https://inspirehep.net/authors/998430"> Konstantin T. Matchev</a>, <a href="https://inspirehep.net/authors/2182392"> Katia Matcheva</a>
-+ <strong>Posted on <a href="https://arxiv.org/abs/2411.13520">arXiv:2411.13520</a>:</strong> 20 November 2024</details>
++ <strong>Posted on <a href="https://arxiv.org/abs/2411.13520">arXiv:2411.13520</a>:</strong> 20 November 2024
++ <strong>Methods:</strong> <a href="../README.md#qis-method-variational-quantum-algorithms-vqa">Variational Quantum Algorithms (VQA)</a></details>
 
 <details>
 <summary> (2025) <b>Particle Identification at STCF DTOF Detector Based on Classical/Quantum Convolutional Neural Network</b> [<a href="https://doi.org/10.1051/epjconf/202533701190">DOI</a>] [<a href="https://inspirehep.net/literature/3065063">INSPIRE</a>] <code>Expand</code><br> </summary>
 
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1873016"> Zhipeng Yao</a>, <a href="https://inspirehep.net/authors/2119583"> Teng Li</a>, <a href="https://inspirehep.net/authors/1029219"> Xingtao Huang</a>
-+ <strong>Published in <a href="https://doi.org/10.1051/epjconf/202533701190">EPJ Web Conf.</a>:</strong> 2025</details>
++ <strong>Published in <a href="https://doi.org/10.1051/epjconf/202533701190">EPJ Web Conf.</a>:</strong> 2025
++ <strong>Methods:</strong> <a href="../README.md#qis-method-variational-quantum-algorithms-vqa">Variational Quantum Algorithms (VQA)</a></details>
 
 <details>
 <summary> (2020) <b>Event Classification with Quantum Machine Learning in High-Energy Physics</b> [<a href="https://arxiv.org/abs/2002.09935">arXiv</a>] [<a href="https://doi.org/10.1007/s41781-020-00047-7">DOI</a>] [<a href="https://inspirehep.net/literature/1781933">INSPIRE</a>] <code>Expand</code> </summary>
@@ -1700,7 +1719,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1776884"> Cenk Tüysüz</a>, <a href="https://inspirehep.net/authors/1014467"> Federico Carminati</a>, <a href="https://inspirehep.net/authors/1050516"> Bilge Demirköz</a>, <a href="https://inspirehep.net/authors/1054021"> Daniel Dobos</a>, <a href="https://inspirehep.net/authors/1965847"> Fabio Fracas</a>, <a href="https://inspirehep.net/authors/1259657"> Kristiane Novotny</a>, <a href="https://inspirehep.net/authors/1050691"> Karolos Potamianos</a>, <a href="https://inspirehep.net/authors/1028732"> Sofia Vallecorsa</a>, <a href="https://inspirehep.net/authors/1023557"> Jean-Roch Vlimant</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2007.06868">arXiv:2007.06868</a>:</strong> 14 July 2020
-+ <strong>Methods:</strong> Tensor Networks</details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-tensor-networks">Tensor Networks</a>; <a href="../README.md#qis-method-variational-quantum-algorithms-vqa">Variational Quantum Algorithms (VQA)</a></details>
 
 <details>
 <summary> (2020) <b>Performance of Particle Tracking Using a Quantum Graph Neural Network</b> [<a href="https://arxiv.org/abs/2012.01379">arXiv</a>] [<a href="https://inspirehep.net/literature/1834498">INSPIRE</a>] <code>Expand</code><br> </summary>
@@ -1720,13 +1739,15 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 <summary> (2024) <b>Improving Noisy Hybrid Quantum Graph Neural Networks for Particle Decay Tree Reconstruction</b> [<a href="https://doi.org/10.1051/epjconf/202429512004">DOI</a>] [<a href="https://inspirehep.net/literature/2785199">INSPIRE</a>] <code>Expand</code><br> </summary>
 
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1960028"> Melvin Strobl</a>, <a href="https://inspirehep.net/authors/1911814"> Eileen Kuehn</a>, <a href="https://inspirehep.net/authors/1246083"> Max Fischer</a>, <a href="https://inspirehep.net/authors/1937101"> Achim Streit</a>
-+ <strong>Published in <a href="https://doi.org/10.1051/epjconf/202429512004">EPJ Web Conf.</a>:</strong> 2024</details>
++ <strong>Published in <a href="https://doi.org/10.1051/epjconf/202429512004">EPJ Web Conf.</a>:</strong> 2024
++ <strong>Methods:</strong> <a href="../README.md#qis-method-variational-quantum-algorithms-vqa">Variational Quantum Algorithms (VQA)</a></details>
 
 <details>
 <summary> (2024) <b>Charged particle tracking with quantum graph neural networks</b> [<a href="https://doi.org/10.22323/1.476.0997">DOI</a>] [<a href="https://inspirehep.net/literature/2866934">INSPIRE</a>] <code>Expand</code><br> </summary>
 
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/2709165"> Matteo Argenton</a>, <a href="https://inspirehep.net/authors/1758547"> Laura Cappelli</a>, <a href="https://inspirehep.net/authors/2404395"> Enrico Calore</a>, <a href="https://inspirehep.net/authors/1939730"> Valentina Amitrano</a>, <a href="https://inspirehep.net/authors/1077854"> Sebastiano Fabio Schifano</a>, <a href="https://inspirehep.net/authors/1015512"> Concezio Bozzi</a>
-+ <strong>Published in <a href="https://doi.org/10.22323/1.476.0997">PoS</a>:</strong> 17 December 2024</details>
++ <strong>Published in <a href="https://doi.org/10.22323/1.476.0997">PoS</a>:</strong> 17 December 2024
++ <strong>Methods:</strong> <a href="../README.md#qis-method-variational-quantum-algorithms-vqa">Variational Quantum Algorithms (VQA)</a></details>
 
 <details>
 <summary> (2020) <b>Quantum Convolutional Neural Networks for High Energy Physics Data Analysis</b> [<a href="https://arxiv.org/abs/2012.12177">arXiv</a>] [<a href="https://doi.org/10.1103/PhysRevResearch.4.013231">DOI</a>] [<a href="https://inspirehep.net/literature/1837821">INSPIRE</a>] <code>Expand</code> </summary>
@@ -1741,6 +1762,14 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1882247"> Samuel Yen-Chi Chen</a>, <a href="https://inspirehep.net/authors/1077725"> Tzu-Chieh Wei</a>, <a href="https://inspirehep.net/authors/1312904"> Chao Zhang</a>, <a href="https://inspirehep.net/authors/1325235"> Haiwang Yu</a>, <a href="https://inspirehep.net/authors/1882248"> Shinjae Yoo</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2101.06189">arXiv:2101.06189</a>:</strong> 15 January 2021
++ <strong>Methods:</strong> <a href="../README.md#qis-method-variational-quantum-algorithms-vqa">Variational Quantum Algorithms (VQA)</a></details>
+
+<details>
+<summary> (2021) <b>Hybrid Quantum Classical Graph Neural Networks for Particle Track Reconstruction</b> [<a href="https://arxiv.org/abs/2109.12636">arXiv</a>] [<a href="https://doi.org/10.1007/s42484-021-00055-9">DOI</a>] [<a href="https://inspirehep.net/literature/1929650">INSPIRE</a>] <code>Expand</code> </summary>
+
++ <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1776884"> Cenk Tüysüz</a>, <a href="https://inspirehep.net/authors/1911704"> Carla Rieger</a>, <a href="https://inspirehep.net/authors/1259657"> Kristiane Novotny</a>, <a href="https://inspirehep.net/authors/1050516"> Bilge Demirköz</a>, <a href="https://inspirehep.net/authors/1054021"> Daniel Dobos</a>, <a href="https://inspirehep.net/authors/1050691"> Karolos Potamianos</a>, <a href="https://inspirehep.net/authors/1028732"> Sofia Vallecorsa</a>, <a href="https://inspirehep.net/authors/1023557"> Jean-Roch Vlimant</a>, <a href="https://inspirehep.net/authors/1929656"> Richard Forster</a>
++ <strong>Posted on <a href="https://arxiv.org/abs/2109.12636">arXiv:2109.12636</a>:</strong> 26 September 2021
++ <strong>Published in <a href="https://doi.org/10.1007/s42484-021-00055-9">Quantum Machine Intelligence</a>:</strong> 01 December 2021
 + <strong>Methods:</strong> <a href="../README.md#qis-method-variational-quantum-algorithms-vqa">Variational Quantum Algorithms (VQA)</a></details>
 
 ###  $\textbf{{\color{#9BC53D}Data Analysis - Jet Reconstruction}}$
@@ -1830,6 +1859,15 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 ###  $\textbf{{\color{#9BC53D}Crosslists}}$
 
 <details>
+<summary> (2023) <b>Unravelling physics beyond the standard model with classical and quantum anomaly detection</b> [<a href="https://arxiv.org/abs/2301.10787">arXiv</a>] [<a href="https://doi.org/10.1088/2632-2153/ad07f7">DOI</a>] [<a href="https://inspirehep.net/literature/2626691">INSPIRE</a>] <code>Expand</code> </summary>
+
++ <strong>Authors:</strong> <a href="https://inspirehep.net/authors/2051482"> Julian Schuhmacher</a>, <a href="https://inspirehep.net/authors/2626692"> Laura Boggia</a>, <a href="https://inspirehep.net/authors/1918516"> Vasilis Belis</a>, <a href="https://inspirehep.net/authors/1876600"> Ema Puljak</a>, <a href="https://inspirehep.net/authors/1990556"> Michele Grossi</a>, <a href="https://inspirehep.net/authors/1021028"> Maurizio Pierini</a>, <a href="https://inspirehep.net/authors/1028732"> Sofia Vallecorsa</a>, <a href="https://inspirehep.net/authors/1963538"> Francesco Tacchino</a>, <a href="https://inspirehep.net/authors/1918763"> Panagiotis Barkoutsos</a>, <a href="https://inspirehep.net/authors/1918765"> Ivano Tavernelli</a>
++ <strong>Posted on <a href="https://arxiv.org/abs/2301.10787">arXiv:2301.10787</a>:</strong> 25 January 2023
++ <strong>Published in <a href="https://doi.org/10.1088/2632-2153/ad07f7">Mach.Learn.Sci.Tech.</a>:</strong> 16 November 2023</details>
+
+
+
+<details>
 <summary> (2023) <b>Quantum machine learning in the latent space of high energy physics events</b> [<a href="https://doi.org/10.1088/1742-6596/2438/1/012115">DOI</a>] [<a href="https://inspirehep.net/literature/2633533">INSPIRE</a>] <code>Expand</code><br> </summary>
 
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/2633534"> Kinga Anna Woźniak</a>, <a href="https://inspirehep.net/authors/1918516"> Vasilis Belis</a>, <a href="https://inspirehep.net/authors/1021028"> Maurizio Pierini</a>, <a href="https://inspirehep.net/authors/1028732"> Sofia Vallecorsa</a>, <a href="https://inspirehep.net/authors/1011717"> Günther Dissertori</a>, <a href="https://inspirehep.net/authors/1918763"> Panagiotis Barkoutsos</a>, <a href="https://inspirehep.net/authors/1918765"> Ivano Tavernelli</a>
@@ -1850,6 +1888,13 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 + <strong>Methods:</strong> <a href="../README.md#qis-method-continuous-variable-and-photonic-computing">Continuous-Variable and Photonic Computing</a></details>
 
 <details>
+<summary> (2023) <b>Unravelling physics beyond the standard model with classical and quantum anomaly detection</b> [<a href="https://arxiv.org/abs/2301.10787">arXiv</a>] [<a href="https://doi.org/10.1088/2632-2153/ad07f7">DOI</a>] [<a href="https://inspirehep.net/literature/2626691">INSPIRE</a>] <code>Expand</code> </summary>
+
++ <strong>Authors:</strong> <a href="https://inspirehep.net/authors/2051482"> Julian Schuhmacher</a>, <a href="https://inspirehep.net/authors/2626692"> Laura Boggia</a>, <a href="https://inspirehep.net/authors/1918516"> Vasilis Belis</a>, <a href="https://inspirehep.net/authors/1876600"> Ema Puljak</a>, <a href="https://inspirehep.net/authors/1990556"> Michele Grossi</a>, <a href="https://inspirehep.net/authors/1021028"> Maurizio Pierini</a>, <a href="https://inspirehep.net/authors/1028732"> Sofia Vallecorsa</a>, <a href="https://inspirehep.net/authors/1963538"> Francesco Tacchino</a>, <a href="https://inspirehep.net/authors/1918763"> Panagiotis Barkoutsos</a>, <a href="https://inspirehep.net/authors/1918765"> Ivano Tavernelli</a>
++ <strong>Posted on <a href="https://arxiv.org/abs/2301.10787">arXiv:2301.10787</a>:</strong> 25 January 2023
++ <strong>Published in <a href="https://doi.org/10.1088/2632-2153/ad07f7">Mach.Learn.Sci.Tech.</a>:</strong> 16 November 2023</details>
+
+<details>
 <summary> (2023) <b>Quantum anomaly detection in the latent space of proton collision events at the LHC</b> [<a href="https://arxiv.org/abs/2301.10780">arXiv</a>] [<a href="https://doi.org/10.1038/s42005-024-01811-6">DOI</a>] [<a href="https://inspirehep.net/literature/2626710">INSPIRE</a>] <code>Expand</code> </summary>
 
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1918516"> Vasilis Belis</a>, <a href="https://inspirehep.net/authors/1697945"> Kinga Anna Woźniak</a>, <a href="https://inspirehep.net/authors/1876600"> Ema Puljak</a>, <a href="https://inspirehep.net/authors/1918763"> Panagiotis Barkoutsos</a>, <a href="https://inspirehep.net/authors/1011717"> Günther Dissertori</a>, <a href="https://inspirehep.net/authors/1990556"> Michele Grossi</a>, <a href="https://inspirehep.net/authors/1021028"> Maurizio Pierini</a>, <a href="https://inspirehep.net/authors/1904638"> Florentin Reiter</a>, <a href="https://inspirehep.net/authors/1918765"> Ivano Tavernelli</a>, <a href="https://inspirehep.net/authors/1028732"> Sofia Vallecorsa</a>
@@ -1862,7 +1907,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/2655302"> Elie Bermot</a>, <a href="https://inspirehep.net/authors/1948014"> Christa Zoufal</a>, <a href="https://inspirehep.net/authors/1990556"> Michele Grossi</a>, <a href="https://inspirehep.net/authors/2051482"> Julian Schuhmacher</a>, <a href="https://inspirehep.net/authors/1963538"> Francesco Tacchino</a>, <a href="https://inspirehep.net/authors/1028732"> Sofia Vallecorsa</a>, <a href="https://inspirehep.net/authors/1918765"> Ivano Tavernelli</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2304.14439">arXiv:2304.14439</a>:</strong> 27 April 2023
 + <strong>Published in <a href="https://doi.org/10.1109/QCE57702.2023.00045">/10.1109/QCE57702.2023.00045</a>:</strong> 17 September 2023
-+ <strong>Methods:</strong> Quantum Generative Adversarial Networks</details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-variational-quantum-algorithms-vqa">Variational Quantum Algorithms (VQA)</a></details>
 
 <details>
 <summary> (2023) <b>Machine Learning for Anomaly Detection in Particle Physics</b> [<a href="https://arxiv.org/abs/2312.14190">arXiv</a>] [<a href="https://doi.org/10.1016/j.revip.2024.100091">DOI</a>] [<a href="https://inspirehep.net/literature/2740326">INSPIRE</a>] <code>Expand</code> </summary>
@@ -1900,7 +1945,8 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1041381"> Mikel Casals</a>, <a href="https://inspirehep.net/authors/1918516"> Vasilis Belis</a>, <a href="https://inspirehep.net/authors/2072249"> Elias F. Combarro</a>, <a href="https://inspirehep.net/authors/2145407"> Eduard Alarcón</a>, <a href="https://inspirehep.net/authors/1028732"> Sofia Vallecorsa</a>, <a href="https://inspirehep.net/authors/1990556"> Michele Grossi</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2506.09862">arXiv:2506.09862</a>:</strong> 11 June 2025
-+ <strong>Published in <a href="https://doi.org/10.1088/2632-2153/adffe2">Mach.Learn.Sci.Tech.</a>:</strong> 12 September 2025</details>
++ <strong>Published in <a href="https://doi.org/10.1088/2632-2153/adffe2">Mach.Learn.Sci.Tech.</a>:</strong> 12 September 2025
++ <strong>Methods:</strong> <a href="../README.md#qis-method-variational-quantum-algorithms-vqa">Variational Quantum Algorithms (VQA)</a></details>
 
 ###  $\textbf{{\color{#9BC53D}Crosslists}}$
 
@@ -1922,7 +1968,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/2043493"> Su Yeon Chang</a>, <a href="https://inspirehep.net/authors/1028732"> Sofia Vallecorsa</a>, <a href="https://inspirehep.net/authors/2072249"> Elías F. Combarro</a>, <a href="https://inspirehep.net/authors/1014467"> Federico Carminati</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2101.11132">arXiv:2101.11132</a>:</strong> 26 January 2021
-+ <strong>Methods:</strong> <a href="../README.md#qis-method-continuous-variable-and-photonic-computing">Continuous-Variable and Photonic Computing</a>; Quantum Generative Adversarial Networks</details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-continuous-variable-and-photonic-computing">Continuous-Variable and Photonic Computing</a>; <a href="../README.md#qis-method-variational-quantum-algorithms-vqa">Variational Quantum Algorithms (VQA)</a></details>
 
 <details>
 <summary> (2021) <b>Dual-Parameterized Quantum Circuit GAN Model in High Energy Physics</b> [<a href="https://arxiv.org/abs/2103.15470">arXiv</a>] [<a href="https://doi.org/10.1051/epjconf/202125103050">DOI</a>] [<a href="https://inspirehep.net/literature/1854278">INSPIRE</a>] <code>Expand</code> </summary>
@@ -1930,7 +1976,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/2043493"> Su Yeon Chang</a>, <a href="https://inspirehep.net/authors/1987778"> Steven Herbert</a>, <a href="https://inspirehep.net/authors/1028732"> Sofia Vallecorsa</a>, <a href="https://inspirehep.net/authors/2072249"> Elías F. Combarro</a>, <a href="https://inspirehep.net/authors/1876787"> Ross Duncan</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2103.15470">arXiv:2103.15470</a>:</strong> 29 March 2021
 + <strong>Published in <a href="https://doi.org/10.1051/epjconf/202125103050">EPJ Web Conf.</a>:</strong> 2021
-+ <strong>Methods:</strong> <a href="../README.md#qis-method-variational-quantum-algorithms-vqa">Variational Quantum Algorithms (VQA)</a>; Quantum Generative Adversarial Networks</details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-variational-quantum-algorithms-vqa">Variational Quantum Algorithms (VQA)</a></details>
 
 <details>
 <summary> (2021) <b>Style-based quantum generative adversarial networks for Monte Carlo events</b> [<a href="https://arxiv.org/abs/2110.06933">arXiv</a>] [<a href="https://doi.org/10.22331/q-2022-08-17-777">DOI</a>] [<a href="https://inspirehep.net/literature/1944902">INSPIRE</a>] <code>Expand</code> </summary>
@@ -1938,7 +1984,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/2670428"> Carlos Bravo-Prieto</a>, <a href="https://inspirehep.net/authors/1071655"> Julien Baglio</a>, <a href="https://inspirehep.net/authors/1327175"> Marco Cè</a>, <a href="https://inspirehep.net/authors/1077384"> Anthony Francis</a>, <a href="https://inspirehep.net/authors/1258764"> Dorota M. Grabowska</a>, <a href="https://inspirehep.net/authors/1236285"> Stefano Carrazza</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2110.06933">arXiv:2110.06933</a>:</strong> 13 October 2021
 + <strong>Published in <a href="https://doi.org/10.22331/q-2022-08-17-777">Quantum 6, 777 (2022)</a>:</strong> 17 August 2022
-+ <strong>Methods:</strong> Quantum Generative Adversarial Networks</details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-variational-quantum-algorithms-vqa">Variational Quantum Algorithms (VQA)</a></details>
 
 <details>
 <summary> (2022) <b>Running the Dual-PQC GAN on noisy simulators and real quantum hardware</b> [<a href="https://arxiv.org/abs/2205.15003">arXiv</a>] [<a href="https://doi.org/10.1088/1742-6596/2438/1/012062">DOI</a>] [<a href="https://inspirehep.net/literature/2089215">INSPIRE</a>] <code>Expand</code> </summary>
@@ -1946,14 +1992,15 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/2043493"> Su Yeon Chang</a>, <a href="https://inspirehep.net/authors/2089216"> Edwin Agnew</a>, <a href="https://inspirehep.net/authors/2072249"> Elías F. Combarro</a>, <a href="https://inspirehep.net/authors/1990556"> Michele Grossi</a>, <a href="https://inspirehep.net/authors/1987778"> Steven Herbert</a>, <a href="https://inspirehep.net/authors/1028732"> Sofia Vallecorsa</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2205.15003">arXiv:2205.15003</a>:</strong> 30 May 2022
 + <strong>Published in <a href="https://doi.org/10.1088/1742-6596/2438/1/012062">/10.1088/1742-6596/2438/1/012062</a>:</strong> 2023
-+ <strong>Methods:</strong> Quantum Generative Adversarial Networks</details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-variational-quantum-algorithms-vqa">Variational Quantum Algorithms (VQA)</a></details>
 
 <details>
 <summary> (2023) <b>Generative Invertible Quantum Neural Networks</b> [<a href="https://arxiv.org/abs/2302.12906">arXiv</a>] [<a href="https://doi.org/10.21468/SciPostPhys.16.6.146">DOI</a>] [<a href="https://inspirehep.net/literature/2636778">INSPIRE</a>] <code>Expand</code> </summary>
 
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1924544"> Armand Rousselot</a>, <a href="https://inspirehep.net/authors/1045921"> Michael Spannowsky</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2302.12906">arXiv:2302.12906</a>:</strong> 24 February 2023
-+ <strong>Published in <a href="https://doi.org/10.21468/SciPostPhys.16.6.146">SciPost Phys. 16, 146 (2024)</a>:</strong> 04 June 2024</details>
++ <strong>Published in <a href="https://doi.org/10.21468/SciPostPhys.16.6.146">SciPost Phys. 16, 146 (2024)</a>:</strong> 04 June 2024
++ <strong>Methods:</strong> <a href="../README.md#qis-method-variational-quantum-algorithms-vqa">Variational Quantum Algorithms (VQA)</a></details>
 
 <details>
 <summary> (2023) <b>A Full Quantum Generative Adversarial Network Model for High Energy Physics Simulations</b> [<a href="https://arxiv.org/abs/2305.07284">arXiv</a>] [<a href="https://doi.org/10.1088/1742-6596/3206/1/012073">DOI</a>] [<a href="https://inspirehep.net/literature/2659249">INSPIRE</a>] <code>Expand</code> </summary>
@@ -1961,7 +2008,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1794697"> Florian Rehm</a>, <a href="https://inspirehep.net/authors/1028732"> Sofia Vallecorsa</a>, <a href="https://inspirehep.net/authors/1990556"> Michele Grossi</a>, <a href="https://inspirehep.net/authors/1015735"> Kerstin Borras</a>, <a href="https://inspirehep.net/authors/1022164"> Dirk Krücker</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2305.07284">arXiv:2305.07284</a>:</strong> 12 May 2023
 + <strong>Published in <a href="https://doi.org/10.1088/1742-6596/3206/1/012073">/10.1088/1742-6596/3206/1/012073</a>:</strong> 2026
-+ <strong>Methods:</strong> Quantum Generative Adversarial Networks</details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-variational-quantum-algorithms-vqa">Variational Quantum Algorithms (VQA)</a></details>
 
 <details>
 <summary> (2023) <b>CaloQVAE : Simulating high-energy particle-calorimeter interactions using hybrid quantum-classical generative models</b> [<a href="https://arxiv.org/abs/2312.03179">arXiv</a>] [<a href="https://doi.org/10.1140/epjc/s10052-024-13576-x">DOI</a>] [<a href="https://inspirehep.net/literature/2731366">INSPIRE</a>] <code>Expand</code> </summary>
@@ -1975,7 +2022,8 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 <summary> (2024) <b>Towards Designing Scalable Quantum-Enhanced Generative Networks for Neutrino Physics Experiments with Liquid Argon Time Projection Chambers</b> [<a href="https://arxiv.org/abs/2410.12650">arXiv</a>] [<a href="https://inspirehep.net/literature/2840555">INSPIRE</a>] <code>Expand</code><br> </summary>
 
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1309026"> Andrea Delgado</a>, <a href="https://inspirehep.net/authors/2905319"> Diego Venegas-Vargas</a>, <a href="https://inspirehep.net/authors/2840556"> Adam Huynh</a>, <a href="https://inspirehep.net/authors/2480457"> Kevon Carroll</a>
-+ <strong>Posted on <a href="https://arxiv.org/abs/2410.12650">arXiv:2410.12650</a>:</strong> 16 October 2024</details>
++ <strong>Posted on <a href="https://arxiv.org/abs/2410.12650">arXiv:2410.12650</a>:</strong> 16 October 2024
++ <strong>Methods:</strong> <a href="../README.md#qis-method-variational-quantum-algorithms-vqa">Variational Quantum Algorithms (VQA)</a></details>
 
 <details>
 <summary> (2024) <b>Conditioned quantum-assisted deep generative surrogate for particle-calorimeter interactions</b> [<a href="https://arxiv.org/abs/2410.22870">arXiv</a>] [<a href="https://doi.org/10.1038/s41534-025-01040-x">DOI</a>] [<a href="https://inspirehep.net/literature/2843890">INSPIRE</a>] <code>Expand</code> </summary>
@@ -2018,7 +2066,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/2655302"> Elie Bermot</a>, <a href="https://inspirehep.net/authors/1948014"> Christa Zoufal</a>, <a href="https://inspirehep.net/authors/1990556"> Michele Grossi</a>, <a href="https://inspirehep.net/authors/2051482"> Julian Schuhmacher</a>, <a href="https://inspirehep.net/authors/1963538"> Francesco Tacchino</a>, <a href="https://inspirehep.net/authors/1028732"> Sofia Vallecorsa</a>, <a href="https://inspirehep.net/authors/1918765"> Ivano Tavernelli</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2304.14439">arXiv:2304.14439</a>:</strong> 27 April 2023
 + <strong>Published in <a href="https://doi.org/10.1109/QCE57702.2023.00045">/10.1109/QCE57702.2023.00045</a>:</strong> 17 September 2023
-+ <strong>Methods:</strong> Quantum Generative Adversarial Networks</details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-variational-quantum-algorithms-vqa">Variational Quantum Algorithms (VQA)</a></details>
 
 
 
@@ -2032,14 +2080,14 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/2019909"> Michael Schenk</a>, <a href="https://inspirehep.net/authors/2072249"> Elías F. Combarro</a>, <a href="https://inspirehep.net/authors/1990556"> Michele Grossi</a>, <a href="https://inspirehep.net/authors/1067612"> Verena Kain</a>, <a href="https://inspirehep.net/authors/1646777"> Kevin Shing Bruce Li</a>, <a href="https://inspirehep.net/authors/2155339"> Mircea-Marian Popa</a>, <a href="https://inspirehep.net/authors/1028732"> Sofia Vallecorsa</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2209.11044">arXiv:2209.11044</a>:</strong> 22 September 2022
 + <strong>Published in <a href="https://doi.org/10.1088/2058-9565/ad261b">Quantum Sci.Technol.</a>:</strong> 21 February 2024
-+ <strong>Methods:</strong> <a href="../README.md#qis-method-quantum-annealing">Quantum Annealing</a>; Reinforcement Learning</details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-quantum-annealing">Quantum Annealing</a></details>
 
 <details>
 <summary> (2025) <b>Quantum Boltzmann Machines for Sample-Efficient Reinforcement Learning</b> [<a href="https://arxiv.org/abs/2511.04856">arXiv</a>] [<a href="https://inspirehep.net/literature/3080921">INSPIRE</a>] <code>Expand</code><br> </summary>
 
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/2054266"> Thore Gerlach</a>, <a href="https://inspirehep.net/authors/2019909"> Michael Schenk</a>, <a href="https://inspirehep.net/authors/1067612"> Verena Kain</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2511.04856">arXiv:2511.04856</a>:</strong> 06 November 2025
-+ <strong>Methods:</strong> <a href="../README.md#qis-method-quantum-annealing">Quantum Annealing</a>; Reinforcement Learning</details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-quantum-annealing">Quantum Annealing</a></details>
 
 ##  $\textbf{{\color{#5BC0EB}Quantum Search, Optimization and Estimation - Search and Combinatorial Optimization}}$
 
@@ -2049,8 +2097,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 <summary> (2021) <b>Implementation and analysis of quantum computing application to Higgs boson reconstruction at the large Hadron Collider</b> [<a href="https://doi.org/10.1038/s41598-021-01552-4">DOI</a>] [<a href="https://inspirehep.net/literature/1976537">INSPIRE</a>] <code>Expand</code><br> </summary>
 
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1976538"> Anthony Alexiades Armenakas</a>, <a href="https://inspirehep.net/authors/1017606"> Oliver K. Baker</a>
-+ <strong>Published in <a href="https://doi.org/10.1038/s41598-021-01552-4">Sci.Rep.</a>:</strong> 24 November 2021
-+ <strong>Methods:</strong> Amplitude Amplification</details>
++ <strong>Published in <a href="https://doi.org/10.1038/s41598-021-01552-4">Sci.Rep.</a>:</strong> 24 November 2021</details>
 
 ###  $\textbf{{\color{#9BC53D}Data Analysis - Event Generation and Simulation}}$
 
@@ -2059,8 +2106,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1730297"> Selomit Ramírez-Uribe</a>, <a href="https://inspirehep.net/authors/1949065"> Andrés E. Rentería-Olivo</a>, <a href="https://inspirehep.net/authors/991497"> Germán Rodrigo</a>, <a href="https://inspirehep.net/authors/1074173"> German F.R. Sborlini</a>, <a href="https://inspirehep.net/authors/1422357"> Luiz Vale Silva</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2105.08703">arXiv:2105.08703</a>:</strong> 18 May 2021
-+ <strong>Published in <a href="https://doi.org/10.1007/JHEP05(2022)100">JHEP</a>:</strong> 16 May 2022
-+ <strong>Methods:</strong> Amplitude Amplification</details>
++ <strong>Published in <a href="https://doi.org/10.1007/JHEP05(2022)100">JHEP</a>:</strong> 16 May 2022</details>
 
 ###  $\textbf{{\color{#9BC53D}Data Analysis - Track Reconstruction}}$
 
@@ -2085,7 +2131,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1997819"> Alexander Zlokapa</a>, <a href="https://inspirehep.net/authors/1936121"> Abhishek Anand</a>, <a href="https://inspirehep.net/authors/1023557"> Jean-Roch Vlimant</a>, <a href="https://inspirehep.net/authors/1054778"> Javier M. Duarte</a>, <a href="https://inspirehep.net/authors/1997820"> Joshua Job</a>, <a href="https://inspirehep.net/authors/1025066"> Daniel Lidar</a>, <a href="https://inspirehep.net/authors/987865"> Maria Spiropulu</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/1908.04475">arXiv:1908.04475</a>:</strong> 12 August 2019
 + <strong>Published in <a href="https://doi.org/10.1007/s42484-021-00054-w">Quantum Mach. Intell. 3, 27 (2021)</a>:</strong> 02 November 2021
-+ <strong>Methods:</strong> Annealing-Inspired Optimization</details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-quantum-annealing">Quantum Annealing</a></details>
 
 <details>
 <summary> (2020) <b>Particle Track Reconstruction with Quantum Algorithms</b> [<a href="https://arxiv.org/abs/2003.08126">arXiv</a>] [<a href="https://doi.org/10.1051/epjconf/202024509013">DOI</a>] [<a href="https://inspirehep.net/literature/1785920">INSPIRE</a>] <code>Expand</code> </summary>
@@ -2106,24 +2152,21 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1070916"> Hideki Okawa</a>, <a href="https://inspirehep.net/authors/1257696"> Qing-Guo Zeng</a>, <a href="https://inspirehep.net/authors/2760753"> Xian-Zhe Tao</a>, <a href="https://inspirehep.net/authors/1923667"> Man-Hong Yung</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2402.14718">arXiv:2402.14718</a>:</strong> 22 February 2024
-+ <strong>Published in <a href="https://doi.org/10.1007/s41781-024-00126-z">Comput.Softw.Big Sci.</a>:</strong> 28 August 2024
-+ <strong>Methods:</strong> Annealing-Inspired Optimization</details>
++ <strong>Published in <a href="https://doi.org/10.1007/s41781-024-00126-z">Comput.Softw.Big Sci.</a>:</strong> 28 August 2024</details>
 
 <details>
 <summary> (2023) <b>Quantum Pathways for Charged Track Finding in High-Energy Collisions</b> [<a href="https://arxiv.org/abs/2311.00766">arXiv</a>] [<a href="https://doi.org/10.3389/frai.2024.1339785">DOI</a>] [<a href="https://inspirehep.net/literature/2717866">INSPIRE</a>] <code>Expand</code> </summary>
 
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1782579"> Christopher Brown</a>, <a href="https://inspirehep.net/authors/1045921"> Michael Spannowsky</a>, <a href="https://inspirehep.net/authors/1029793"> Alexander Tapper</a>, <a href="https://inspirehep.net/authors/1821879"> Simon Williams</a>, <a href="https://inspirehep.net/authors/1904334"> Ioannis Xiotidis</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2311.00766">arXiv:2311.00766</a>:</strong> 01 November 2023
-+ <strong>Published in <a href="https://doi.org/10.3389/frai.2024.1339785">Front. Artif. Intell. 7:1339785 (2024)</a>:</strong> 07 May 2024
-+ <strong>Methods:</strong> Amplitude Amplification</details>
++ <strong>Published in <a href="https://doi.org/10.3389/frai.2024.1339785">Front. Artif. Intell. 7:1339785 (2024)</a>:</strong> 07 May 2024</details>
 
 <details>
 <summary> (2023) <b>A quantum algorithm for track reconstruction in the LHCb vertex detector</b> [<a href="https://arxiv.org/abs/2308.00619">arXiv</a>] [<a href="https://doi.org/10.1088/1748-0221/18/11/P11028">DOI</a>] [<a href="https://inspirehep.net/literature/2684188">INSPIRE</a>] <code>Expand</code> </summary>
 
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/2652930"> Davide Nicotra</a>, <a href="https://inspirehep.net/authors/1378130"> Miriam Lucio Martinez</a>, <a href="https://inspirehep.net/authors/1280633"> Jacco Andreas de Vries</a>, <a href="https://inspirehep.net/authors/997762"> Marcel Merk</a>, <a href="https://inspirehep.net/authors/2415440"> Kurt Driessens</a>, <a href="https://inspirehep.net/authors/2616120"> Ronald Leonard Westra</a>, <a href="https://inspirehep.net/authors/2054076"> Domenica Dibenedetto</a>, <a href="https://inspirehep.net/authors/1259931"> Daniel Hugo Cámpora Pérez</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2308.00619">arXiv:2308.00619</a>:</strong> 01 August 2023
-+ <strong>Published in <a href="https://doi.org/10.1088/1748-0221/18/11/P11028">JINST</a>:</strong> 29 November 2023
-+ <strong>Methods:</strong> Harrow-Hassidim-Lloyd (HHL) Algorithm</details>
++ <strong>Published in <a href="https://doi.org/10.1088/1748-0221/18/11/P11028">JINST</a>:</strong> 29 November 2023</details>
 
 <details>
 <summary> (2022) <b>Studying quantum algorithms for particle track reconstruction in the LUXE experiment</b> [<a href="https://arxiv.org/abs/2202.06874">arXiv</a>] [<a href="https://doi.org/10.1088/1742-6596/2438/1/012127">DOI</a>] [<a href="https://inspirehep.net/literature/2032051">INSPIRE</a>] <code>Expand</code> </summary>
@@ -2146,7 +2189,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1070916"> Hideki Okawa</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2310.10255">arXiv:2310.10255</a>:</strong> 16 October 2023
-+ <strong>Methods:</strong> <a href="../README.md#qis-method-variational-quantum-algorithms-vqa">Variational Quantum Algorithms (VQA)</a>; Quantum Approximate Optimization Algorithm (QAOA)</details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-variational-quantum-algorithms-vqa">Variational Quantum Algorithms (VQA)</a></details>
 
 ###  $\textbf{{\color{#9BC53D}Data Analysis - Jet Reconstruction}}$
 
@@ -2170,8 +2213,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1070916"> Hideki Okawa</a>, <a href="https://inspirehep.net/authors/2760753"> Xian-Zhe Tao</a>, <a href="https://inspirehep.net/authors/1257696"> Qing-Guo Zeng</a>, <a href="https://inspirehep.net/authors/1923667"> Man-Hong Yung</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2410.14233">arXiv:2410.14233</a>:</strong> 18 October 2024
-+ <strong>Published in <a href="https://doi.org/10.1016/j.physletb.2025.139393">Phys. Lett. B 864 (2025) 139393</a>:</strong> 13 March 2025
-+ <strong>Methods:</strong> Annealing-Inspired Optimization</details>
++ <strong>Published in <a href="https://doi.org/10.1016/j.physletb.2025.139393">Phys. Lett. B 864 (2025) 139393</a>:</strong> 13 March 2025</details>
 
 <details>
 <summary> (2019) <b>Quantum Algorithms for Jet Clustering</b> [<a href="https://arxiv.org/abs/1908.08949">arXiv</a>] [<a href="https://doi.org/10.1103/PhysRevD.101.094015">DOI</a>] [<a href="https://inspirehep.net/literature/1751122">INSPIRE</a>] <code>Expand</code> </summary>
@@ -2179,15 +2221,14 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/2273215"> Annie Y. Wei</a>, <a href="https://inspirehep.net/authors/2876978"> Preksha Naik</a>, <a href="https://inspirehep.net/authors/2071292"> Aram W. Harrow</a>, <a href="https://inspirehep.net/authors/1054400"> Jesse Thaler</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/1908.08949">arXiv:1908.08949</a>:</strong> 23 August 2019
 + <strong>Published in <a href="https://doi.org/10.1103/PhysRevD.101.094015">Phys. Rev. D 101, 094015 (2020)</a>:</strong> 15 May 2020
-+ <strong>Methods:</strong> <a href="../README.md#qis-method-quantum-annealing">Quantum Annealing</a>; Amplitude Amplification</details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-quantum-annealing">Quantum Annealing</a></details>
 
 <details>
 <summary> (2022) <b>Quantum jet clustering with LHC simulated data</b> [<a href="https://arxiv.org/abs/2209.08914">arXiv</a>] [<a href="https://doi.org/10.22323/1.414.0241">DOI</a>] [<a href="https://inspirehep.net/literature/2153724">INSPIRE</a>] <code>Expand</code> </summary>
 
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/2738014"> Jorge J. Martínez de Lejarza</a>, <a href="https://inspirehep.net/authors/1273330"> Leandro Cieri</a>, <a href="https://inspirehep.net/authors/991497"> Germán Rodrigo</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2209.08914">arXiv:2209.08914</a>:</strong> 19 September 2022
-+ <strong>Published in <a href="https://doi.org/10.22323/1.414.0241">/10.22323/1.414.0241</a>:</strong> 22 September 2022
-+ <strong>Methods:</strong> Amplitude Amplification</details>
++ <strong>Published in <a href="https://doi.org/10.22323/1.414.0241">/10.22323/1.414.0241</a>:</strong> 22 September 2022</details>
 
 <details>
 <summary> (2024) <b>A Novel Quantum Realization of Jet Clustering in High-Energy Physics Experiments</b> [<a href="https://arxiv.org/abs/2407.09056">arXiv</a>] [<a href="https://doi.org/10.1016/j.scib.2024.12.020">DOI</a>] [<a href="https://inspirehep.net/literature/2893520">INSPIRE</a>] <code>Expand</code> </summary>
@@ -2195,7 +2236,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/2133704"> Yongfeng Zhu</a>, <a href="https://inspirehep.net/authors/2703562"> Weifeng Zhuang</a>, <a href="https://inspirehep.net/authors/1808334"> Chen Qian</a>, <a href="https://inspirehep.net/authors/1908181"> Yunheng Ma</a>, <a href="https://inspirehep.net/authors/1284903"> Dong E. Liu</a>, <a href="https://inspirehep.net/authors/1054545"> Manqi Ruan</a>, <a href="https://inspirehep.net/authors/1079132"> Chen Zhou</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2407.09056">arXiv:2407.09056</a>:</strong> 12 July 2024
 + <strong>Published in <a href="https://doi.org/10.1016/j.scib.2024.12.020">Sci.Bull.</a>:</strong> 18 December 2024
-+ <strong>Methods:</strong> <a href="../README.md#qis-method-variational-quantum-algorithms-vqa">Variational Quantum Algorithms (VQA)</a>; Quantum Approximate Optimization Algorithm (QAOA)</details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-variational-quantum-algorithms-vqa">Variational Quantum Algorithms (VQA)</a></details>
 
 <details>
 <summary> (2021) <b>A Digital Quantum Algorithm for Jet Clustering in High-Energy Physics</b> [<a href="https://arxiv.org/abs/2101.05618">arXiv</a>] [<a href="https://inspirehep.net/literature/1841039">INSPIRE</a>] <code>Expand</code><br> </summary>
@@ -2208,8 +2249,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/2738014"> Jorge J. Martínez de Lejarza</a>, <a href="https://inspirehep.net/authors/1273330"> Leandro Cieri</a>, <a href="https://inspirehep.net/authors/991497"> Germán Rodrigo</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2204.06496">arXiv:2204.06496</a>:</strong> 13 April 2022
-+ <strong>Published in <a href="https://doi.org/10.1103/PhysRevD.106.036021">Physical Review D 106, 036021 (2022)</a>:</strong> 01 August 2022
-+ <strong>Methods:</strong> Amplitude Amplification</details>
++ <strong>Published in <a href="https://doi.org/10.1103/PhysRevD.106.036021">Physical Review D 106, 036021 (2022)</a>:</strong> 01 August 2022</details>
 
 ##  $\textbf{{\color{#5BC0EB}Quantum Search, Optimization and Estimation - Numerical Integration and Statistical Inference}}$
 
@@ -2231,15 +2271,14 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/2738014"> Jorge J. Martínez de Lejarza</a>, <a href="https://inspirehep.net/authors/1273330"> Leandro Cieri</a>, <a href="https://inspirehep.net/authors/1990556"> Michele Grossi</a>, <a href="https://inspirehep.net/authors/1028732"> Sofia Vallecorsa</a>, <a href="https://inspirehep.net/authors/991497"> Germán Rodrigo</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2401.03023">arXiv:2401.03023</a>:</strong> 05 January 2024
 + <strong>Published in <a href="https://doi.org/10.1103/PhysRevD.110.074031">Phys. Rev. D 110, 074031 (2024)</a>:</strong> 01 October 2024
-+ <strong>Methods:</strong> Amplitude Estimation</details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-variational-quantum-algorithms-vqa">Variational Quantum Algorithms (VQA)</a></details>
 
 <details>
 <summary> (2025) <b>Quantum walk based Monte Carlo simulation for photon interaction cross sections</b> [<a href="https://arxiv.org/abs/2502.14374">arXiv</a>] [<a href="https://doi.org/10.1103/PhysRevD.111.116001">DOI</a>] [<a href="https://inspirehep.net/literature/2892342">INSPIRE</a>] <code>Expand</code> </summary>
 
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1058969"> Euimin Lee</a>, <a href="https://inspirehep.net/authors/2801025"> Sangmin Lee</a>, <a href="https://inspirehep.net/authors/2135406"> Shiho Kim</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2502.14374">arXiv:2502.14374</a>:</strong> 20 February 2025
-+ <strong>Published in <a href="https://doi.org/10.1103/PhysRevD.111.116001">Phys.Rev.D</a>:</strong> 01 June 2025
-+ <strong>Methods:</strong> Amplitude Estimation; <a href="../README.md#qis-method-quantum-walks">Quantum Walks</a></details>
++ <strong>Published in <a href="https://doi.org/10.1103/PhysRevD.111.116001">Phys.Rev.D</a>:</strong> 01 June 2025</details>
 
 <details>
 <summary> (2022) <b>Quantum integration of elementary particle processes</b> [<a href="https://arxiv.org/abs/2201.01547">arXiv</a>] [<a href="https://doi.org/10.1016/j.physletb.2022.137228">DOI</a>] [<a href="https://inspirehep.net/literature/2001819">INSPIRE</a>] <code>Expand</code> </summary>
@@ -2247,7 +2286,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1998050"> Gabriele Agliardi</a>, <a href="https://inspirehep.net/authors/1990556"> Michele Grossi</a>, <a href="https://inspirehep.net/authors/1274709"> Mathieu Pellen</a>, <a href="https://inspirehep.net/authors/1950211"> Enrico Prati</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2201.01547">arXiv:2201.01547</a>:</strong> 05 January 2022
 + <strong>Published in <a href="https://doi.org/10.1016/j.physletb.2022.137228">Phys.Lett.B</a>:</strong> 07 June 2022
-+ <strong>Methods:</strong> Amplitude Estimation; Quantum Generative Adversarial Networks</details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-variational-quantum-algorithms-vqa">Variational Quantum Algorithms (VQA)</a></details>
 
 ###  $\textbf{{\color{#9BC53D}Experimental Techniques - Detector Technologies}}$
 
@@ -2297,7 +2336,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1003970"> Daisuke Kadoh</a>, <a href="https://inspirehep.net/authors/1001514"> Yoshinobu Kuramashi</a>, <a href="https://inspirehep.net/authors/996176"> Yoshifumi Nakamura</a>, <a href="https://inspirehep.net/authors/1952125"> Ryo Sakai</a>, <a href="https://inspirehep.net/authors/1886945"> Shinji Takeda</a>, <a href="https://inspirehep.net/authors/1901569"> Yusuke Yoshimura</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/1801.04183">arXiv:1801.04183</a>:</strong> 12 January 2018
 + <strong>Published in <a href="https://doi.org/10.1007/JHEP03(2018)141">JHEP</a>:</strong> 23 March 2018
-+ <strong>Methods:</strong> Tensor Networks</details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-tensor-networks">Tensor Networks</a></details>
 
 <details>
 <summary> (2018) <b>Digitization of Scalar Fields for Quantum Computing</b> [<a href="https://arxiv.org/abs/1808.10378">arXiv</a>] [<a href="https://doi.org/10.1103/PhysRevA.99.052335">DOI</a>] [<a href="https://inspirehep.net/literature/1692066">INSPIRE</a>] <code>Expand</code> </summary>
@@ -2319,7 +2358,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1906972"> Desheng Li</a>, <a href="https://inspirehep.net/authors/2127339"> Xin-Yu Huang</a>, <a href="https://inspirehep.net/authors/1024895"> Lang Yu</a>, <a href="https://inspirehep.net/authors/1951940"> Xu Lu</a>, <a href="https://inspirehep.net/authors/2071658"> Yin Yang</a>, <a href="https://inspirehep.net/authors/1479903"> De-Sheng Li</a>, <a href="https://inspirehep.net/authors/1021950"> Chun-Wang Wu</a>, <a href="https://inspirehep.net/authors/1403488"> Wei Wu</a>, <a href="https://inspirehep.net/authors/1013860"> Ping-Xing Chen</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2105.12563">arXiv:2105.12563</a>:</strong> 26 May 2021
 + <strong>Published in <a href="https://doi.org/10.31526/PHEP.2025.03">PHEP</a>:</strong> 20 May 2025
-+ <strong>Methods:</strong> Tensor Networks</details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-tensor-networks">Tensor Networks</a></details>
 
 <details>
 <summary> (2026) <b>Coordinate space representation for quantum simulation of scalar field theory</b> [<a href="https://arxiv.org/abs/2608.00670">arXiv</a>] [<a href="https://inspirehep.net/literature/3186837">INSPIRE</a>] <code>Expand</code><br> </summary>
@@ -2350,7 +2389,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/986790"> Takanori Sugihara</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/hep-lat/0506009">arXiv:hep-lat/0506009</a>:</strong> June 2005
 + <strong>Published in <a href="https://doi.org/10.1088/1126-6708/2005/07/022">JHEP</a>:</strong> 2005
-+ <strong>Methods:</strong> Tensor Networks</details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-tensor-networks">Tensor Networks</a></details>
 
 <details>
 <summary> (2014) <b>Matrix product states for Hamiltonian lattice gauge theories</b> [<a href="https://arxiv.org/abs/1411.0020">arXiv</a>] [<a href="https://doi.org/10.22323/1.214.0308">DOI</a>] [<a href="https://inspirehep.net/literature/1325807">INSPIRE</a>] <code>Expand</code> </summary>
@@ -2358,7 +2397,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1019350"> Karel Van Acoleyen</a>, <a href="https://inspirehep.net/authors/2352935"> Boye Buyens</a>, <a href="https://inspirehep.net/authors/1069574"> Jutho Haegeman</a>, <a href="https://inspirehep.net/authors/1069179"> Frank Verstraete</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/1411.0020">arXiv:1411.0020</a>:</strong> 31 October 2014
 + <strong>Published in <a href="https://doi.org/10.22323/1.214.0308">PoS</a>:</strong> 31 October 2014
-+ <strong>Methods:</strong> Tensor Networks</details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-tensor-networks">Tensor Networks</a></details>
 
 <details>
 <summary> (2017) <b>Efficient basis formulation for 1+1 dimensional SU(2) lattice gauge theory: Spectral calculations with matrix product states</b> [<a href="https://arxiv.org/abs/1707.06434">arXiv</a>] [<a href="https://doi.org/10.1103/PhysRevX.7.041046">DOI</a>] [<a href="https://inspirehep.net/literature/1610859">INSPIRE</a>] <code>Expand</code> </summary>
@@ -2366,7 +2405,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1017450"> Mari Carmen Bañuls</a>, <a href="https://inspirehep.net/authors/1052612"> Krzysztof Cichy</a>, <a href="https://inspirehep.net/authors/1061696"> J. Ignacio Cirac</a>, <a href="https://inspirehep.net/authors/1004503"> Karl Jansen</a>, <a href="https://inspirehep.net/authors/1885408"> Stefan Kühn</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/1707.06434">arXiv:1707.06434</a>:</strong> 20 July 2017
 + <strong>Published in <a href="https://doi.org/10.1103/PhysRevX.7.041046">Phys.Rev.X</a>:</strong> 28 November 2017
-+ <strong>Methods:</strong> Tensor Networks</details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-tensor-networks">Tensor Networks</a></details>
 
 <details>
 <summary> (2024) <b>Quantum Simulation of SU(3) Lattice Yang Mills Theory at Leading Order in Large N</b> [<a href="https://arxiv.org/abs/2402.10265">arXiv</a>] [<a href="https://doi.org/10.1103/PhysRevLett.133.111901">DOI</a>] [<a href="https://inspirehep.net/literature/2759081">INSPIRE</a>] <code>Expand</code> </summary>
@@ -2402,7 +2441,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1881163"> Junsen Wang</a>, <a href="https://inspirehep.net/authors/2023806"> Xiangxiang Sun</a>, <a href="https://inspirehep.net/authors/2713511"> Wei Zheng</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2407.01422">arXiv:2407.01422</a>:</strong> 01 July 2024
 + <strong>Published in <a href="https://doi.org/10.1103/PhysRevResearch.7.013311">Phys.Rev.Res.</a>:</strong> 25 March 2025
-+ <strong>Methods:</strong> Analog Quantum Simulation</details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-analog-quantum-simulation">Analog Quantum Simulation</a></details>
 
 <details>
 <summary> (2024) <b>Quantum Simulation of Large Nc Lattice Gauge Theories</b> [<a href="https://arxiv.org/abs/2411.16704">arXiv</a>] [<a href="https://doi.org/10.22323/1.466.0206">DOI</a>] [<a href="https://inspirehep.net/literature/2852136">INSPIRE</a>] <code>Expand</code> </summary>
@@ -2423,7 +2462,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/2863698"> Patrick Emonts</a>, <a href="https://inspirehep.net/authors/1077663"> Erez Zohar</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/1807.01294">arXiv:1807.01294</a>:</strong> 03 July 2018
 + <strong>Published in <a href="https://doi.org/10.21468/SciPostPhysLectNotes.12">SciPost Phys.Lect.Notes</a>:</strong> 17 January 2020
-+ <strong>Methods:</strong> Tensor Networks</details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-tensor-networks">Tensor Networks</a></details>
 
 <details>
 <summary> (2018) <b>Solving Gauss's Law on Digital Quantum Computers with Loop-String-Hadron Digitization</b> [<a href="https://arxiv.org/abs/1812.07554">arXiv</a>] [<a href="https://doi.org/10.1103/PhysRevResearch.2.033039">DOI</a>] [<a href="https://inspirehep.net/literature/1709770">INSPIRE</a>] <code>Expand</code> </summary>
@@ -2523,7 +2562,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1621952"> Nouman Butt</a>, <a href="https://inspirehep.net/authors/1014253"> Simon Catterall</a>, <a href="https://inspirehep.net/authors/997658"> Yannick Meurice</a>, <a href="https://inspirehep.net/authors/1952125"> Ryo Sakai</a>, <a href="https://inspirehep.net/authors/1277630"> Judah Unmuth-Yockey</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/1911.01285">arXiv:1911.01285</a>:</strong> 20 November 2019
 + <strong>Published in <a href="https://doi.org/10.1103/PhysRevD.101.094509">Phys.Rev.D</a>:</strong> 27 May 2020
-+ <strong>Methods:</strong> Tensor Networks</details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-tensor-networks">Tensor Networks</a></details>
 
 <details>
 <summary> (2024) <b>Enhancing Quantum Field Theory Simulations on NISQ Devices with Hamiltonian Truncation</b> [<a href="https://arxiv.org/abs/2407.19022">arXiv</a>] [<a href="https://doi.org/10.1103/PhysRevD.110.096016">DOI</a>] [<a href="https://inspirehep.net/literature/2811633">INSPIRE</a>] <code>Expand</code> </summary>
@@ -2556,24 +2595,21 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/2170912"> Oliver C. Gorton</a>, <a href="https://inspirehep.net/authors/1004263"> Calvin W. Johnson</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2406.10120">arXiv:2406.10120</a>:</strong> 14 June 2024
-+ <strong>Published in <a href="https://doi.org/10.1103/PhysRevC.110.034305">Phys. Rev. C 110, 034305 - Published 4 September 2024</a>:</strong> 04 September 2024
-+ <strong>Methods:</strong> Basis Truncation</details>
++ <strong>Published in <a href="https://doi.org/10.1103/PhysRevC.110.034305">Phys. Rev. C 110, 034305 - Published 4 September 2024</a>:</strong> 04 September 2024</details>
 
 <details>
 <summary> (2025) <b>A weak entanglement approximation for nuclear structure: a progress report</b> [<a href="https://arxiv.org/abs/2504.00273">arXiv</a>] [<a href="https://doi.org/10.1016/j.jspc.2025.100061">DOI</a>] [<a href="https://inspirehep.net/literature/2906581">INSPIRE</a>] <code>Expand</code> </summary>
 
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1004263"> Calvin W. Johnson</a>, <a href="https://inspirehep.net/authors/2170912"> Oliver C. Gorton</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2504.00273">arXiv:2504.00273</a>:</strong> 31 March 2025
-+ <strong>Published in <a href="https://doi.org/10.1016/j.jspc.2025.100061">J.Subatomic Part.Cosmol.</a>:</strong> 05 May 2025
-+ <strong>Methods:</strong> Basis Truncation</details>
++ <strong>Published in <a href="https://doi.org/10.1016/j.jspc.2025.100061">J.Subatomic Part.Cosmol.</a>:</strong> 05 May 2025</details>
 
 <details>
 <summary> (2025) <b>A weak entanglement approximation for nuclear structure: review and recent developments</b> [<a href="https://arxiv.org/abs/2509.12549">arXiv</a>] [<a href="https://doi.org/10.1051/epjconf/202534201011">DOI</a>] [<a href="https://inspirehep.net/literature/2969974">INSPIRE</a>] <code>Expand</code> </summary>
 
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1004263"> Calvin W. Johnson</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2509.12549">arXiv:2509.12549</a>:</strong> 16 September 2025
-+ <strong>Published in <a href="https://doi.org/10.1051/epjconf/202534201011">EPJ Web Conf.</a>:</strong> 2025
-+ <strong>Methods:</strong> Basis Truncation</details>
++ <strong>Published in <a href="https://doi.org/10.1051/epjconf/202534201011">EPJ Web Conf.</a>:</strong> 2025</details>
 
 <details>
 <summary> (2025) <b>A low-circuit-depth quantum computing approach to the nuclear shell model</b> [<a href="https://arxiv.org/abs/2510.02124">arXiv</a>] [<a href="https://doi.org/10.1007/s44464-026-00009-9">DOI</a>] [<a href="https://inspirehep.net/literature/3033949">INSPIRE</a>] <code>Expand</code> </summary>
@@ -2593,6 +2629,15 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 + <strong>Published in <a href="https://doi.org/10.1103/PhysRevA.105.032418">Phys. Rev. A 105, 032418 (2022)</a>:</strong> 08 March 2022</details>
 
 ###  $\textbf{{\color{#9BC53D}Crosslists}}$
+
+<details>
+<summary> (2024) <b>A universal framework for the quantum simulation of Yang-Mills theory</b> [<a href="https://arxiv.org/abs/2411.13161">arXiv</a>] [<a href="https://doi.org/10.1038/s42005-025-02421-6">DOI</a>] [<a href="https://inspirehep.net/literature/2850186">INSPIRE</a>] <code>Expand</code> </summary>
+
++ <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1877311"> Jad C. Halimeh</a>, <a href="https://inspirehep.net/authors/1028942"> Masanori Hanada</a>, <a href="https://inspirehep.net/authors/1042229"> Shunji Matsuura</a>, <a href="https://inspirehep.net/authors/995443"> Franco Nori</a>, <a href="https://inspirehep.net/authors/1059041"> Enrico Rinaldi</a>, <a href="https://inspirehep.net/authors/990041"> Andreas Schäfer</a>
++ <strong>Posted on <a href="https://arxiv.org/abs/2411.13161">arXiv:2411.13161</a>:</strong> 20 November 2024
++ <strong>Published in <a href="https://doi.org/10.1038/s42005-025-02421-6">Commun.Phys.</a>:</strong> 19 February 2026</details>
+
+
 
 <details>
 <summary> (2025) <b>Perturbation theory, irrep truncations, and state preparation methods for quantum simulations of SU(3) lattice gauge theory</b> [<a href="https://arxiv.org/abs/2509.25865">arXiv</a>] [<a href="https://doi.org/10.1103/m719-7tdf">DOI</a>] [<a href="https://inspirehep.net/literature/2983512">INSPIRE</a>] <code>Expand</code> </summary>
@@ -2637,7 +2682,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1078382"> Zohreh Davoudi</a>, <a href="https://inspirehep.net/authors/2755353"> Chung-Chun Hsieh</a>, <a href="https://inspirehep.net/authors/1590191"> Saurabh V. Kadam</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2402.00840">arXiv:2402.00840</a>:</strong> 01 February 2024
 + <strong>Published in <a href="https://doi.org/10.22331/q-2024-11-11-1520">Quantum</a>:</strong> 11 November 2024
-+ <strong>Methods:</strong> <a href="../README.md#qis-method-variational-quantum-algorithms-vqa">Variational Quantum Algorithms (VQA)</a>; Noise Mitigation</details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-variational-quantum-algorithms-vqa">Variational Quantum Algorithms (VQA)</a></details>
 
 <details>
 <summary> (2023) <b>Nearly-optimal state preparation for quantum simulations of lattice gauge theories</b> [<a href="https://arxiv.org/abs/2310.13757">arXiv</a>] [<a href="https://doi.org/10.1103/PhysRevA.110.012455">DOI</a>] [<a href="https://inspirehep.net/literature/2713507">INSPIRE</a>] <code>Expand</code> </summary>
@@ -2676,7 +2721,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1897377"> Roland C. Farrell</a>, <a href="https://inspirehep.net/authors/1789348"> Marc Illa</a>, <a href="https://inspirehep.net/authors/1991920"> Anthony N. Ciavarella</a>, <a href="https://inspirehep.net/authors/990160"> Martin J. Savage</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2308.04481">arXiv:2308.04481</a>:</strong> 08 August 2023
 + <strong>Published in <a href="https://doi.org/10.1103/PRXQuantum.5.020315">PRX Quantum 5 (2024) 2, 020315</a>:</strong> 01 April 2024
-+ <strong>Methods:</strong> <a href="../README.md#qis-method-variational-quantum-algorithms-vqa">Variational Quantum Algorithms (VQA)</a>; Tensor Networks</details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-variational-quantum-algorithms-vqa">Variational Quantum Algorithms (VQA)</a>; <a href="../README.md#qis-method-tensor-networks">Tensor Networks</a></details>
 
 ###  $\textbf{{\color{#9BC53D}Nuclear Many-Body Physics - Nuclear Structure}}$
 
@@ -2686,6 +2731,14 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1001310"> D. Lacroix</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2006.06491">arXiv:2006.06491</a>:</strong> 11 June 2020
 + <strong>Published in <a href="https://doi.org/10.1103/PhysRevLett.125.230502">Phys.Rev.Lett.</a>:</strong> 03 December 2020</details>
+
+<details>
+<summary> (2021) <b>Variational approaches to constructing the many-body nuclear ground state for quantum computing</b> [<a href="https://arxiv.org/abs/2110.06098">arXiv</a>] [<a href="https://doi.org/10.1103/PhysRevC.105.064308">DOI</a>] [<a href="https://inspirehep.net/literature/1942116">INSPIRE</a>] <code>Expand</code> </summary>
+
++ <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1027452"> I. Stetcu</a>, <a href="https://inspirehep.net/authors/1648701"> A. Baroni</a>, <a href="https://inspirehep.net/authors/1014478"> J. Carlson</a>
++ <strong>Posted on <a href="https://arxiv.org/abs/2110.06098">arXiv:2110.06098</a>:</strong> 12 October 2021
++ <strong>Published in <a href="https://doi.org/10.1103/PhysRevC.105.064308">Phys. Rev. C 105, 064308 (2022)</a>:</strong> 21 June 2022
++ <strong>Methods:</strong> <a href="../README.md#qis-method-variational-quantum-algorithms-vqa">Variational Quantum Algorithms (VQA)</a></details>
 
 ###  $\textbf{{\color{#9BC53D}Nuclear Many-Body Physics - Nuclear Reactions and Response}}$
 
@@ -2703,7 +2756,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1019047"> Steven Abel</a>, <a href="https://inspirehep.net/authors/1045921"> Michael Spannowsky</a>, <a href="https://inspirehep.net/authors/1821879"> Simon Williams</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2506.17388">arXiv:2506.17388</a>:</strong> 20 June 2025
-+ <strong>Methods:</strong> <a href="../README.md#qis-method-continuous-variable-and-photonic-computing">Continuous-Variable and Photonic Computing</a>; Tensor Networks</details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-continuous-variable-and-photonic-computing">Continuous-Variable and Photonic Computing</a>; <a href="../README.md#qis-method-tensor-networks">Tensor Networks</a></details>
 
 
 
@@ -2760,8 +2813,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 <summary> (2024) <b>Trapped-ion quantum simulation of the Fermi-Hubbard model as a lattice gauge theory using hardware-aware native gates</b> [<a href="https://arxiv.org/abs/2411.07778">arXiv</a>] [<a href="https://inspirehep.net/literature/2847530">INSPIRE</a>] <code>Expand</code><br> </summary>
 
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/2699004"> Dhruv Srinivasan</a>, <a href="https://inspirehep.net/authors/1898350"> Alex Beyer</a>, <a href="https://inspirehep.net/authors/1871168"> Daiwei Zhu</a>, <a href="https://inspirehep.net/authors/2512415"> Pranav Srikanth</a>, <a href="https://inspirehep.net/authors/2847532"> Spencer Churchill</a>, <a href="https://inspirehep.net/authors/2022720"> Kushagra Mehta</a>, <a href="https://inspirehep.net/authors/1949533"> Sashank Kaushik Sridhar</a>, <a href="https://inspirehep.net/authors/1014127"> Kushal Chakrabarti</a>, <a href="https://inspirehep.net/authors/2023361"> David W. Steuerman</a>, <a href="https://inspirehep.net/authors/2559878"> Nikhil Chopra</a> et al.
-+ <strong>Posted on <a href="https://arxiv.org/abs/2411.07778">arXiv:2411.07778</a>:</strong> 12 November 2024
-+ <strong>Methods:</strong> Noise Mitigation</details>
++ <strong>Posted on <a href="https://arxiv.org/abs/2411.07778">arXiv:2411.07778</a>:</strong> 12 November 2024</details>
 
 <details>
 <summary> (2017) <b>Hybrid Tensor Network - Monte Carlo approach for Lattice Gauge Theories</b> [<a href="https://arxiv.org/abs/1710.11013">arXiv</a>] [<a href="https://doi.org/10.1103/PhysRevD.97.034510">DOI</a>] [<a href="https://inspirehep.net/literature/1633441">INSPIRE</a>] <code>Expand</code> </summary>
@@ -2769,7 +2821,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1077663"> Erez Zohar</a>, <a href="https://inspirehep.net/authors/1061696"> J. Ignacio Cirac</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/1710.11013">arXiv:1710.11013</a>:</strong> 30 October 2017
 + <strong>Published in <a href="https://doi.org/10.1103/PhysRevD.97.034510">Phys.Rev.D</a>:</strong> 24 February 2018
-+ <strong>Methods:</strong> Tensor Networks</details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-tensor-networks">Tensor Networks</a></details>
 
 <details>
 <summary> (2022) <b>Measurement-based quantum simulation of Abelian lattice gauge theories</b> [<a href="https://arxiv.org/abs/2210.10908">arXiv</a>] [<a href="https://doi.org/10.21468/SciPostPhys.14.5.129">DOI</a>] [<a href="https://inspirehep.net/literature/2167865">INSPIRE</a>] <code>Expand</code> </summary>
@@ -2805,13 +2857,6 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 + <strong>Posted on <a href="https://arxiv.org/abs/2402.08720">arXiv:2402.08720</a>:</strong> 13 February 2024
 + <strong>Published in <a href="https://doi.org/10.1103/PhysRevResearch.6.043018">Phys. Rev. Research 6, 043018 (2024)</a>:</strong> 04 October 2024</details>
 
-<details>
-<summary> (2024) <b>A universal framework for the quantum simulation of Yang-Mills theory</b> [<a href="https://arxiv.org/abs/2411.13161">arXiv</a>] [<a href="https://doi.org/10.1038/s42005-025-02421-6">DOI</a>] [<a href="https://inspirehep.net/literature/2850186">INSPIRE</a>] <code>Expand</code> </summary>
-
-+ <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1877311"> Jad C. Halimeh</a>, <a href="https://inspirehep.net/authors/1028942"> Masanori Hanada</a>, <a href="https://inspirehep.net/authors/1042229"> Shunji Matsuura</a>, <a href="https://inspirehep.net/authors/995443"> Franco Nori</a>, <a href="https://inspirehep.net/authors/1059041"> Enrico Rinaldi</a>, <a href="https://inspirehep.net/authors/990041"> Andreas Schäfer</a>
-+ <strong>Posted on <a href="https://arxiv.org/abs/2411.13161">arXiv:2411.13161</a>:</strong> 20 November 2024
-+ <strong>Published in <a href="https://doi.org/10.1038/s42005-025-02421-6">Commun.Phys.</a>:</strong> 19 February 2026</details>
-
 ###  $\textbf{{\color{#9BC53D}Lattice Field Theories - Schwinger Model}}$
 
 <details>
@@ -2821,14 +2866,6 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 + <strong>Posted on <a href="https://arxiv.org/abs/2408.12641">arXiv:2408.12641</a>:</strong> 22 August 2024
 + <strong>Published in <a href="https://doi.org/10.1103/PhysRevApplied.23.064002">Phys.Rev.Applied</a>:</strong> 01 June 2025
 + <strong>Methods:</strong> <a href="../README.md#qis-method-variational-quantum-algorithms-vqa">Variational Quantum Algorithms (VQA)</a></details>
-
-###  $\textbf{{\color{#9BC53D}Quantum Chromodynamics - Hadron Structure and Deep Inelastic Scattering}}$
-
-<details>
-<summary> (2025) <b>Universal framework with exponential speedup for the quantum simulation of quantum field theories including QCD</b> [<a href="https://arxiv.org/abs/2506.18966">arXiv</a>] [<a href="https://inspirehep.net/literature/2938319">INSPIRE</a>] <code>Expand</code><br> </summary>
-
-+ <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1877311"> Jad C. Halimeh</a>, <a href="https://inspirehep.net/authors/1028942"> Masanori Hanada</a>, <a href="https://inspirehep.net/authors/1042229"> Shunji Matsuura</a>
-+ <strong>Posted on <a href="https://arxiv.org/abs/2506.18966">arXiv:2506.18966</a>:</strong> 23 June 2025</details>
 
 ###  $\textbf{{\color{#9BC53D}Quantum Chromodynamics - Jets and Hadronization}}$
 
@@ -2840,11 +2877,12 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 + <strong>Published in <a href="https://doi.org/10.21468/SciPostPhys.15.5.205">SciPost Phys. 15, 205 (2023)</a>:</strong> 24 November 2023</details>
 
 <details>
-<summary> (2026) <b>Exclusive Scattering Channels from Entanglement Structure in Real-Time Simulations</b> [<a href="https://arxiv.org/abs/2603.15621">arXiv</a>] [<a href="https://inspirehep.net/literature/3129469">INSPIRE</a>] <code>Expand</code><br> </summary>
+<summary> (2026) <b>Exclusive Scattering Channels from Entanglement Structure in Real-Time Simulations</b> [<a href="https://arxiv.org/abs/2603.15621">arXiv</a>] [<a href="https://doi.org/10.1103/tlnp-42yg">DOI</a>] [<a href="https://inspirehep.net/literature/3129469">INSPIRE</a>] <code>Expand</code> </summary>
 
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/2106014"> Nikita A. Zemlevskiy</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2603.15621">arXiv:2603.15621</a>:</strong> 16 March 2026
-+ <strong>Methods:</strong> Tensor Networks</details>
++ <strong>Published in <a href="https://doi.org/10.1103/tlnp-42yg">Phys. Rev. D 114 (2026) 11, 114502</a>:</strong> 01 December 2026
++ <strong>Methods:</strong> <a href="../README.md#qis-method-tensor-networks">Tensor Networks</a></details>
 
 ##  $\textbf{{\color{#5BC0EB}Quantum Computing Methods - Simulator and System Design}}$
 
@@ -2865,7 +2903,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1032371"> Nikodem Szpak</a>, <a href="https://inspirehep.net/authors/989609"> Ralf Schutzhold</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/1109.2426">arXiv:1109.2426</a>:</strong> September 2011
 + <strong>Published in <a href="https://doi.org/10.1088/1367-2630/14/3/035001">New J.Phys.</a>:</strong> 2012
-+ <strong>Methods:</strong> Analog Quantum Simulation</details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-analog-quantum-simulation">Analog Quantum Simulation</a></details>
 
 <details>
 <summary> (2013) <b>Ultracold Quantum Gases and Lattice Systems: Quantum Simulation of Lattice Gauge Theories</b> [<a href="https://arxiv.org/abs/1305.1602">arXiv</a>] [<a href="https://doi.org/10.1002/andp.201300104">DOI</a>] [<a href="https://inspirehep.net/literature/1232212">INSPIRE</a>] <code>Expand</code> </summary>
@@ -2873,7 +2911,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/983589"> Uwe-Jens Wiese</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/1305.1602">arXiv:1305.1602</a>:</strong> 07 May 2013
 + <strong>Published in <a href="https://doi.org/10.1002/andp.201300104">Annalen Phys.</a>:</strong> 2013
-+ <strong>Methods:</strong> Analog Quantum Simulation</details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-analog-quantum-simulation">Analog Quantum Simulation</a></details>
 
 <details>
 <summary> (2014) <b>Towards Quantum Simulating QCD</b> [<a href="https://arxiv.org/abs/1409.7414">arXiv</a>] [<a href="https://doi.org/10.1016/j.nuclphysa.2014.09.102">DOI</a>] [<a href="https://inspirehep.net/literature/1319179">INSPIRE</a>] <code>Expand</code> </summary>
@@ -2881,7 +2919,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/983589"> Uwe-Jens Wiese</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/1409.7414">arXiv:1409.7414</a>:</strong> 25 September 2014
 + <strong>Published in <a href="https://doi.org/10.1016/j.nuclphysa.2014.09.102">Nucl.Phys.A</a>:</strong> 28 September 2014
-+ <strong>Methods:</strong> Analog Quantum Simulation</details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-analog-quantum-simulation">Analog Quantum Simulation</a></details>
 
 <details>
 <summary> (2014) <b>Proposal for feasible experiments of cold-atom quantum simulator of U(1) lattice gauge-Higgs model</b> [<a href="https://arxiv.org/abs/1412.7605">arXiv</a>] [<a href="https://doi.org/10.1088/1367-2630/17/6/063005">DOI</a>] [<a href="https://inspirehep.net/literature/1335503">INSPIRE</a>] <code>Expand</code> </summary>
@@ -2889,7 +2927,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1001540"> Yoshihito Kuno</a>, <a href="https://inspirehep.net/authors/2213965"> Kenichi Kasamatsu</a>, <a href="https://inspirehep.net/authors/1479290"> Yoshiro Takahashi</a>, <a href="https://inspirehep.net/authors/1005141"> Ikuo Ichinose</a>, <a href="https://inspirehep.net/authors/998344"> Tetsuo Matsui</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/1412.7605">arXiv:1412.7605</a>:</strong> 24 December 2014
 + <strong>Published in <a href="https://doi.org/10.1088/1367-2630/17/6/063005">New J.Phys.</a>:</strong> 04 June 2015
-+ <strong>Methods:</strong> Analog Quantum Simulation</details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-analog-quantum-simulation">Analog Quantum Simulation</a></details>
 
 <details>
 <summary> (2019) <b>Lattice gauge theories and string dynamics in Rydberg atom quantum simulators</b> [<a href="https://arxiv.org/abs/1902.09551">arXiv</a>] [<a href="https://doi.org/10.1103/PhysRevX.10.021041">DOI</a>] [<a href="https://inspirehep.net/literature/1722024">INSPIRE</a>] <code>Expand</code> </summary>
@@ -2897,7 +2935,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1889533"> Federica M. Surace</a>, <a href="https://inspirehep.net/authors/1882277"> Paolo P. Mazza</a>, <a href="https://inspirehep.net/authors/1998186"> Giuliano Giudici</a>, <a href="https://inspirehep.net/authors/1889057"> Alessio Lerose</a>, <a href="https://inspirehep.net/authors/1032135"> Andrea Gambassi</a>, <a href="https://inspirehep.net/authors/1272246"> Marcello Dalmonte</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/1902.09551">arXiv:1902.09551</a>:</strong> 25 February 2019
 + <strong>Published in <a href="https://doi.org/10.1103/PhysRevX.10.021041">Phys. Rev. X 10, 021041 (2020)</a>:</strong> 22 May 2020
-+ <strong>Methods:</strong> Analog Quantum Simulation</details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-analog-quantum-simulation">Analog Quantum Simulation</a></details>
 
 <details>
 <summary> (2019) <b>Towards analog quantum simulations of lattice gauge theories with trapped ions</b> [<a href="https://arxiv.org/abs/1908.03210">arXiv</a>] [<a href="https://doi.org/10.1103/PhysRevResearch.2.023015">DOI</a>] [<a href="https://inspirehep.net/literature/1748650">INSPIRE</a>] <code>Expand</code> </summary>
@@ -2905,7 +2943,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1078382"> Zohreh Davoudi</a>, <a href="https://inspirehep.net/authors/1959470"> Mohammad Hafezi</a>, <a href="https://inspirehep.net/authors/1885856"> Christopher Monroe</a>, <a href="https://inspirehep.net/authors/1897287"> Guido Pagano</a>, <a href="https://inspirehep.net/authors/1897288"> Alireza Seif</a>, <a href="https://inspirehep.net/authors/989103"> Andrew Shaw</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/1908.03210">arXiv:1908.03210</a>:</strong> 08 August 2019
 + <strong>Published in <a href="https://doi.org/10.1103/PhysRevResearch.2.023015">Phys.Rev.Res.</a>:</strong> 09 April 2020
-+ <strong>Methods:</strong> Analog Quantum Simulation</details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-analog-quantum-simulation">Analog Quantum Simulation</a></details>
 
 <details>
 <summary> (2020) <b>Cold Atom Quantum Simulator for String and Hadron Dynamics in Non-Abelian Lattice Gauge Theory</b> [<a href="https://arxiv.org/abs/2009.13969">arXiv</a>] [<a href="https://doi.org/10.1103/PhysRevA.105.023322">DOI</a>] [<a href="https://inspirehep.net/literature/1820090">INSPIRE</a>] <code>Expand</code> </summary>
@@ -2913,7 +2951,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/2036626"> Raka Dasgupta</a>, <a href="https://inspirehep.net/authors/1840456"> Indrakshi Raychowdhury</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2009.13969">arXiv:2009.13969</a>:</strong> 29 September 2020
 + <strong>Published in <a href="https://doi.org/10.1103/PhysRevA.105.023322">Phys.Rev.A</a>:</strong> 22 February 2022
-+ <strong>Methods:</strong> Analog Quantum Simulation</details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-analog-quantum-simulation">Analog Quantum Simulation</a></details>
 
 <details>
 <summary> (2020) <b>$\mathbb{Z}_2$ lattice gauge theories and Kitaev's toric code: A scheme for analog quantum simulation</b> [<a href="https://arxiv.org/abs/2012.05235">arXiv</a>] [<a href="https://doi.org/10.1103/PhysRevB.104.085138">DOI</a>] [<a href="https://inspirehep.net/literature/1835284">INSPIRE</a>] <code>Expand</code> </summary>
@@ -2921,7 +2959,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1899693"> Lukas Homeier</a>, <a href="https://inspirehep.net/authors/1899694"> Christian Schweizer</a>, <a href="https://inspirehep.net/authors/1892858"> Monika Aidelsburger</a>, <a href="https://inspirehep.net/authors/1064310"> Arkady Fedorov</a>, <a href="https://inspirehep.net/authors/1908506"> Fabian Grusdt</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2012.05235">arXiv:2012.05235</a>:</strong> 09 December 2020
 + <strong>Published in <a href="https://doi.org/10.1103/PhysRevB.104.085138">Phys. Rev. B 104, 085138 (2021)</a>:</strong> 15 August 2021
-+ <strong>Methods:</strong> Analog Quantum Simulation</details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-analog-quantum-simulation">Analog Quantum Simulation</a></details>
 
 <details>
 <summary> (2022) <b>Snowmass White Paper: Quantum Computing Systems and Software for High-energy Physics Research</b> [<a href="https://arxiv.org/abs/2203.07091">arXiv</a>] [<a href="https://inspirehep.net/literature/2051498">INSPIRE</a>] <code>Expand</code><br> </summary>
@@ -2935,14 +2973,14 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1279288"> Yanting Cheng</a>, <a href="https://inspirehep.net/authors/2126707"> Hui Zhai</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2401.07708">arXiv:2401.07708</a>:</strong> 15 January 2024
 + <strong>Published in <a href="https://doi.org/10.1038/s42254-024-00749-6">Nature Reviews Physics 6, 566 (2024)</a>:</strong> 27 August 2024
-+ <strong>Methods:</strong> Analog Quantum Simulation</details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-analog-quantum-simulation">Analog Quantum Simulation</a></details>
 
 <details>
 <summary> (2026) <b>Scalable cold-atom quantum simulator of a $3+1$D U$(1)$ lattice gauge theory with dynamical matter</b> [<a href="https://arxiv.org/abs/2601.04345">arXiv</a>] [<a href="https://inspirehep.net/literature/3098812">INSPIRE</a>] <code>Expand</code><br> </summary>
 
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1026654"> Simone Orlando</a>, <a href="https://inspirehep.net/authors/1895088"> Guo-Xian Su</a>, <a href="https://inspirehep.net/authors/1077700"> Bing Yang</a>, <a href="https://inspirehep.net/authors/1877311"> Jad C. Halimeh</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2601.04345">arXiv:2601.04345</a>:</strong> 07 January 2026
-+ <strong>Methods:</strong> Analog Quantum Simulation; Tensor Networks; Noise Mitigation</details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-analog-quantum-simulation">Analog Quantum Simulation</a>; <a href="../README.md#qis-method-tensor-networks">Tensor Networks</a></details>
 
 <details>
 <summary> (2015) <b>Quantum Simulations of Lattice Gauge Theories using Ultracold Atoms in Optical Lattices</b> [<a href="https://arxiv.org/abs/1503.02312">arXiv</a>] [<a href="https://doi.org/10.1088/0034-4885/79/1/014401">DOI</a>] [<a href="https://inspirehep.net/literature/1351227">INSPIRE</a>] <code>Expand</code> </summary>
@@ -2950,7 +2988,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1077663"> Erez Zohar</a>, <a href="https://inspirehep.net/authors/1061696"> J. Ignacio Cirac</a>, <a href="https://inspirehep.net/authors/991883"> Benni Reznik</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/1503.02312">arXiv:1503.02312</a>:</strong> 08 March 2015
 + <strong>Published in <a href="https://doi.org/10.1088/0034-4885/79/1/014401">Rept.Prog.Phys.</a>:</strong> 18 December 2015
-+ <strong>Methods:</strong> Analog Quantum Simulation</details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-analog-quantum-simulation">Analog Quantum Simulation</a></details>
 
 <details>
 <summary> (2020) <b>Observation of gauge invariance in a 71-site quantum simulator</b> [<a href="https://arxiv.org/abs/2003.08945">arXiv</a>] [<a href="https://doi.org/10.1038/s41586-020-2910-8">DOI</a>] [<a href="https://inspirehep.net/literature/1787321">INSPIRE</a>] <code>Expand</code> </summary>
@@ -2958,7 +2996,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1990661"> Bing Yang</a>, <a href="https://inspirehep.net/authors/1511807"> Hui Sun</a>, <a href="https://inspirehep.net/authors/1892214"> Robert Ott</a>, <a href="https://inspirehep.net/authors/1929756"> Han-Yi Wang</a>, <a href="https://inspirehep.net/authors/1662266"> Torsten V. Zache</a>, <a href="https://inspirehep.net/authors/1877311"> Jad C. Halimeh</a>, <a href="https://inspirehep.net/authors/2064139"> Zhen-Sheng Yuan</a>, <a href="https://inspirehep.net/authors/1272244"> Philipp Hauke</a>, <a href="https://inspirehep.net/authors/1061802"> Jian-Wei Pan</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2003.08945">arXiv:2003.08945</a>:</strong> 19 March 2020
 + <strong>Published in <a href="https://doi.org/10.1038/s41586-020-2910-8">Nature</a>:</strong> 2020
-+ <strong>Methods:</strong> Analog Quantum Simulation; Tensor Networks</details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-analog-quantum-simulation">Analog Quantum Simulation</a>; <a href="../README.md#qis-method-tensor-networks">Tensor Networks</a></details>
 
 <details>
 <summary> (2012) <b>A cold-atom quantum simulator for SU(2) Yang-Mills lattice gauge theory</b> [<a href="https://arxiv.org/abs/1211.2241">arXiv</a>] [<a href="https://doi.org/10.1103/PhysRevLett.110.125304">DOI</a>] [<a href="https://inspirehep.net/literature/1202281">INSPIRE</a>] <code>Expand</code> </summary>
@@ -2966,7 +3004,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1077663"> Erez Zohar</a>, <a href="https://inspirehep.net/authors/1061696"> J. Ignacio Cirac</a>, <a href="https://inspirehep.net/authors/991883"> Benni Reznik</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/1211.2241">arXiv:1211.2241</a>:</strong> November 2012
 + <strong>Published in <a href="https://doi.org/10.1103/PhysRevLett.110.125304">Phys.Rev.Lett.</a>:</strong> 21 March 2013
-+ <strong>Methods:</strong> Analog Quantum Simulation</details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-analog-quantum-simulation">Analog Quantum Simulation</a></details>
 
 <details>
 <summary> (2025) <b>Quantum simulation of fermionic non-Abelian lattice gauge theories in $(2+1)$D with built-in gauge protection</b> [<a href="https://arxiv.org/abs/2506.14747">arXiv</a>] [<a href="https://doi.org/10.1103/ngk1-9zy3">DOI</a>] [<a href="https://inspirehep.net/literature/2935723">INSPIRE</a>] <code>Expand</code> </summary>
@@ -2974,7 +3012,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/2159727"> Gaia De Paciani</a>, <a href="https://inspirehep.net/authors/1899693"> Lukas Homeier</a>, <a href="https://inspirehep.net/authors/1877311"> Jad C. Halimeh</a>, <a href="https://inspirehep.net/authors/1892858"> Monika Aidelsburger</a>, <a href="https://inspirehep.net/authors/1908506"> Fabian Grusdt</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2506.14747">arXiv:2506.14747</a>:</strong> 17 June 2025
 + <strong>Published in <a href="https://doi.org/10.1103/ngk1-9zy3">Phys.Rev.A</a>:</strong> 25 June 2026
-+ <strong>Methods:</strong> Analog Quantum Simulation</details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-analog-quantum-simulation">Analog Quantum Simulation</a></details>
 
 <details>
 <summary> (2022) <b>Quantum computing hardware for HEP algorithms and sensing</b> [<a href="https://arxiv.org/abs/2204.08605">arXiv</a>] [<a href="https://inspirehep.net/literature/2069448">INSPIRE</a>] <code>Expand</code><br> </summary>
@@ -2990,14 +3028,14 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1272244"> Philipp Hauke</a>, <a href="https://inspirehep.net/authors/2342388"> David Marcos</a>, <a href="https://inspirehep.net/authors/1272246"> Marcello Dalmonte</a>, <a href="https://inspirehep.net/authors/1029405"> Peter Zoller</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/1306.2162">arXiv:1306.2162</a>:</strong> 10 June 2013
 + <strong>Published in <a href="https://doi.org/10.1103/PhysRevX.3.041018">Phys.Rev.X</a>:</strong> 22 November 2013
-+ <strong>Methods:</strong> Analog Quantum Simulation</details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-analog-quantum-simulation">Analog Quantum Simulation</a></details>
 
 <details>
 <summary> (2024) <b>Simulating Schwinger model dynamics with quasi-one-dimensional qubit arrays</b> [<a href="https://arxiv.org/abs/2409.14544">arXiv</a>] [<a href="https://inspirehep.net/literature/2831853">INSPIRE</a>] <code>Expand</code><br> </summary>
 
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1889057"> Alessio Lerose</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2409.14544">arXiv:2409.14544</a>:</strong> 22 September 2024
-+ <strong>Methods:</strong> Analog Quantum Simulation</details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-analog-quantum-simulation">Analog Quantum Simulation</a></details>
 
 ##  $\textbf{{\color{#5BC0EB}Quantum Computing Methods - Error Control}}$
 
@@ -3008,8 +3046,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1067995"> Benjamin Nachman</a>, <a href="https://inspirehep.net/authors/2002918"> Miroslav Urbanek</a>, <a href="https://inspirehep.net/authors/1887674"> Wibe A. de Jong</a>, <a href="https://inspirehep.net/authors/1017103"> Christian W. Bauer</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/1910.01969">arXiv:1910.01969</a>:</strong> 04 October 2019
-+ <strong>Published in <a href="https://doi.org/10.1038/s41534-020-00309-7">npj Quantum Inf.</a>:</strong> 25 September 2020
-+ <strong>Methods:</strong> Noise Mitigation</details>
++ <strong>Published in <a href="https://doi.org/10.1038/s41534-020-00309-7">npj Quantum Inf.</a>:</strong> 25 September 2020</details>
 
 ###  $\textbf{{\color{#9BC53D}Lattice Field Theories - Scalar and Fermion Theories}}$
 
@@ -3018,8 +3055,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1722450"> Natalie Klco</a>, <a href="https://inspirehep.net/authors/990160"> Martin J. Savage</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2109.01953">arXiv:2109.01953</a>:</strong> 04 September 2021
-+ <strong>Published in <a href="https://doi.org/10.1103/PhysRevA.104.062425">Phys.Rev.A</a>:</strong> 15 December 2021
-+ <strong>Methods:</strong> Quantum Error Correction</details>
++ <strong>Published in <a href="https://doi.org/10.1103/PhysRevA.104.062425">Phys.Rev.A</a>:</strong> 15 December 2021</details>
 
 ###  $\textbf{{\color{#9BC53D}Lattice Field Theories - Gauge Theories}}$
 
@@ -3028,8 +3064,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1918811"> Abhishek Rajput</a>, <a href="https://inspirehep.net/authors/1514679"> Alessandro Roggero</a>, <a href="https://inspirehep.net/authors/1918812"> Nathan Wiebe</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2112.05186">arXiv:2112.05186</a>:</strong> 09 December 2021
-+ <strong>Published in <a href="https://doi.org/10.1038/s41534-023-00706-8">npj Quantum Inf.</a>:</strong> 25 April 2023
-+ <strong>Methods:</strong> Quantum Error Correction</details>
++ <strong>Published in <a href="https://doi.org/10.1038/s41534-023-00706-8">npj Quantum Inf.</a>:</strong> 25 April 2023</details>
 
 <details>
 <summary> (2023) <b>Robustness of Gauge Digitization to Quantum Noise</b> [<a href="https://arxiv.org/abs/2301.10207">arXiv</a>] [<a href="https://inspirehep.net/literature/2626033">INSPIRE</a>] <code>Expand</code><br> </summary>
@@ -3049,16 +3084,14 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/2697168"> Edoardo Ballini</a>, <a href="https://inspirehep.net/authors/2770919"> Julius Mildenberger</a>, <a href="https://inspirehep.net/authors/1887026"> Matteo M. Wauters</a>, <a href="https://inspirehep.net/authors/1272244"> Philipp Hauke</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2412.07844">arXiv:2412.07844</a>:</strong> 10 December 2024
-+ <strong>Published in <a href="https://doi.org/10.22331/q-2025-07-22-1802">Quantum 9, 1802 (2025)</a>:</strong> 22 July 2025
-+ <strong>Methods:</strong> Noise Mitigation</details>
++ <strong>Published in <a href="https://doi.org/10.22331/q-2025-07-22-1802">Quantum 9, 1802 (2025)</a>:</strong> 22 July 2025</details>
 
 <details>
 <summary> (2023) <b>Simulating $\mathbb{Z}_2$ lattice gauge theory on a quantum computer</b> [<a href="https://arxiv.org/abs/2305.02361">arXiv</a>] [<a href="https://doi.org/10.1103/PhysRevE.109.015307">DOI</a>] [<a href="https://inspirehep.net/literature/2656563">INSPIRE</a>] <code>Expand</code> </summary>
 
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/2849426"> Clement Charles</a>, <a href="https://inspirehep.net/authors/1645022"> Erik J. Gustafson</a>, <a href="https://inspirehep.net/authors/2426532"> Elizabeth Hardt</a>, <a href="https://inspirehep.net/authors/1645058"> Florian Herren</a>, <a href="https://inspirehep.net/authors/2960469"> Norman Hogan</a>, <a href="https://inspirehep.net/authors/1239062"> Henry Lamm</a>, <a href="https://inspirehep.net/authors/2656564"> Sara Starecheski</a>, <a href="https://inspirehep.net/authors/1021054"> Ruth S. Van de Water</a>, <a href="https://inspirehep.net/authors/1501833"> Michael L. Wagman</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2305.02361">arXiv:2305.02361</a>:</strong> 03 May 2023
-+ <strong>Published in <a href="https://doi.org/10.1103/PhysRevE.109.015307">Phys.Rev.E</a>:</strong> 26 January 2024
-+ <strong>Methods:</strong> Noise Mitigation</details>
++ <strong>Published in <a href="https://doi.org/10.1103/PhysRevE.109.015307">Phys.Rev.E</a>:</strong> 26 January 2024</details>
 
 ###  $\textbf{{\color{#9BC53D}Lattice Field Theories - Schwinger Model}}$
 
@@ -3067,16 +3100,14 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1419876"> Lena Funcke</a>, <a href="https://inspirehep.net/authors/1277625"> Tobias Hartung</a>, <a href="https://inspirehep.net/authors/1004503"> Karl Jansen</a>, <a href="https://inspirehep.net/authors/1885408"> Stefan Kühn</a>, <a href="https://inspirehep.net/authors/1885410"> Paolo Stornati</a>, <a href="https://inspirehep.net/authors/1502301"> Xiaoyang Wang</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2007.03663">arXiv:2007.03663</a>:</strong> 07 July 2020
-+ <strong>Published in <a href="https://doi.org/10.1103/PhysRevA.105.062404">Phys. Rev. A 105, 062404 (2022)</a>:</strong> 03 June 2022
-+ <strong>Methods:</strong> Noise Mitigation</details>
++ <strong>Published in <a href="https://doi.org/10.1103/PhysRevA.105.062404">Phys. Rev. A 105, 062404 (2022)</a>:</strong> 03 June 2022</details>
 
 <details>
 <summary> (2025) <b>Quantum error mitigation in optimized circuits for particle-density correlations in real-time dynamics of the Schwinger model</b> [<a href="https://arxiv.org/abs/2501.10831">arXiv</a>] [<a href="https://doi.org/10.3390/e27040427">DOI</a>] [<a href="https://inspirehep.net/literature/2871162">INSPIRE</a>] <code>Expand</code> </summary>
 
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1953526"> Domenico Pomarico</a>, <a href="https://inspirehep.net/authors/2841442"> Mahul Pandey</a>, <a href="https://inspirehep.net/authors/2808323"> Riccardo Cioli</a>, <a href="https://inspirehep.net/authors/2674576"> Federico Dell'Anna</a>, <a href="https://inspirehep.net/authors/994154"> Saverio Pascazio</a>, <a href="https://inspirehep.net/authors/1423975"> Francesco V. Pepe</a>, <a href="https://inspirehep.net/authors/1010462"> Paolo Facchi</a>, <a href="https://inspirehep.net/authors/1010673"> Elisa Ercolessi</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2501.10831">arXiv:2501.10831</a>:</strong> 18 January 2025
-+ <strong>Published in <a href="https://doi.org/10.3390/e27040427">Entropy</a>:</strong> 14 April 2025
-+ <strong>Methods:</strong> Noise Mitigation</details>
++ <strong>Published in <a href="https://doi.org/10.3390/e27040427">Entropy</a>:</strong> 14 April 2025</details>
 
 ###  $\textbf{{\color{#9BC53D}Nuclear Many-Body Physics - Nuclear Reactions and Response}}$
 
@@ -3085,8 +3116,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/2049082"> Oriel Kiss</a>, <a href="https://inspirehep.net/authors/1990556"> Michele Grossi</a>, <a href="https://inspirehep.net/authors/1514679"> Alessandro Roggero</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2401.13048">arXiv:2401.13048</a>:</strong> 23 January 2024
-+ <strong>Published in <a href="https://doi.org/10.1103/PhysRevD.111.034504">Phys. Rev. D 111, 034504 (2025)</a>:</strong> 01 February 2025
-+ <strong>Methods:</strong> Noise Mitigation</details>
++ <strong>Published in <a href="https://doi.org/10.1103/PhysRevD.111.034504">Phys. Rev. D 111, 034504 (2025)</a>:</strong> 01 February 2025</details>
 
 ###  $\textbf{{\color{#9BC53D}Crosslists}}$
 
@@ -3094,8 +3124,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 <summary> (2024) <b>Trapped-ion quantum simulation of the Fermi-Hubbard model as a lattice gauge theory using hardware-aware native gates</b> [<a href="https://arxiv.org/abs/2411.07778">arXiv</a>] [<a href="https://inspirehep.net/literature/2847530">INSPIRE</a>] <code>Expand</code><br> </summary>
 
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/2699004"> Dhruv Srinivasan</a>, <a href="https://inspirehep.net/authors/1898350"> Alex Beyer</a>, <a href="https://inspirehep.net/authors/1871168"> Daiwei Zhu</a>, <a href="https://inspirehep.net/authors/2512415"> Pranav Srikanth</a>, <a href="https://inspirehep.net/authors/2847532"> Spencer Churchill</a>, <a href="https://inspirehep.net/authors/2022720"> Kushagra Mehta</a>, <a href="https://inspirehep.net/authors/1949533"> Sashank Kaushik Sridhar</a>, <a href="https://inspirehep.net/authors/1014127"> Kushal Chakrabarti</a>, <a href="https://inspirehep.net/authors/2023361"> David W. Steuerman</a>, <a href="https://inspirehep.net/authors/2559878"> Nikhil Chopra</a> et al.
-+ <strong>Posted on <a href="https://arxiv.org/abs/2411.07778">arXiv:2411.07778</a>:</strong> 12 November 2024
-+ <strong>Methods:</strong> Noise Mitigation</details>
++ <strong>Posted on <a href="https://arxiv.org/abs/2411.07778">arXiv:2411.07778</a>:</strong> 12 November 2024</details>
 
 
 
@@ -3127,37 +3156,27 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1873518"> Gregory Quiroz</a>, <a href="https://inspirehep.net/authors/1873519"> Lauren Ice</a>, <a href="https://inspirehep.net/authors/1309026"> Andrea Delgado</a>, <a href="https://inspirehep.net/authors/1873520"> Travis S. Humble</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2011.11848">arXiv:2011.11848</a>:</strong> 23 November 2020
 + <strong>Published in <a href="https://doi.org/10.1016/j.nima.2021.165557">Nucl.Instrum.Meth.A</a>:</strong> 15 June 2021
-+ <strong>Methods:</strong> <a href="../README.md#qis-method-quantum-annealing">Quantum Annealing</a>; Quantum Associative Memory</details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-quantum-annealing">Quantum Annealing</a></details>
 
 <details>
 <summary> (2019) <b>Quantum Associative Memory in HEP Track Pattern Recognition</b> [<a href="https://arxiv.org/abs/1902.00498">arXiv</a>] [<a href="https://doi.org/10.1051/epjconf/201921401012">DOI</a>] [<a href="https://inspirehep.net/literature/1718110">INSPIRE</a>] <code>Expand</code> </summary>
 
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1070659"> Illya Shapoval</a>, <a href="https://inspirehep.net/authors/1014750"> Paolo Calafiura</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/1902.00498">arXiv:1902.00498</a>:</strong> 29 January 2019
-+ <strong>Published in <a href="https://doi.org/10.1051/epjconf/201921401012">EPJ Web of Conferences 214 (2019) 01012</a>:</strong> 2019
-+ <strong>Methods:</strong> Quantum Associative Memory</details>
++ <strong>Published in <a href="https://doi.org/10.1051/epjconf/201921401012">EPJ Web of Conferences 214 (2019) 01012</a>:</strong> 2019</details>
 
 <details>
 <summary> (2021) <b>Quantum speedup for track reconstruction in particle accelerators</b> [<a href="https://arxiv.org/abs/2104.11583">arXiv</a>] [<a href="https://doi.org/10.1103/PhysRevD.105.076012">DOI</a>] [<a href="https://inspirehep.net/literature/1860508">INSPIRE</a>] <code>Expand</code> </summary>
 
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1906752"> Duarte Magano</a>, <a href="https://inspirehep.net/authors/1045776"> Akshat Kumar</a>, <a href="https://inspirehep.net/authors/1917080"> Mārtiņš Kālis</a>, <a href="https://inspirehep.net/authors/1917082"> Andris Locāns</a>, <a href="https://inspirehep.net/authors/1917083"> Adam Glos</a>, <a href="https://inspirehep.net/authors/1917084"> Sagar Pratapsi</a>, <a href="https://inspirehep.net/authors/1287160"> Gonçalo Quinta</a>, <a href="https://inspirehep.net/authors/1917085"> Maksims Dimitrijevs</a>, <a href="https://inspirehep.net/authors/1917086"> Aleksander Rivošs</a>, <a href="https://inspirehep.net/authors/1017362"> Pedrame Bargassa</a> et al.
 + <strong>Posted on <a href="https://arxiv.org/abs/2104.11583">arXiv:2104.11583</a>:</strong> 23 April 2021
-+ <strong>Published in <a href="https://doi.org/10.1103/PhysRevD.105.076012">Physical Review D 105 (2022) 076012</a>:</strong> 01 April 2022
-+ <strong>Methods:</strong> Amplitude Amplification</details>
++ <strong>Published in <a href="https://doi.org/10.1103/PhysRevD.105.076012">Physical Review D 105 (2022) 076012</a>:</strong> 01 April 2022</details>
 
 <details>
 <summary> (2026) <b>Evaluating Quantum Kernel Methods for Track-Based Classification in High-Energy Physics</b> [<a href="https://arxiv.org/abs/2608.27333">arXiv</a>] [<a href="https://inspirehep.net/literature/3196969">INSPIRE</a>] <code>Expand</code><br> </summary>
 
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/2946607"> Emmanuel Billias</a>, <a href="https://inspirehep.net/authors/1950710"> Nikos Chrisochoides</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2608.27333">arXiv:2608.27333</a>:</strong> 27 August 2026</details>
-
-<details>
-<summary> (2021) <b>Hybrid Quantum Classical Graph Neural Networks for Particle Track Reconstruction</b> [<a href="https://arxiv.org/abs/2109.12636">arXiv</a>] [<a href="https://doi.org/10.1007/s42484-021-00055-9">DOI</a>] [<a href="https://inspirehep.net/literature/1929650">INSPIRE</a>] <code>Expand</code> </summary>
-
-+ <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1776884"> Cenk Tüysüz</a>, <a href="https://inspirehep.net/authors/1911704"> Carla Rieger</a>, <a href="https://inspirehep.net/authors/1259657"> Kristiane Novotny</a>, <a href="https://inspirehep.net/authors/1050516"> Bilge Demirköz</a>, <a href="https://inspirehep.net/authors/1054021"> Daniel Dobos</a>, <a href="https://inspirehep.net/authors/1050691"> Karolos Potamianos</a>, <a href="https://inspirehep.net/authors/1028732"> Sofia Vallecorsa</a>, <a href="https://inspirehep.net/authors/1023557"> Jean-Roch Vlimant</a>, <a href="https://inspirehep.net/authors/1929656"> Richard Forster</a>
-+ <strong>Posted on <a href="https://arxiv.org/abs/2109.12636">arXiv:2109.12636</a>:</strong> 26 September 2021
-+ <strong>Published in <a href="https://doi.org/10.1007/s42484-021-00055-9">Quantum Machine Intelligence</a>:</strong> 01 December 2021
-+ <strong>Methods:</strong> <a href="../README.md#qis-method-variational-quantum-algorithms-vqa">Variational Quantum Algorithms (VQA)</a></details>
 
 ###  $\textbf{{\color{#9BC53D}Data Analysis - Jet Reconstruction}}$
 
@@ -3193,15 +3212,6 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 + <strong>Posted on <a href="https://arxiv.org/abs/2602.22313">arXiv:2602.22313</a>:</strong> 25 February 2026
 + <strong>Published in <a href="https://doi.org/10.1103/h7mq-cbz4">Phys. Rev. D 113, 114508 (2026)</a>:</strong> 01 June 2026
 + <strong>Methods:</strong> <a href="../README.md#qis-method-variational-quantum-algorithms-vqa">Variational Quantum Algorithms (VQA)</a></details>
-
-###  $\textbf{{\color{#9BC53D}Lattice Field Theories - Gauge Theories}}$
-
-<details>
-<summary> (2022) <b>General quantum algorithms for Hamiltonian simulation with applications to a non-Abelian lattice gauge theory</b> [<a href="https://arxiv.org/abs/2212.14030">arXiv</a>] [<a href="https://doi.org/10.22331/q-2023-12-20-1213">DOI</a>] [<a href="https://inspirehep.net/literature/2618622">INSPIRE</a>] <code>Expand</code> </summary>
-
-+ <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1078382"> Zohreh Davoudi</a>, <a href="https://inspirehep.net/authors/1059168"> Alexander F. Shaw</a>, <a href="https://inspirehep.net/authors/1589984"> Jesse R. Stryker</a>
-+ <strong>Posted on <a href="https://arxiv.org/abs/2212.14030">arXiv:2212.14030</a>:</strong> 28 December 2022
-+ <strong>Published in <a href="https://doi.org/10.22331/q-2023-12-20-1213">Quantum 7, 1213 (2023)</a>:</strong> 20 December 2023</details>
 
 ###  $\textbf{{\color{#9BC53D}Lattice Field Theories - Schwinger Model}}$
 
@@ -3261,19 +3271,39 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 + <strong>Methods:</strong> <a href="../README.md#qis-method-variational-quantum-algorithms-vqa">Variational Quantum Algorithms (VQA)</a></details>
 
 <details>
-<summary> (2026) <b>Qubit-efficient variational algorithm for nuclear structure</b> [<a href="https://arxiv.org/abs/2605.30261">arXiv</a>] [<a href="https://inspirehep.net/literature/3162363">INSPIRE</a>] <code>Expand</code><br> </summary>
+<summary> (2026) <b>Qubit-efficient variational algorithm for nuclear structure</b> [<a href="https://arxiv.org/abs/2605.30261">arXiv</a>] [<a href="https://doi.org/10.1016/j.physletb.2026.141172">DOI</a>] [<a href="https://inspirehep.net/literature/3162363">INSPIRE</a>] <code>Expand</code> </summary>
 
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/2129280"> Chandan Sarma</a>, <a href="https://inspirehep.net/authors/1035109"> Paul Stevenson</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2605.30261">arXiv:2605.30261</a>:</strong> 28 May 2026
++ <strong>Published in <a href="https://doi.org/10.1016/j.physletb.2026.141172">Phys.Lett.B</a>:</strong> 18 November 2026
 + <strong>Methods:</strong> <a href="../README.md#qis-method-variational-quantum-algorithms-vqa">Variational Quantum Algorithms (VQA)</a></details>
 
 ###  $\textbf{{\color{#9BC53D}Crosslists}}$
+
+<details>
+<summary> (2021) <b>Hybrid Quantum Classical Graph Neural Networks for Particle Track Reconstruction</b> [<a href="https://arxiv.org/abs/2109.12636">arXiv</a>] [<a href="https://doi.org/10.1007/s42484-021-00055-9">DOI</a>] [<a href="https://inspirehep.net/literature/1929650">INSPIRE</a>] <code>Expand</code> </summary>
+
++ <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1776884"> Cenk Tüysüz</a>, <a href="https://inspirehep.net/authors/1911704"> Carla Rieger</a>, <a href="https://inspirehep.net/authors/1259657"> Kristiane Novotny</a>, <a href="https://inspirehep.net/authors/1050516"> Bilge Demirköz</a>, <a href="https://inspirehep.net/authors/1054021"> Daniel Dobos</a>, <a href="https://inspirehep.net/authors/1050691"> Karolos Potamianos</a>, <a href="https://inspirehep.net/authors/1028732"> Sofia Vallecorsa</a>, <a href="https://inspirehep.net/authors/1023557"> Jean-Roch Vlimant</a>, <a href="https://inspirehep.net/authors/1929656"> Richard Forster</a>
++ <strong>Posted on <a href="https://arxiv.org/abs/2109.12636">arXiv:2109.12636</a>:</strong> 26 September 2021
++ <strong>Published in <a href="https://doi.org/10.1007/s42484-021-00055-9">Quantum Machine Intelligence</a>:</strong> 01 December 2021
++ <strong>Methods:</strong> <a href="../README.md#qis-method-variational-quantum-algorithms-vqa">Variational Quantum Algorithms (VQA)</a></details>
+
+
 
 <details>
 <summary> (2021) <b>Lattice Quantum Chromodynamics and Electrodynamics on a Universal Quantum Computer</b> [<a href="https://arxiv.org/abs/2107.12769">arXiv</a>] [<a href="https://inspirehep.net/literature/1893456">INSPIRE</a>] <code>Expand</code><br> </summary>
 
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1893457"> Angus Kan</a>, <a href="https://inspirehep.net/authors/1893458"> Yunseong Nam</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2107.12769">arXiv:2107.12769</a>:</strong> 27 July 2021</details>
+
+
+
+<details>
+<summary> (2022) <b>General quantum algorithms for Hamiltonian simulation with applications to a non-Abelian lattice gauge theory</b> [<a href="https://arxiv.org/abs/2212.14030">arXiv</a>] [<a href="https://doi.org/10.22331/q-2023-12-20-1213">DOI</a>] [<a href="https://inspirehep.net/literature/2618622">INSPIRE</a>] <code>Expand</code> </summary>
+
++ <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1078382"> Zohreh Davoudi</a>, <a href="https://inspirehep.net/authors/1059168"> Alexander F. Shaw</a>, <a href="https://inspirehep.net/authors/1589984"> Jesse R. Stryker</a>
++ <strong>Posted on <a href="https://arxiv.org/abs/2212.14030">arXiv:2212.14030</a>:</strong> 28 December 2022
++ <strong>Published in <a href="https://doi.org/10.22331/q-2023-12-20-1213">Quantum 7, 1213 (2023)</a>:</strong> 20 December 2023</details>
 
 
 
@@ -3297,22 +3327,6 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 
 ##  $\textbf{{\color{#5BC0EB}Cross-Topic Overviews}}$
 
-###  $\textbf{{\color{#9BC53D}Data Analysis - Event Classification}}$
-
-<details>
-<summary> (2020) <b>Quantum Machine Learning in High Energy Physics</b> [<a href="https://arxiv.org/abs/2005.08582">arXiv</a>] [<a href="https://doi.org/10.1088/2632-2153/abc17d">DOI</a>] [<a href="https://inspirehep.net/literature/1796743">INSPIRE</a>] <code>Expand</code> </summary>
-
-+ <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1054873"> Wen Guan</a>, <a href="https://inspirehep.net/authors/1040364"> Gabriel Perdue</a>, <a href="https://inspirehep.net/authors/1902058"> Arthur Pesah</a>, <a href="https://inspirehep.net/authors/1972170"> Maria Schuld</a>, <a href="https://inspirehep.net/authors/986339"> Koji Terashi</a>, <a href="https://inspirehep.net/authors/1028732"> Sofia Vallecorsa</a>, <a href="https://inspirehep.net/authors/1023557"> Jean-Roch Vlimant</a>
-+ <strong>Posted on <a href="https://arxiv.org/abs/2005.08582">arXiv:2005.08582</a>:</strong> 18 May 2020
-+ <strong>Published in <a href="https://doi.org/10.1088/2632-2153/abc17d">Mach.Learn.Sci.Tech.</a>:</strong> 31 March 2021</details>
-
-<details>
-<summary> (2022) <b>Challenges and opportunities in quantum machine learning for high-energy physics</b> [<a href="https://doi.org/10.1038/s42254-022-00425-7">DOI</a>] [<a href="https://inspirehep.net/literature/2085107">INSPIRE</a>] <code>Expand</code><br> </summary>
-
-+ <strong>Authors:</strong> <a href="https://inspirehep.net/authors/983117"> Sau Lan Wu</a>, <a href="https://inspirehep.net/authors/1882248"> Shinjae Yoo</a>
-+ <strong>Published in <a href="https://doi.org/10.1038/s42254-022-00425-7">Nature Rev.Phys.</a>:</strong> 15 February 2022
-+ <strong>Methods:</strong> <a href="../README.md#qis-method-variational-quantum-algorithms-vqa">Variational Quantum Algorithms (VQA)</a></details>
-
 ###  $\textbf{{\color{#9BC53D}Data Analysis - Event Generation and Simulation}}$
 
 <details>
@@ -3327,7 +3341,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1017103"> Christian W. Bauer</a>, <a href="https://inspirehep.net/authors/1078382"> Zohreh Davoudi</a>, <a href="https://inspirehep.net/authors/1017575"> A. Baha Balantekin</a>, <a href="https://inspirehep.net/authors/1016431"> Tanmoy Bhattacharya</a>, <a href="https://inspirehep.net/authors/984325"> Marcela Carena</a>, <a href="https://inspirehep.net/authors/1887674"> Wibe A. de Jong</a>, <a href="https://inspirehep.net/authors/1063627"> Patrick Draper</a>, <a href="https://inspirehep.net/authors/1010867"> Aida El-Khadra</a>, <a href="https://inspirehep.net/authors/2064294"> Nate Gemelke</a>, <a href="https://inspirehep.net/authors/1028942"> Masanori Hanada</a> et al.
 + <strong>Posted on <a href="https://arxiv.org/abs/2204.03381">arXiv:2204.03381</a>:</strong> 07 April 2022
 + <strong>Published in <a href="https://doi.org/10.1103/PRXQuantum.4.027001">PRX Quantum 4, 027001, 2023</a>:</strong> 01 May 2023
-+ <strong>Methods:</strong> Tensor Networks</details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-tensor-networks">Tensor Networks</a></details>
 
 <details>
 <summary> (2022) <b>Snowmass Computational Frontier: Topical Group Report on Quantum Computing</b> [<a href="https://arxiv.org/abs/2209.06786">arXiv</a>] [<a href="https://inspirehep.net/literature/2151492">INSPIRE</a>] <code>Expand</code><br> </summary>
@@ -3379,8 +3393,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/991497"> Germán Rodrigo</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2401.16208">arXiv:2401.16208</a>:</strong> 29 January 2024
-+ <strong>Published in <a href="https://doi.org/10.5506/APhysPolBSupp.17.2-A14">Acta Phys.Polon.Supp.</a>:</strong> 2024
-+ <strong>Methods:</strong> Amplitude Amplification; Amplitude Estimation</details>
++ <strong>Published in <a href="https://doi.org/10.5506/APhysPolBSupp.17.2-A14">Acta Phys.Polon.Supp.</a>:</strong> 2024</details>
 
 ###  $\textbf{{\color{#9BC53D}Experimental Techniques - Detector Technologies}}$
 
@@ -3411,7 +3424,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1272246"> M. Dalmonte</a>, <a href="https://inspirehep.net/authors/1953270"> S. Montangero</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/1602.03776">arXiv:1602.03776</a>:</strong> 11 February 2016
 + <strong>Published in <a href="https://doi.org/10.1080/00107514.2016.1151199">Contemporary Physics 57 388 (2016)</a>:</strong> 09 March 2016
-+ <strong>Methods:</strong> Analog Quantum Simulation; Tensor Networks</details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-analog-quantum-simulation">Analog Quantum Simulation</a>; <a href="../README.md#qis-method-tensor-networks">Tensor Networks</a></details>
 
 <details>
 <summary> (2019) <b>Simulating Lattice Gauge Theories within Quantum Technologies</b> [<a href="https://arxiv.org/abs/1911.00003">arXiv</a>] [<a href="https://doi.org/10.1140/epjd/e2020-100571-8">DOI</a>] [<a href="https://inspirehep.net/literature/1762586">INSPIRE</a>] <code>Expand</code> </summary>
@@ -3419,14 +3432,14 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1017450"> M.C. Bañuls</a>, <a href="https://inspirehep.net/authors/1972456"> R. Blatt</a>, <a href="https://inspirehep.net/authors/2088552"> J. Catani</a>, <a href="https://inspirehep.net/authors/1020394"> A. Celi</a>, <a href="https://inspirehep.net/authors/1061696"> J.I. Cirac</a>, <a href="https://inspirehep.net/authors/1272246"> M. Dalmonte</a>, <a href="https://inspirehep.net/authors/2088553"> L. Fallani</a>, <a href="https://inspirehep.net/authors/1004503"> K. Jansen</a>, <a href="https://inspirehep.net/authors/1061248"> M. Lewenstein</a>, <a href="https://inspirehep.net/authors/1763536"> S. Montangero</a> et al.
 + <strong>Posted on <a href="https://arxiv.org/abs/1911.00003">arXiv:1911.00003</a>:</strong> 31 October 2019
 + <strong>Published in <a href="https://doi.org/10.1140/epjd/e2020-100571-8">Eur.Phys.J.D</a>:</strong> 04 August 2020
-+ <strong>Methods:</strong> Analog Quantum Simulation; Tensor Networks</details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-analog-quantum-simulation">Analog Quantum Simulation</a>; <a href="../README.md#qis-method-tensor-networks">Tensor Networks</a></details>
 
 <details>
 <summary> (2022) <b>Tensor networks for High Energy Physics: contribution to Snowmass 2021</b> [<a href="https://arxiv.org/abs/2203.04902">arXiv</a>] [<a href="https://inspirehep.net/literature/2048957">INSPIRE</a>] <code>Expand</code><br> </summary>
 
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/997658"> Yannick Meurice</a>, <a href="https://inspirehep.net/authors/994741"> James C. Osborn</a>, <a href="https://inspirehep.net/authors/2048959"> Ryo Sakai</a>, <a href="https://inspirehep.net/authors/1277630"> Judah Unmuth-Yockey</a>, <a href="https://inspirehep.net/authors/1014253"> Simon Catterall</a>, <a href="https://inspirehep.net/authors/1271502"> Rolando D. Somma</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2203.04902">arXiv:2203.04902</a>:</strong> 09 March 2022
-+ <strong>Methods:</strong> Tensor Networks</details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-tensor-networks">Tensor Networks</a></details>
 
 <details>
 <summary> (2024) <b>Quantum Simulating Nature's Fundamental Fields</b> [<a href="https://arxiv.org/abs/2404.06298">arXiv</a>] [<a href="https://doi.org/10.1038/s42254-023-00599-8">DOI</a>] [<a href="https://inspirehep.net/literature/2675039">INSPIRE</a>] <code>Expand</code> </summary>
@@ -3441,7 +3454,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1004763"> Etsuko Itou</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2508.03126">arXiv:2508.03126</a>:</strong> 05 August 2025
 + <strong>Published in <a href="https://doi.org/10.22323/1.500.0176">PoS</a>:</strong> 23 December 2025
-+ <strong>Methods:</strong> Tensor Networks</details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-tensor-networks">Tensor Networks</a></details>
 
 <details>
 <summary> (2023) <b>Review on Quantum Computing for Lattice Field Theory</b> [<a href="https://arxiv.org/abs/2302.00467">arXiv</a>] [<a href="https://doi.org/10.22323/1.430.0228">DOI</a>] [<a href="https://inspirehep.net/literature/2628722">INSPIRE</a>] <code>Expand</code> </summary>
@@ -3491,7 +3504,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1051565"> Thomas Faulkner</a>, <a href="https://inspirehep.net/authors/1029673"> Thomas Hartman</a>, <a href="https://inspirehep.net/authors/1019514"> Matthew Headrick</a>, <a href="https://inspirehep.net/authors/1019440"> Mukund Rangamani</a>, <a href="https://inspirehep.net/authors/1064843"> Brian Swingle</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2203.07117">arXiv:2203.07117</a>:</strong> 14 March 2022
-+ <strong>Methods:</strong> Tensor Networks</details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-tensor-networks">Tensor Networks</a></details>
 
 <details>
 <summary> (2022) <b>Minimal Entanglement and Emergent Symmetries in Low-energy QCD</b> [<a href="https://arxiv.org/abs/2210.12085">arXiv</a>] [<a href="https://doi.org/10.1103/PhysRevC.107.025204">DOI</a>] [<a href="https://inspirehep.net/literature/2169094">INSPIRE</a>] <code>Expand</code> </summary>
@@ -4361,7 +4374,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 ###  $\textbf{{\color{#9BC53D}Particle Scattering and Decays - Hadrons}}$
 
 <details>
-<summary> (2025) <b>Measurement of the Λ electric dipole moment with an entangled baryon-antibaryon system</b> [<a href="https://arxiv.org/abs/2506.19180">arXiv</a>] [<a href="https://doi.org/10.1126/science.adx7334">DOI</a>] [<a href="https://inspirehep.net/literature/2938333">INSPIRE</a>] <code>Expand</code> </summary>
+<summary> (2025) <b>Measurement of the Λ electric dipole moment with an entangled baryon-antibaryon system</b> [<a href="https://arxiv.org/abs/2506.19180">arXiv</a>] [<a href="https://doi.org/10.1126/science.adx7334">DOI</a>] [<a href="https://inspirehep.net/literature/3201422">INSPIRE</a>] <code>Expand</code> </summary>
 
 + <strong>Authors:</strong> BESIII Collaboration
 + <strong>Posted on <a href="https://arxiv.org/abs/2506.19180">arXiv:2506.19180</a>:</strong> 23 June 2025
@@ -4570,9 +4583,10 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 + <strong>Published in <a href="https://doi.org/10.1007/s11433-026-3063-4">Sci.China Phys.Mech.Astron.</a>:</strong> 24 September 2026</details>
 
 <details>
-<summary> (2026) <b>Exploring baryon semileptonic decays through polarization and entanglement</b> [<a href="https://doi.org/10.1038/s41586-026-10818-8">DOI</a>] [<a href="https://inspirehep.net/literature/3200050">INSPIRE</a>] <code>Expand</code><br> </summary>
+<summary> (2025) <b>Determination of CKM matrix element and axial vector form factors from weak decays of quantum-entangled strange baryons</b> [<a href="https://arxiv.org/abs/2509.09266">arXiv</a>] [<a href="https://doi.org/10.1038/s41586-026-10818-8">DOI</a>] [<a href="https://inspirehep.net/literature/3200050">INSPIRE</a>] <code>Expand</code> </summary>
 
 + <strong>Authors:</strong> BESIII Collaboration
++ <strong>Posted on <a href="https://arxiv.org/abs/2509.09266">arXiv:2509.09266</a>:</strong> 11 September 2025
 + <strong>Published in <a href="https://doi.org/10.1038/s41586-026-10818-8">Nature</a>:</strong> 02 September 2026</details>
 
 ###  $\textbf{{\color{#9BC53D}Particle Scattering and Decays - Charged Leptons}}$
@@ -4893,7 +4907,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1844184"> Adrien Florio</a>, <a href="https://inspirehep.net/authors/2833774"> David Frenklakh</a>, <a href="https://inspirehep.net/authors/1728369"> Sebastian Grieninger</a>, <a href="https://inspirehep.net/authors/1003098"> Dmitri E. Kharzeev</a>, <a href="https://inspirehep.net/authors/1808365"> Andrea Palermo</a>, <a href="https://inspirehep.net/authors/1409045"> Shuzhe Shi</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2506.14983">arXiv:2506.14983</a>:</strong> 17 June 2025
 + <strong>Published in <a href="https://doi.org/10.1103/sgrx-jpp9">Phys.Rev.D</a>:</strong> 01 November 2025
-+ <strong>Methods:</strong> Tensor Networks</details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-tensor-networks">Tensor Networks</a></details>
 
 
 
@@ -4911,7 +4925,8 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1897377"> Roland C. Farrell</a>, <a href="https://inspirehep.net/authors/1789348"> Marc Illa</a>, <a href="https://inspirehep.net/authors/990160"> Martin J. Savage</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2405.06620">arXiv:2405.06620</a>:</strong> 10 May 2024
-+ <strong>Published in <a href="https://doi.org/10.1103/PhysRevC.111.015202">Phys.Rev.C 111 (2025) 1, 015202</a>:</strong> 14 January 2025</details>
++ <strong>Published in <a href="https://doi.org/10.1103/PhysRevC.111.015202">Phys.Rev.C 111 (2025) 1, 015202</a>:</strong> 14 January 2025
++ <strong>Methods:</strong> <a href="../README.md#qis-method-variational-quantum-algorithms-vqa">Variational Quantum Algorithms (VQA)</a></details>
 
 
 
@@ -5052,7 +5067,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1728369"> Sebastian Grieninger</a>, <a href="https://inspirehep.net/authors/990160"> Martin J. Savage</a>, <a href="https://inspirehep.net/authors/2106014"> Nikita A. Zemlevskiy</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2601.08825">arXiv:2601.08825</a>:</strong> 13 January 2026
-+ <strong>Methods:</strong> Tensor Networks</details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-tensor-networks">Tensor Networks</a></details>
 
 ###  $\textbf{{\color{#9BC53D}Neutrino Physics - Collective Flavor Dynamics}}$
 
@@ -5415,7 +5430,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1051565"> Thomas Faulkner</a>, <a href="https://inspirehep.net/authors/1029673"> Thomas Hartman</a>, <a href="https://inspirehep.net/authors/1019514"> Matthew Headrick</a>, <a href="https://inspirehep.net/authors/1019440"> Mukund Rangamani</a>, <a href="https://inspirehep.net/authors/1064843"> Brian Swingle</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2203.07117">arXiv:2203.07117</a>:</strong> 14 March 2022
-+ <strong>Methods:</strong> Tensor Networks</details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-tensor-networks">Tensor Networks</a></details>
 
 
 
@@ -5425,7 +5440,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1017450"> Mari Carmen Bañuls</a>, <a href="https://inspirehep.net/authors/1052612"> Krzysztof Cichy</a>, <a href="https://inspirehep.net/authors/1061696"> J. Ignacio Cirac</a>, <a href="https://inspirehep.net/authors/1004503"> Karl Jansen</a>, <a href="https://inspirehep.net/authors/1885408"> Stefan Kühn</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/1707.06434">arXiv:1707.06434</a>:</strong> 20 July 2017
 + <strong>Published in <a href="https://doi.org/10.1103/PhysRevX.7.041046">Phys.Rev.X</a>:</strong> 28 November 2017
-+ <strong>Methods:</strong> Tensor Networks</details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-tensor-networks">Tensor Networks</a></details>
 
 
 
@@ -5444,7 +5459,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/2906570"> Zoha Laraib</a>, <a href="https://inspirehep.net/authors/1699129"> Sherwood Richers</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2511.16506">arXiv:2511.16506</a>:</strong> 20 November 2025
 + <strong>Published in <a href="https://doi.org/10.1103/jdzt-jhy2">Phys. Rev. D 112, 123045, 2025</a>:</strong> 15 December 2025
-+ <strong>Methods:</strong> Tensor Networks</details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-tensor-networks">Tensor Networks</a></details>
 
 
 
@@ -5758,15 +5773,6 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 + <strong>Posted on <a href="https://arxiv.org/abs/2411.11490">arXiv:2411.11490</a>:</strong> 18 November 2024
 + <strong>Published in <a href="https://doi.org/10.1007/JHEP06(2025)029">JHEP</a>:</strong> 04 June 2025</details>
 
-###  $\textbf{{\color{#9BC53D}Lattice Field Theories - Schwinger Model}}$
-
-<details>
-<summary> (2024) <b>Real-time Dynamics of the Schwinger Model as an Open Quantum System with Neural Density Operators</b> [<a href="https://arxiv.org/abs/2402.06607">arXiv</a>] [<a href="https://doi.org/10.1007/JHEP06(2024)211">DOI</a>] [<a href="https://inspirehep.net/literature/2756990">INSPIRE</a>] <code>Expand</code> </summary>
-
-+ <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1684459"> Joshua Lin</a>, <a href="https://inspirehep.net/authors/1886969"> Di Luo</a>, <a href="https://inspirehep.net/authors/1470862"> Xiaojun Yao</a>, <a href="https://inspirehep.net/authors/1091403"> Phiala E. Shanahan</a>
-+ <strong>Posted on <a href="https://arxiv.org/abs/2402.06607">arXiv:2402.06607</a>:</strong> 09 February 2024
-+ <strong>Published in <a href="https://doi.org/10.1007/JHEP06(2024)211">JHEP</a>:</strong> 28 June 2024</details>
-
 ###  $\textbf{{\color{#9BC53D}Neutrino Physics - Oscillations and Propagation}}$
 
 <details>
@@ -6068,6 +6074,15 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 ###  $\textbf{{\color{#9BC53D}Crosslists}}$
 
 <details>
+<summary> (2024) <b>Real-time Dynamics of the Schwinger Model as an Open Quantum System with Neural Density Operators</b> [<a href="https://arxiv.org/abs/2402.06607">arXiv</a>] [<a href="https://doi.org/10.1007/JHEP06(2024)211">DOI</a>] [<a href="https://inspirehep.net/literature/2756990">INSPIRE</a>] <code>Expand</code> </summary>
+
++ <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1684459"> Joshua Lin</a>, <a href="https://inspirehep.net/authors/1886969"> Di Luo</a>, <a href="https://inspirehep.net/authors/1470862"> Xiaojun Yao</a>, <a href="https://inspirehep.net/authors/1091403"> Phiala E. Shanahan</a>
++ <strong>Posted on <a href="https://arxiv.org/abs/2402.06607">arXiv:2402.06607</a>:</strong> 09 February 2024
++ <strong>Published in <a href="https://doi.org/10.1007/JHEP06(2024)211">JHEP</a>:</strong> 28 June 2024</details>
+
+
+
+<details>
 <summary> (2006) <b>An open--quantum--system formulation of particle decay</b> [<a href="https://arxiv.org/abs/quant-ph/0602116">arXiv</a>] [<a href="https://doi.org/10.1103/PhysRevA.73.054101">DOI</a>] [<a href="https://inspirehep.net/literature/729754">INSPIRE</a>] <code>Expand</code> </summary>
 
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1016532"> Reinhold A. Bertlmann</a>, <a href="https://inspirehep.net/authors/1007515"> Walter Grimus</a>, <a href="https://inspirehep.net/authors/1006055"> Beatrix C. Hiesmayr</a>
@@ -6235,10 +6250,11 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 ###  $\textbf{{\color{#9BC53D}Particle Scattering and Decays - Photons}}$
 
 <details>
-<summary> (2026) <b>High Energy Photon Polarimetry at Lepton Colliders: Quantum Information from Converted Photons</b> [<a href="https://arxiv.org/abs/2607.08816">arXiv</a>] [<a href="https://inspirehep.net/literature/3179608">INSPIRE</a>] <code>Expand</code><br> </summary>
+<summary> (2026) <b>High Energy Photon Polarimetry at Lepton Colliders: Quantum Information from Converted Photons</b> [<a href="https://arxiv.org/abs/2607.08816">arXiv</a>] [<a href="https://doi.org/10.1103/nn51-zg5k">DOI</a>] [<a href="https://inspirehep.net/literature/3179608">INSPIRE</a>] <code>Expand</code> </summary>
 
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1823109"> Carlos Henrique de Lima</a>, <a href="https://inspirehep.net/authors/1751811"> Navin McGinnis</a>, <a href="https://inspirehep.net/authors/1046699"> David McKeen</a>
-+ <strong>Posted on <a href="https://arxiv.org/abs/2607.08816">arXiv:2607.08816</a>:</strong> 09 July 2026</details>
++ <strong>Posted on <a href="https://arxiv.org/abs/2607.08816">arXiv:2607.08816</a>:</strong> 09 July 2026
++ <strong>Published in <a href="https://doi.org/10.1103/nn51-zg5k">Phys.Rev.D</a>:</strong> 30 November 2026</details>
 
 ###  $\textbf{{\color{#9BC53D}Particle Scattering and Decays - General Methods}}$
 
@@ -6309,9 +6325,10 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 
 
 <details>
-<summary> (2026) <b>Exploring baryon semileptonic decays through polarization and entanglement</b> [<a href="https://doi.org/10.1038/s41586-026-10818-8">DOI</a>] [<a href="https://inspirehep.net/literature/3200050">INSPIRE</a>] <code>Expand</code><br> </summary>
+<summary> (2025) <b>Determination of CKM matrix element and axial vector form factors from weak decays of quantum-entangled strange baryons</b> [<a href="https://arxiv.org/abs/2509.09266">arXiv</a>] [<a href="https://doi.org/10.1038/s41586-026-10818-8">DOI</a>] [<a href="https://inspirehep.net/literature/3200050">INSPIRE</a>] <code>Expand</code> </summary>
 
 + <strong>Authors:</strong> BESIII Collaboration
++ <strong>Posted on <a href="https://arxiv.org/abs/2509.09266">arXiv:2509.09266</a>:</strong> 11 September 2025
 + <strong>Published in <a href="https://doi.org/10.1038/s41586-026-10818-8">Nature</a>:</strong> 02 September 2026</details>
 
 
@@ -6928,7 +6945,7 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 <details>
 <summary> (2019) <b>ZAIGA: Zhaoshan Long-baseline Atom Interferometer Gravitation Antenna</b> [<a href="https://arxiv.org/abs/1903.09288">arXiv</a>] [<a href="https://doi.org/10.1142/S0218271819400054">DOI</a>] [<a href="https://inspirehep.net/literature/1726832">INSPIRE</a>] <code>Expand</code> </summary>
 
-+ <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1055994"> Ming-Sheng Zhan</a>, <a href="https://inspirehep.net/authors/2705127"> Jin Wang</a>, <a href="https://inspirehep.net/authors/995739"> Wei-Tou Ni</a>, <a href="https://inspirehep.net/authors/2938671"> Dong-Feng Gao</a>, <a href="https://inspirehep.net/authors/2046066"> Gang Wang</a>, <a href="https://inspirehep.net/authors/2345684"> Ling-Xiang He</a>, <a href="https://inspirehep.net/authors/1043023"> Run-Bing Li</a>, <a href="https://inspirehep.net/authors/982093"> Lin Zhou</a>, <a href="https://inspirehep.net/authors/1481091"> Xi Chen</a>, <a href="https://inspirehep.net/authors/2037754"> Jia-Qi Zhong</a> et al.
++ <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1055994"> Ming-Sheng Zhan</a>, <a href="https://inspirehep.net/authors/2705127"> Jin Wang</a>, <a href="https://inspirehep.net/authors/995739"> Wei-Tou Ni</a>, <a href="https://inspirehep.net/authors/1885411"> Dong-Feng Gao</a>, <a href="https://inspirehep.net/authors/2046066"> Gang Wang</a>, <a href="https://inspirehep.net/authors/2345684"> Ling-Xiang He</a>, <a href="https://inspirehep.net/authors/1043023"> Run-Bing Li</a>, <a href="https://inspirehep.net/authors/982093"> Lin Zhou</a>, <a href="https://inspirehep.net/authors/1481091"> Xi Chen</a>, <a href="https://inspirehep.net/authors/2037754"> Jia-Qi Zhong</a> et al.
 + <strong>Posted on <a href="https://arxiv.org/abs/1903.09288">arXiv:1903.09288</a>:</strong> 21 March 2019
 + <strong>Published in <a href="https://doi.org/10.1142/S0218271819400054">Int.J.Mod.Phys.D</a>:</strong> 02 July 2019</details>
 
@@ -8276,20 +8293,21 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/2966544"> Xiangjun Tan</a>, <a href="https://inspirehep.net/authors/2010358"> Zhanning Wang</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2605.17457">arXiv:2605.17457</a>:</strong> 17 May 2026
-+ <strong>Published in <a href="https://doi.org/10.1103/2y5c-x1kz">Phys.Rev.D</a>:</strong> 01 June 2026
-+ <strong>Methods:</strong> Quantum Error Correction</details>
++ <strong>Published in <a href="https://doi.org/10.1103/2y5c-x1kz">Phys.Rev.D</a>:</strong> 01 June 2026</details>
 
 <details>
-<summary> (2026) <b>Coherent collective response in many-qubit systems for dark matter detection</b> [<a href="https://arxiv.org/abs/2606.26736">arXiv</a>] [<a href="https://inspirehep.net/literature/3173033">INSPIRE</a>] <code>Expand</code><br> </summary>
+<summary> (2026) <b>Coherent collective response in many-qubit systems for dark matter detection</b> [<a href="https://arxiv.org/abs/2606.26736">arXiv</a>] [<a href="https://doi.org/10.1103/vztf-s6t6">DOI</a>] [<a href="https://inspirehep.net/literature/3173033">INSPIRE</a>] <code>Expand</code> </summary>
 
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1002736"> Ryuichiro Kitano</a>, <a href="https://inspirehep.net/authors/2660814"> Ryoto Takai</a>
-+ <strong>Posted on <a href="https://arxiv.org/abs/2606.26736">arXiv:2606.26736</a>:</strong> 25 June 2026</details>
++ <strong>Posted on <a href="https://arxiv.org/abs/2606.26736">arXiv:2606.26736</a>:</strong> 25 June 2026
++ <strong>Published in <a href="https://doi.org/10.1103/vztf-s6t6">PRD 114 (2026) 115017</a>:</strong> 01 December 2026</details>
 
 <details>
 <summary> (2026) <b>Multiparameter sensing of axion dark matter with superconducting-qubit networks</b> [<a href="https://arxiv.org/abs/2609.20254">arXiv</a>] [<a href="https://doi.org/10.1103/4s26-75w2">DOI</a>] [<a href="https://inspirehep.net/literature/3204893">INSPIRE</a>] <code>Expand</code> </summary>
 
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1960440"> Le Bin Ho</a>
-+ <strong>Posted on <a href="https://arxiv.org/abs/2609.20254">arXiv:2609.20254</a>:</strong> 28 July 2026</details>
++ <strong>Posted on <a href="https://arxiv.org/abs/2609.20254">arXiv:2609.20254</a>:</strong> 28 July 2026
++ <strong>Published in <a href="https://doi.org/10.1103/4s26-75w2">Physical Review D (2026)</a>:</strong> 15 November 2026</details>
 
 <details>
 <summary> (2011) <b>Design and performance of the ADMX SQUID-based microwave receiver</b> [<a href="https://arxiv.org/abs/1105.4203">arXiv</a>] [<a href="https://doi.org/10.1016/j.nima.2011.07.019">DOI</a>] [<a href="https://inspirehep.net/literature/901005">INSPIRE</a>] <code>Expand</code> </summary>
@@ -8803,13 +8821,12 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1329898"> Hajime Fukuda</a>, <a href="https://inspirehep.net/authors/996781"> Takeo Moroi</a>, <a href="https://inspirehep.net/authors/2680252"> Thanaporn Sichanugrist</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2511.03253">arXiv:2511.03253</a>:</strong> 05 November 2025
-+ <strong>Published in <a href="https://doi.org/10.1103/yxld-zwpq">Phys.Rev.Lett.</a>:</strong> 08 July 2026
-+ <strong>Methods:</strong> Noise Mitigation</details>
++ <strong>Published in <a href="https://doi.org/10.1103/yxld-zwpq">Phys.Rev.Lett.</a>:</strong> 08 July 2026</details>
 
 ###  $\textbf{{\color{#9BC53D}Dark Matter - Particle-like Dark Matter}}$
 
 <details>
-<summary> (2026) <b>Matter-Wave Interferometers as Open-System Dark Matter Detectors</b> [<a href="https://arxiv.org/abs/2606.00237">arXiv</a>] [<a href="https://inspirehep.net/literature/3164280">INSPIRE</a>] <code>Expand</code><br> </summary>
+<summary> (2026) <b>Matter-wave Interferometers as Open-system Dark Matter Detectors</b> [<a href="https://arxiv.org/abs/2606.00237">arXiv</a>] [<a href="https://inspirehep.net/literature/3164280">INSPIRE</a>] <code>Expand</code><br> </summary>
 
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1767946"> Leonardo Badurina</a>, <a href="https://inspirehep.net/authors/1020087"> Kathryn M. Zurek</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2606.00237">arXiv:2606.00237</a>:</strong> 29 May 2026</details>
@@ -8974,10 +8991,11 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 
 
 <details>
-<summary> (2026) <b>Coherent collective response in many-qubit systems for dark matter detection</b> [<a href="https://arxiv.org/abs/2606.26736">arXiv</a>] [<a href="https://inspirehep.net/literature/3173033">INSPIRE</a>] <code>Expand</code><br> </summary>
+<summary> (2026) <b>Coherent collective response in many-qubit systems for dark matter detection</b> [<a href="https://arxiv.org/abs/2606.26736">arXiv</a>] [<a href="https://doi.org/10.1103/vztf-s6t6">DOI</a>] [<a href="https://inspirehep.net/literature/3173033">INSPIRE</a>] <code>Expand</code> </summary>
 
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1002736"> Ryuichiro Kitano</a>, <a href="https://inspirehep.net/authors/2660814"> Ryoto Takai</a>
-+ <strong>Posted on <a href="https://arxiv.org/abs/2606.26736">arXiv:2606.26736</a>:</strong> 25 June 2026</details>
++ <strong>Posted on <a href="https://arxiv.org/abs/2606.26736">arXiv:2606.26736</a>:</strong> 25 June 2026
++ <strong>Published in <a href="https://doi.org/10.1103/vztf-s6t6">PRD 114 (2026) 115017</a>:</strong> 01 December 2026</details>
 
 
 
@@ -8985,7 +9003,8 @@ For quantum computing papers, start with the goal of the calculation. Quantum Si
 <summary> (2026) <b>Multiparameter sensing of axion dark matter with superconducting-qubit networks</b> [<a href="https://arxiv.org/abs/2609.20254">arXiv</a>] [<a href="https://doi.org/10.1103/4s26-75w2">DOI</a>] [<a href="https://inspirehep.net/literature/3204893">INSPIRE</a>] <code>Expand</code> </summary>
 
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1960440"> Le Bin Ho</a>
-+ <strong>Posted on <a href="https://arxiv.org/abs/2609.20254">arXiv:2609.20254</a>:</strong> 28 July 2026</details>
++ <strong>Posted on <a href="https://arxiv.org/abs/2609.20254">arXiv:2609.20254</a>:</strong> 28 July 2026
++ <strong>Published in <a href="https://doi.org/10.1103/4s26-75w2">Physical Review D (2026)</a>:</strong> 15 November 2026</details>
 
 
 

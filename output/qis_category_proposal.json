@@ -1,12 +1,12 @@
 {
   "proposal": "Classify by the goal of the calculation",
   "date": "2026-12-15",
-  "scope": "The current computing index contains 409 papers. Three additional papers would enter it. Five further boundary checks retain their existing entries. Both lists give the primary entry first.",
+  "scope": "The computing index before this proposal contains 409 papers. Four additional papers would enter it. Four further boundary checks retain their existing entries. Both lists give the primary entry first.",
   "categories": {
-    "S1": "Quantum Simulation - Equilibrium Properties and Spectra",
-    "S2": "Quantum Simulation - Real-Time Dynamics",
-    "S3": "Quantum Simulation - Matrix Elements and Correlation Functions",
-    "S4": "Quantum Simulation - Quantum Sampling",
+    "S1": "Simulation of Quantum Systems - Equilibrium Properties and Spectra",
+    "S2": "Simulation of Quantum Systems - Real-Time Dynamics",
+    "S3": "Simulation of Quantum Systems - Matrix Elements and Correlation Functions",
+    "S4": "Simulation of Quantum Systems - Quantum Sampling",
     "L1": "Quantum Machine Learning - Classification and Regression",
     "L2": "Quantum Machine Learning - Representation Learning and Anomaly Detection",
     "L3": "Quantum Machine Learning - Generative Modeling",
@@ -37,7 +37,7 @@
         "Quantum Algorithms - Hamiltonian Simulation and Time Evolution"
       ],
       "proposed": [
-        "Quantum Simulation - Real-Time Dynamics"
+        "Simulation of Quantum Systems - Real-Time Dynamics"
       ],
       "methods": [
         "Analog Quantum Simulation"
@@ -78,7 +78,7 @@
         "Quantum Algorithms - Hamiltonian Simulation and Time Evolution"
       ],
       "proposed": [
-        "Quantum Simulation - Real-Time Dynamics"
+        "Simulation of Quantum Systems - Real-Time Dynamics"
       ],
       "methods": []
     },
@@ -116,7 +116,7 @@
         "Quantum Algorithms - Hamiltonian Simulation and Time Evolution"
       ],
       "proposed": [
-        "Quantum Simulation - Quantum Sampling"
+        "Simulation of Quantum Systems - Quantum Sampling"
       ],
       "methods": []
     },
@@ -134,7 +134,7 @@
         "Computing Paradigms - Analog Quantum Simulators"
       ],
       "proposed": [
-        "Quantum Simulation - Quantum Sampling"
+        "Simulation of Quantum Systems - Quantum Sampling"
       ],
       "methods": []
     },
@@ -193,7 +193,7 @@
         "Quantum Algorithms - Ground States and Eigenvalue Estimation"
       ],
       "proposed": [
-        "Quantum Simulation - Equilibrium Properties and Spectra"
+        "Simulation of Quantum Systems - Equilibrium Properties and Spectra"
       ],
       "methods": [
         "Tensor Networks"
@@ -233,7 +233,7 @@
         "Computing Paradigms - Tensor Network Methods"
       ],
       "proposed": [
-        "Quantum Simulation - Equilibrium Properties and Spectra"
+        "Simulation of Quantum Systems - Equilibrium Properties and Spectra"
       ],
       "methods": [
         "Tensor Networks"
@@ -253,7 +253,7 @@
         "Quantum Algorithms - Hamiltonian Simulation and Time Evolution"
       ],
       "proposed": [
-        "Quantum Simulation - Quantum Sampling"
+        "Simulation of Quantum Systems - Quantum Sampling"
       ],
       "methods": []
     },
@@ -292,7 +292,7 @@
       ],
       "proposed": [
         "Quantum Computing Methods - Representations and Encodings",
-        "Quantum Simulation - Equilibrium Properties and Spectra"
+        "Simulation of Quantum Systems - Equilibrium Properties and Spectra"
       ],
       "methods": [
         "Tensor Networks"
@@ -312,7 +312,7 @@
         "Computing Paradigms - Tensor Network Methods"
       ],
       "proposed": [
-        "Quantum Simulation - Equilibrium Properties and Spectra"
+        "Simulation of Quantum Systems - Equilibrium Properties and Spectra"
       ],
       "methods": [
         "Tensor Networks"
@@ -374,7 +374,7 @@
         "Computing Paradigms - Tensor Network Methods"
       ],
       "proposed": [
-        "Quantum Simulation - Equilibrium Properties and Spectra"
+        "Simulation of Quantum Systems - Equilibrium Properties and Spectra"
       ],
       "methods": [
         "Tensor Networks"
@@ -417,7 +417,7 @@
         "Quantum Machine Learning - Variational Quantum Algorithms"
       ],
       "proposed": [
-        "Quantum Simulation - Equilibrium Properties and Spectra"
+        "Simulation of Quantum Systems - Equilibrium Properties and Spectra"
       ],
       "methods": [
         "Tensor Networks"
@@ -438,7 +438,7 @@
         "Quantum Information - Entanglement and Bell Nonlocality"
       ],
       "proposed": [
-        "Quantum Simulation - Real-Time Dynamics",
+        "Simulation of Quantum Systems - Real-Time Dynamics",
         "Quantum Information - Entanglement and Bell Nonlocality"
       ],
       "methods": []
@@ -457,7 +457,7 @@
         "Computing Paradigms - Tensor Network Methods"
       ],
       "proposed": [
-        "Quantum Simulation - Equilibrium Properties and Spectra"
+        "Simulation of Quantum Systems - Equilibrium Properties and Spectra"
       ],
       "methods": [
         "Tensor Networks"
@@ -478,7 +478,7 @@
         "Quantum Algorithms - Hamiltonian Simulation and Time Evolution"
       ],
       "proposed": [
-        "Quantum Simulation - Real-Time Dynamics"
+        "Simulation of Quantum Systems - Real-Time Dynamics"
       ],
       "methods": [
         "Tensor Networks"
@@ -502,7 +502,7 @@
       ],
       "proposed": [
         "Quantum Computing Methods - Representations and Encodings",
-        "Quantum Simulation - Equilibrium Properties and Spectra",
+        "Simulation of Quantum Systems - Equilibrium Properties and Spectra",
         "Quantum Information - Entanglement Entropy and Complexity"
       ],
       "methods": [
@@ -563,7 +563,7 @@
         "Quantum Machine Learning - Variational Quantum Algorithms"
       ],
       "proposed": [
-        "Quantum Simulation - Equilibrium Properties and Spectra"
+        "Simulation of Quantum Systems - Equilibrium Properties and Spectra"
       ],
       "methods": [
         "Variational Quantum Algorithms (VQA)"
@@ -603,7 +603,7 @@
         "Quantum Machine Learning - Variational Quantum Algorithms"
       ],
       "proposed": [
-        "Quantum Simulation - Real-Time Dynamics"
+        "Simulation of Quantum Systems - Real-Time Dynamics"
       ],
       "methods": [
         "Variational Quantum Algorithms (VQA)"
@@ -623,7 +623,7 @@
         "Quantum Algorithms - Ground States and Eigenvalue Estimation"
       ],
       "proposed": [
-        "Quantum Simulation - Matrix Elements and Correlation Functions"
+        "Simulation of Quantum Systems - Matrix Elements and Correlation Functions"
       ],
       "methods": []
     },
@@ -680,7 +680,7 @@
         "Computing Paradigms - Tensor Network Methods"
       ],
       "proposed": [
-        "Quantum Simulation - Equilibrium Properties and Spectra"
+        "Simulation of Quantum Systems - Equilibrium Properties and Spectra"
       ],
       "methods": [
         "Tensor Networks"
@@ -772,7 +772,7 @@
         "Computing Paradigms - Tensor Network Methods"
       ],
       "proposed": [
-        "Quantum Simulation - Equilibrium Properties and Spectra"
+        "Simulation of Quantum Systems - Equilibrium Properties and Spectra"
       ],
       "methods": [
         "Tensor Networks"
@@ -794,9 +794,7 @@
       "proposed": [
         "Quantum Computing Methods - Benchmarking and Resource Estimation"
       ],
-      "methods": [
-        "Quantum Associative Memory"
-      ]
+      "methods": []
     },
     "1721425": {
       "title": "A pattern recognition algorithm for quantum annealers",
@@ -834,7 +832,7 @@
       ],
       "proposed": [
         "Quantum Computing Methods - Simulator and System Design",
-        "Quantum Simulation - Real-Time Dynamics"
+        "Simulation of Quantum Systems - Real-Time Dynamics"
       ],
       "methods": [
         "Analog Quantum Simulation"
@@ -879,8 +877,8 @@
         "Quantum Algorithms - Hamiltonian Simulation and Time Evolution"
       ],
       "proposed": [
-        "Quantum Simulation - Real-Time Dynamics",
-        "Quantum Simulation - Matrix Elements and Correlation Functions"
+        "Simulation of Quantum Systems - Real-Time Dynamics",
+        "Simulation of Quantum Systems - Matrix Elements and Correlation Functions"
       ],
       "methods": []
     },
@@ -918,7 +916,7 @@
         "Quantum Algorithms - Hamiltonian Simulation and Time Evolution"
       ],
       "proposed": [
-        "Quantum Simulation - Quantum Sampling"
+        "Simulation of Quantum Systems - Quantum Sampling"
       ],
       "methods": []
     },
@@ -936,7 +934,7 @@
         "Computing Paradigms - Analog Quantum Simulators"
       ],
       "proposed": [
-        "Quantum Simulation - Equilibrium Properties and Spectra"
+        "Simulation of Quantum Systems - Equilibrium Properties and Spectra"
       ],
       "methods": []
     },
@@ -954,7 +952,7 @@
         "Quantum Algorithms - Hamiltonian Simulation and Time Evolution"
       ],
       "proposed": [
-        "Quantum Simulation - Real-Time Dynamics"
+        "Simulation of Quantum Systems - Real-Time Dynamics"
       ],
       "methods": []
     },
@@ -1009,7 +1007,7 @@
         "Computing Paradigms - Tensor Network Methods"
       ],
       "proposed": [
-        "Quantum Simulation - Equilibrium Properties and Spectra"
+        "Simulation of Quantum Systems - Equilibrium Properties and Spectra"
       ],
       "methods": [
         "Tensor Networks"
@@ -1052,7 +1050,7 @@
         "Quantum Search, Optimization and Estimation - Search and Combinatorial Optimization"
       ],
       "methods": [
-        "Annealing-Inspired Optimization"
+        "Quantum Annealing"
       ]
     },
     "1749714": {
@@ -1131,8 +1129,7 @@
         "Quantum Search, Optimization and Estimation - Search and Combinatorial Optimization"
       ],
       "methods": [
-        "Quantum Annealing",
-        "Amplitude Amplification"
+        "Quantum Annealing"
       ]
     },
     "1762586": {
@@ -1175,7 +1172,7 @@
       ],
       "proposed": [
         "Quantum Computing Methods - Representations and Encodings",
-        "Quantum Simulation - Equilibrium Properties and Spectra"
+        "Simulation of Quantum Systems - Equilibrium Properties and Spectra"
       ],
       "methods": [
         "Tensor Networks"
@@ -1234,8 +1231,8 @@
         "Quantum Algorithms - Ground States and Eigenvalue Estimation"
       ],
       "proposed": [
-        "Quantum Simulation - Matrix Elements and Correlation Functions",
-        "Quantum Simulation - Equilibrium Properties and Spectra"
+        "Simulation of Quantum Systems - Matrix Elements and Correlation Functions",
+        "Simulation of Quantum Systems - Equilibrium Properties and Spectra"
       ],
       "methods": [
         "Variational Quantum Algorithms (VQA)"
@@ -1274,7 +1271,7 @@
         "Quantum Algorithms - Hamiltonian Simulation and Time Evolution"
       ],
       "proposed": [
-        "Quantum Simulation - Equilibrium Properties and Spectra"
+        "Simulation of Quantum Systems - Equilibrium Properties and Spectra"
       ],
       "methods": []
     },
@@ -1293,7 +1290,7 @@
         "Quantum Algorithms - Hamiltonian Simulation and Time Evolution"
       ],
       "proposed": [
-        "Quantum Simulation - Real-Time Dynamics"
+        "Simulation of Quantum Systems - Real-Time Dynamics"
       ],
       "methods": []
     },
@@ -1349,7 +1346,7 @@
         "Quantum Algorithms - Hamiltonian Simulation and Time Evolution"
       ],
       "proposed": [
-        "Quantum Simulation - Real-Time Dynamics"
+        "Simulation of Quantum Systems - Real-Time Dynamics"
       ],
       "methods": []
     },
@@ -1420,7 +1417,7 @@
       "source": "https://inspirehep.net/literature/1796743",
       "abstract_available": true,
       "entry": "computing primary",
-      "reason": "The review surveys early proposals for quantum machine learning across particle physics applications.",
+      "reason": "The review covers early applications of quantum machine learning, with event classification and track reconstruction as the main examples.",
       "provisional": false,
       "change": "primary label",
       "before": [
@@ -1428,9 +1425,12 @@
         "Quantum Machine Learning - Variational Quantum Algorithms"
       ],
       "proposed": [
-        "Cross-Topic Overviews"
+        "Quantum Machine Learning - Classification and Regression"
       ],
-      "methods": []
+      "methods": [
+        "Quantum Annealing",
+        "Variational Quantum Algorithms (VQA)"
+      ]
     },
     "1797219": {
       "title": "Toward scalable simulations of Lattice Gauge Theories on quantum computers",
@@ -1464,7 +1464,7 @@
         "Quantum Algorithms - Hamiltonian Simulation and Time Evolution"
       ],
       "proposed": [
-        "Quantum Simulation - Real-Time Dynamics"
+        "Simulation of Quantum Systems - Real-Time Dynamics"
       ],
       "methods": []
     },
@@ -1483,7 +1483,7 @@
       ],
       "proposed": [
         "Quantum Computing Methods - State Preparation Protocols",
-        "Quantum Simulation - Equilibrium Properties and Spectra"
+        "Simulation of Quantum Systems - Equilibrium Properties and Spectra"
       ],
       "methods": []
     },
@@ -1519,7 +1519,7 @@
         "Quantum Algorithms - Hamiltonian Simulation and Time Evolution"
       ],
       "proposed": [
-        "Quantum Simulation - Matrix Elements and Correlation Functions"
+        "Simulation of Quantum Systems - Matrix Elements and Correlation Functions"
       ],
       "methods": []
     },
@@ -1539,9 +1539,7 @@
       "proposed": [
         "Quantum Computing Methods - Error Control"
       ],
-      "methods": [
-        "Noise Mitigation"
-      ]
+      "methods": []
     },
     "1806878": {
       "title": "A Quantum Graph Neural Network Approach to Particle Track Reconstruction",
@@ -1560,7 +1558,8 @@
         "Quantum Machine Learning - Classification and Regression"
       ],
       "methods": [
-        "Tensor Networks"
+        "Tensor Networks",
+        "Variational Quantum Algorithms (VQA)"
       ]
     },
     "1811389": {
@@ -1598,7 +1597,7 @@
         "Quantum Algorithms - Hamiltonian Simulation and Time Evolution"
       ],
       "proposed": [
-        "Quantum Simulation - Real-Time Dynamics"
+        "Simulation of Quantum Systems - Real-Time Dynamics"
       ],
       "methods": []
     },
@@ -1637,8 +1636,8 @@
         "Quantum Algorithms - Hamiltonian Simulation and Time Evolution"
       ],
       "proposed": [
-        "Quantum Simulation - Quantum Sampling",
-        "Quantum Simulation - Matrix Elements and Correlation Functions"
+        "Simulation of Quantum Systems - Quantum Sampling",
+        "Simulation of Quantum Systems - Matrix Elements and Correlation Functions"
       ],
       "methods": []
     },
@@ -1656,11 +1655,9 @@
         "Quantum Algorithms - Hamiltonian Simulation and Time Evolution"
       ],
       "proposed": [
-        "Quantum Simulation - Real-Time Dynamics"
+        "Simulation of Quantum Systems - Real-Time Dynamics"
       ],
-      "methods": [
-        "Noise Mitigation"
-      ]
+      "methods": []
     },
     "1822903": {
       "title": "Quantum Machine Learning for Particle Physics using a Variational Quantum Classifier",
@@ -1696,7 +1693,7 @@
         "Quantum Algorithms - Hamiltonian Simulation and Time Evolution"
       ],
       "proposed": [
-        "Quantum Simulation - Matrix Elements and Correlation Functions"
+        "Simulation of Quantum Systems - Matrix Elements and Correlation Functions"
       ],
       "methods": []
     },
@@ -1714,11 +1711,10 @@
         "Quantum Machine Learning - Variational Quantum Algorithms"
       ],
       "proposed": [
-        "Quantum Simulation - Equilibrium Properties and Spectra"
+        "Simulation of Quantum Systems - Equilibrium Properties and Spectra"
       ],
       "methods": [
-        "Variational Quantum Algorithms (VQA)",
-        "Noise Mitigation"
+        "Variational Quantum Algorithms (VQA)"
       ]
     },
     "1829738": {
@@ -1794,8 +1790,7 @@
         "Quantum Computing Methods - Benchmarking and Resource Estimation"
       ],
       "methods": [
-        "Quantum Annealing",
-        "Quantum Associative Memory"
+        "Quantum Annealing"
       ]
     },
     "1834498": {
@@ -1973,7 +1968,7 @@
       ],
       "methods": [
         "Continuous-Variable and Photonic Computing",
-        "Quantum Generative Adversarial Networks"
+        "Variational Quantum Algorithms (VQA)"
       ]
     },
     "1845763": {
@@ -1990,7 +1985,7 @@
         "Quantum Algorithms - State Preparation and Field Digitization"
       ],
       "proposed": [
-        "Quantum Simulation - Matrix Elements and Correlation Functions"
+        "Simulation of Quantum Systems - Matrix Elements and Correlation Functions"
       ],
       "methods": []
     },
@@ -2008,7 +2003,7 @@
         "Quantum Machine Learning - Variational Quantum Algorithms"
       ],
       "proposed": [
-        "Quantum Simulation - Equilibrium Properties and Spectra"
+        "Simulation of Quantum Systems - Equilibrium Properties and Spectra"
       ],
       "methods": [
         "Variational Quantum Algorithms (VQA)"
@@ -2028,7 +2023,7 @@
         "Quantum Algorithms - Hamiltonian Simulation and Time Evolution"
       ],
       "proposed": [
-        "Quantum Simulation - Equilibrium Properties and Spectra"
+        "Simulation of Quantum Systems - Equilibrium Properties and Spectra"
       ],
       "methods": []
     },
@@ -2046,7 +2041,7 @@
         "Quantum Algorithms - Hamiltonian Simulation and Time Evolution"
       ],
       "proposed": [
-        "Quantum Simulation - Real-Time Dynamics"
+        "Simulation of Quantum Systems - Real-Time Dynamics"
       ],
       "methods": []
     },
@@ -2085,8 +2080,8 @@
         "Computing Paradigms - Quantum Annealing"
       ],
       "proposed": [
-        "Quantum Simulation - Equilibrium Properties and Spectra",
-        "Quantum Simulation - Real-Time Dynamics"
+        "Simulation of Quantum Systems - Equilibrium Properties and Spectra",
+        "Simulation of Quantum Systems - Real-Time Dynamics"
       ],
       "methods": [
         "Quantum Annealing"
@@ -2128,8 +2123,7 @@
         "Quantum Machine Learning - Generative Modeling"
       ],
       "methods": [
-        "Variational Quantum Algorithms (VQA)",
-        "Quantum Generative Adversarial Networks"
+        "Variational Quantum Algorithms (VQA)"
       ]
     },
     "1856576": {
@@ -2146,7 +2140,7 @@
         "Quantum Algorithms - Hamiltonian Simulation and Time Evolution"
       ],
       "proposed": [
-        "Quantum Simulation - Real-Time Dynamics"
+        "Simulation of Quantum Systems - Real-Time Dynamics"
       ],
       "methods": []
     },
@@ -2164,7 +2158,7 @@
         "Quantum Algorithms - Hamiltonian Simulation and Time Evolution"
       ],
       "proposed": [
-        "Quantum Simulation - Real-Time Dynamics"
+        "Simulation of Quantum Systems - Real-Time Dynamics"
       ],
       "methods": []
     },
@@ -2223,9 +2217,7 @@
       "proposed": [
         "Quantum Computing Methods - Benchmarking and Resource Estimation"
       ],
-      "methods": [
-        "Amplitude Amplification"
-      ]
+      "methods": []
     },
     "1863769": {
       "title": "Quantum algorithm for Feynman loop integrals",
@@ -2243,9 +2235,7 @@
       "proposed": [
         "Quantum Search, Optimization and Estimation - Search and Combinatorial Optimization"
       ],
-      "methods": [
-        "Amplitude Amplification"
-      ]
+      "methods": []
     },
     "1865647": {
       "title": "Qubitization of Bosons",
@@ -2302,7 +2292,7 @@
         "Quantum Algorithms - Hamiltonian Simulation and Time Evolution"
       ],
       "proposed": [
-        "Quantum Simulation - Matrix Elements and Correlation Functions"
+        "Simulation of Quantum Systems - Matrix Elements and Correlation Functions"
       ],
       "methods": [
         "Variational Quantum Algorithms (VQA)"
@@ -2322,7 +2312,7 @@
         "Quantum Algorithms - Hamiltonian Simulation and Time Evolution"
       ],
       "proposed": [
-        "Quantum Simulation - Real-Time Dynamics"
+        "Simulation of Quantum Systems - Real-Time Dynamics"
       ],
       "methods": []
     },
@@ -2377,7 +2367,7 @@
         "Quantum Algorithms - State Preparation and Field Digitization"
       ],
       "proposed": [
-        "Quantum Simulation - Real-Time Dynamics",
+        "Simulation of Quantum Systems - Real-Time Dynamics",
         "Quantum Computing Methods - Benchmarking and Resource Estimation"
       ],
       "methods": []
@@ -2396,7 +2386,7 @@
         "Quantum Algorithms - Hamiltonian Simulation and Time Evolution"
       ],
       "proposed": [
-        "Quantum Simulation - Real-Time Dynamics"
+        "Simulation of Quantum Systems - Real-Time Dynamics"
       ],
       "methods": [
         "Analog Quantum Simulation"
@@ -2418,9 +2408,7 @@
       "proposed": [
         "Quantum Computing Methods - Error Control"
       ],
-      "methods": [
-        "Quantum Error Correction"
-      ]
+      "methods": []
     },
     "1929650": {
       "title": "Hybrid Quantum Classical Graph Neural Networks for Particle Track Reconstruction",
@@ -2429,13 +2417,14 @@
       "source": "https://inspirehep.net/literature/1929650",
       "abstract_available": true,
       "entry": "computing primary",
-      "reason": "The comparison measures expressive power, entangling capacity and training performance across circuits.",
+      "reason": "A hybrid graph network learns to reconstruct tracks. The authors separately compare circuits by expressibility and entangling capacity.",
       "provisional": false,
       "change": "primary label",
       "before": [
         "Quantum Machine Learning - Variational Quantum Algorithms"
       ],
       "proposed": [
+        "Quantum Machine Learning - Classification and Regression",
         "Quantum Computing Methods - Benchmarking and Resource Estimation"
       ],
       "methods": [
@@ -2456,11 +2445,9 @@
         "Quantum Algorithms - Quantum Walks"
       ],
       "proposed": [
-        "Quantum Simulation - Quantum Sampling"
+        "Simulation of Quantum Systems - Quantum Sampling"
       ],
-      "methods": [
-        "Quantum Walks"
-      ]
+      "methods": []
     },
     "1939482": {
       "title": "First steps towards the quantum simulation of jet quenching",
@@ -2476,7 +2463,7 @@
         "Quantum Algorithms - Hamiltonian Simulation and Time Evolution"
       ],
       "proposed": [
-        "Quantum Simulation - Real-Time Dynamics"
+        "Simulation of Quantum Systems - Real-Time Dynamics"
       ],
       "methods": []
     },
@@ -2487,14 +2474,14 @@
       "source": "https://inspirehep.net/literature/1942116",
       "abstract_available": true,
       "entry": "computing primary",
-      "reason": "Coupled-cluster trial states approximate shell-model ground states for later dynamics calculations.",
+      "reason": "The authors use coupled-cluster circuits to prepare shell-model ground states as inputs for dynamics calculations.",
       "provisional": false,
       "change": "primary label",
       "before": [
         "Quantum Machine Learning - Variational Quantum Algorithms"
       ],
       "proposed": [
-        "Quantum Simulation - Equilibrium Properties and Spectra"
+        "Quantum Computing Methods - State Preparation Protocols"
       ],
       "methods": [
         "Variational Quantum Algorithms (VQA)"
@@ -2517,7 +2504,7 @@
         "Quantum Machine Learning - Generative Modeling"
       ],
       "methods": [
-        "Quantum Generative Adversarial Networks"
+        "Variational Quantum Algorithms (VQA)"
       ]
     },
     "1960204": {
@@ -2534,11 +2521,9 @@
         "Quantum Algorithms - Hamiltonian Simulation and Time Evolution"
       ],
       "proposed": [
-        "Quantum Simulation - Matrix Elements and Correlation Functions"
+        "Simulation of Quantum Systems - Matrix Elements and Correlation Functions"
       ],
-      "methods": [
-        "Noise Mitigation"
-      ]
+      "methods": []
     },
     "1965216": {
       "title": "Scalable Qubit Representations of Neutrino Mixing Matrices",
@@ -2612,9 +2597,7 @@
       "proposed": [
         "Quantum Search, Optimization and Estimation - Search and Combinatorial Optimization"
       ],
-      "methods": [
-        "Amplitude Amplification"
-      ]
+      "methods": []
     },
     "1986866": {
       "title": "Anomaly detection in high-energy physics using a quantum autoencoder",
@@ -2653,9 +2636,7 @@
       "proposed": [
         "Quantum Computing Methods - Error Control"
       ],
-      "methods": [
-        "Quantum Error Correction"
-      ]
+      "methods": []
     },
     "1997826": {
       "title": "Digital Quantum Simulation of the Schwinger Model and Symmetry Protection with Trapped Ions",
@@ -2671,7 +2652,7 @@
         "Computing Paradigms - Analog Quantum Simulators"
       ],
       "proposed": [
-        "Quantum Simulation - Real-Time Dynamics",
+        "Simulation of Quantum Systems - Real-Time Dynamics",
         "Quantum Computing Methods - Benchmarking and Resource Estimation"
       ],
       "methods": []
@@ -2693,8 +2674,7 @@
         "Quantum Search, Optimization and Estimation - Numerical Integration and Statistical Inference"
       ],
       "methods": [
-        "Amplitude Estimation",
-        "Quantum Generative Adversarial Networks"
+        "Variational Quantum Algorithms (VQA)"
       ]
     },
     "2027686": {
@@ -2711,7 +2691,7 @@
         "Computing Paradigms - Tensor Network Methods"
       ],
       "proposed": [
-        "Quantum Simulation - Real-Time Dynamics"
+        "Simulation of Quantum Systems - Real-Time Dynamics"
       ],
       "methods": [
         "Tensor Networks"
@@ -2791,11 +2771,10 @@
         "Quantum Machine Learning - Variational Quantum Algorithms"
       ],
       "proposed": [
-        "Quantum Simulation - Equilibrium Properties and Spectra"
+        "Simulation of Quantum Systems - Equilibrium Properties and Spectra"
       ],
       "methods": [
-        "Variational Quantum Algorithms (VQA)",
-        "Noise Mitigation"
+        "Variational Quantum Algorithms (VQA)"
       ]
     },
     "2044813": {
@@ -2938,11 +2917,10 @@
         "Quantum Algorithms - Hamiltonian Simulation and Time Evolution"
       ],
       "proposed": [
-        "Quantum Simulation - Quantum Sampling"
+        "Simulation of Quantum Systems - Quantum Sampling"
       ],
       "methods": [
-        "Tensor Networks",
-        "Quantum Walks"
+        "Tensor Networks"
       ]
     },
     "2064292": {
@@ -2983,9 +2961,7 @@
       "proposed": [
         "Quantum Search, Optimization and Estimation - Search and Combinatorial Optimization"
       ],
-      "methods": [
-        "Amplitude Amplification"
-      ]
+      "methods": []
     },
     "2069448": {
       "title": "Quantum computing hardware for HEP algorithms and sensing",
@@ -3020,7 +2996,7 @@
         "Quantum Algorithms - Hamiltonian Simulation and Time Evolution"
       ],
       "proposed": [
-        "Quantum Simulation - Quantum Sampling"
+        "Simulation of Quantum Systems - Quantum Sampling"
       ],
       "methods": []
     },
@@ -3038,11 +3014,10 @@
         "Quantum Machine Learning - Variational Quantum Algorithms"
       ],
       "proposed": [
-        "Quantum Simulation - Equilibrium Properties and Spectra"
+        "Simulation of Quantum Systems - Equilibrium Properties and Spectra"
       ],
       "methods": [
-        "Variational Quantum Algorithms (VQA)",
-        "Noise Mitigation"
+        "Variational Quantum Algorithms (VQA)"
       ]
     },
     "2077565": {
@@ -3079,7 +3054,7 @@
         "Quantum Algorithms - Hamiltonian Simulation and Time Evolution"
       ],
       "proposed": [
-        "Quantum Simulation - Real-Time Dynamics"
+        "Simulation of Quantum Systems - Real-Time Dynamics"
       ],
       "methods": []
     },
@@ -3090,7 +3065,7 @@
       "source": "https://inspirehep.net/literature/2085107",
       "abstract_available": true,
       "entry": "computing primary",
-      "reason": "The article surveys prospects and limitations of quantum learning across data analysis tasks.",
+      "reason": "The article surveys prospects and limitations of quantum learning for data analysis.",
       "provisional": false,
       "change": "primary label",
       "before": [
@@ -3098,7 +3073,7 @@
         "Quantum Machine Learning - Variational Quantum Algorithms"
       ],
       "proposed": [
-        "Cross-Topic Overviews"
+        "Quantum Machine Learning - Classification and Regression"
       ],
       "methods": [
         "Variational Quantum Algorithms (VQA)"
@@ -3138,7 +3113,7 @@
         "Quantum Machine Learning - Variational Quantum Algorithms"
       ],
       "proposed": [
-        "Quantum Simulation - Equilibrium Properties and Spectra"
+        "Simulation of Quantum Systems - Equilibrium Properties and Spectra"
       ],
       "methods": []
     },
@@ -3159,7 +3134,7 @@
         "Quantum Machine Learning - Generative Modeling"
       ],
       "methods": [
-        "Quantum Generative Adversarial Networks"
+        "Variational Quantum Algorithms (VQA)"
       ]
     },
     "2089736": {
@@ -3231,7 +3206,7 @@
         "Quantum Algorithms - Hamiltonian Simulation and Time Evolution"
       ],
       "proposed": [
-        "Quantum Simulation - Matrix Elements and Correlation Functions"
+        "Simulation of Quantum Systems - Matrix Elements and Correlation Functions"
       ],
       "methods": []
     },
@@ -3270,8 +3245,8 @@
         "Computing Paradigms - Quantum Annealing"
       ],
       "proposed": [
-        "Quantum Simulation - Equilibrium Properties and Spectra",
-        "Quantum Simulation - Real-Time Dynamics"
+        "Simulation of Quantum Systems - Equilibrium Properties and Spectra",
+        "Simulation of Quantum Systems - Real-Time Dynamics"
       ],
       "methods": [
         "Quantum Annealing"
@@ -3291,7 +3266,7 @@
         "Computing Paradigms - Analog Quantum Simulators"
       ],
       "proposed": [
-        "Quantum Simulation - Real-Time Dynamics"
+        "Simulation of Quantum Systems - Real-Time Dynamics"
       ],
       "methods": []
     },
@@ -3309,7 +3284,7 @@
         "Quantum Algorithms - Hamiltonian Simulation and Time Evolution"
       ],
       "proposed": [
-        "Quantum Simulation - Real-Time Dynamics"
+        "Simulation of Quantum Systems - Real-Time Dynamics"
       ],
       "methods": []
     },
@@ -3328,7 +3303,7 @@
         "Computing Paradigms - Continuous Variable and Photonic Quantum Computing"
       ],
       "proposed": [
-        "Quantum Simulation - Equilibrium Properties and Spectra"
+        "Simulation of Quantum Systems - Equilibrium Properties and Spectra"
       ],
       "methods": [
         "Continuous-Variable and Photonic Computing"
@@ -3348,11 +3323,9 @@
         "Quantum Algorithms - Hamiltonian Simulation and Time Evolution"
       ],
       "proposed": [
-        "Quantum Simulation - Quantum Sampling"
+        "Simulation of Quantum Systems - Quantum Sampling"
       ],
-      "methods": [
-        "Quantum Walks"
-      ]
+      "methods": []
     },
     "2136025": {
       "title": "Medium induced jet broadening in a quantum computer",
@@ -3368,7 +3341,7 @@
         "Quantum Algorithms - Hamiltonian Simulation and Time Evolution"
       ],
       "proposed": [
-        "Quantum Simulation - Real-Time Dynamics"
+        "Simulation of Quantum Systems - Real-Time Dynamics"
       ],
       "methods": []
     },
@@ -3408,7 +3381,7 @@
         "Quantum Algorithms - Ground States and Eigenvalue Estimation"
       ],
       "proposed": [
-        "Quantum Simulation - Equilibrium Properties and Spectra"
+        "Simulation of Quantum Systems - Equilibrium Properties and Spectra"
       ],
       "methods": [
         "Variational Quantum Algorithms (VQA)"
@@ -3430,9 +3403,7 @@
       "proposed": [
         "Quantum Search, Optimization and Estimation - Search and Combinatorial Optimization"
       ],
-      "methods": [
-        "Amplitude Amplification"
-      ]
+      "methods": []
     },
     "2155128": {
       "title": "Preparations for Quantum Simulations of Quantum Chromodynamics in 1+1 Dimensions: (II) Single-Baryon $\\beta$-Decay in Real Time",
@@ -3448,7 +3419,7 @@
         "Computing Paradigms - Analog Quantum Simulators"
       ],
       "proposed": [
-        "Quantum Simulation - Real-Time Dynamics"
+        "Simulation of Quantum Systems - Real-Time Dynamics"
       ],
       "methods": []
     },
@@ -3469,8 +3440,7 @@
         "Quantum Machine Learning - Reinforcement Learning"
       ],
       "methods": [
-        "Quantum Annealing",
-        "Reinforcement Learning"
+        "Quantum Annealing"
       ]
     },
     "2156652": {
@@ -3506,8 +3476,8 @@
         "Quantum Information - Entanglement and Bell Nonlocality"
       ],
       "proposed": [
-        "Quantum Simulation - Real-Time Dynamics",
-        "Quantum Simulation - Matrix Elements and Correlation Functions",
+        "Simulation of Quantum Systems - Real-Time Dynamics",
+        "Simulation of Quantum Systems - Matrix Elements and Correlation Functions",
         "Quantum Information - Entanglement and Bell Nonlocality"
       ],
       "methods": []
@@ -3528,7 +3498,7 @@
       ],
       "proposed": [
         "Quantum Information - Entanglement and Bell Nonlocality",
-        "Quantum Simulation - Real-Time Dynamics"
+        "Simulation of Quantum Systems - Real-Time Dynamics"
       ],
       "methods": []
     },
@@ -3546,7 +3516,7 @@
         "Quantum Algorithms - Hamiltonian Simulation and Time Evolution"
       ],
       "proposed": [
-        "Quantum Simulation - Matrix Elements and Correlation Functions"
+        "Simulation of Quantum Systems - Matrix Elements and Correlation Functions"
       ],
       "methods": []
     },
@@ -3582,7 +3552,7 @@
         "Quantum Algorithms - Hamiltonian Simulation and Time Evolution"
       ],
       "proposed": [
-        "Quantum Simulation - Matrix Elements and Correlation Functions"
+        "Simulation of Quantum Systems - Matrix Elements and Correlation Functions"
       ],
       "methods": []
     },
@@ -3620,11 +3590,9 @@
         "Quantum Algorithms - Hamiltonian Simulation and Time Evolution"
       ],
       "proposed": [
-        "Quantum Simulation - Real-Time Dynamics"
+        "Simulation of Quantum Systems - Real-Time Dynamics"
       ],
-      "methods": [
-        "Noise Mitigation"
-      ]
+      "methods": []
     },
     "2182416": {
       "title": "Generalized Parton Distribution Functions via Quantum Simulation of Quantum Field Theory in Light-front Coordinates",
@@ -3640,7 +3608,7 @@
         "Quantum Algorithms - Hamiltonian Simulation and Time Evolution"
       ],
       "proposed": [
-        "Quantum Simulation - Matrix Elements and Correlation Functions"
+        "Simulation of Quantum Systems - Matrix Elements and Correlation Functions"
       ],
       "methods": []
     },
@@ -3744,13 +3712,14 @@
       "source": "https://inspirehep.net/literature/2618622",
       "abstract_available": true,
       "entry": "computing primary",
-      "reason": "The study compares the quantum resources needed by Hamiltonian simulation algorithms in different cost models.",
+      "reason": "The authors construct evolution algorithms for a non-Abelian gauge theory and separately compare resources across formulations and cost models.",
       "provisional": false,
       "change": "primary label",
       "before": [
         "Quantum Algorithms - State Preparation and Field Digitization"
       ],
       "proposed": [
+        "Simulation of Quantum Systems - Real-Time Dynamics",
         "Quantum Computing Methods - Benchmarking and Resource Estimation"
       ],
       "methods": []
@@ -3771,7 +3740,7 @@
       ],
       "proposed": [
         "Quantum Information - Entanglement and Bell Nonlocality",
-        "Quantum Simulation - Real-Time Dynamics"
+        "Simulation of Quantum Systems - Real-Time Dynamics"
       ],
       "methods": []
     },
@@ -3801,13 +3770,14 @@
       "source": "https://inspirehep.net/literature/2626691",
       "abstract_available": true,
       "entry": "computing primary",
-      "reason": "The analysis uses learned decision rules to distinguish candidate new physics events.",
+      "reason": "The analysis identifies new physics events after training on artificial anomalies. The authors separately study how quantum models affect classification accuracy.",
       "provisional": false,
       "change": "primary label",
       "before": [
         "Quantum Machine Learning - Supervised Methods"
       ],
       "proposed": [
+        "Quantum Machine Learning - Representation Learning and Anomaly Detection",
         "Quantum Machine Learning - Classification and Regression"
       ],
       "methods": []
@@ -3862,7 +3832,7 @@
         "Quantum Machine Learning - Variational Quantum Algorithms"
       ],
       "proposed": [
-        "Quantum Simulation - Equilibrium Properties and Spectra"
+        "Simulation of Quantum Systems - Equilibrium Properties and Spectra"
       ],
       "methods": [
         "Variational Quantum Algorithms (VQA)"
@@ -3919,7 +3889,7 @@
         "Quantum Algorithms - Hamiltonian Simulation and Time Evolution"
       ],
       "proposed": [
-        "Quantum Simulation - Matrix Elements and Correlation Functions"
+        "Simulation of Quantum Systems - Matrix Elements and Correlation Functions"
       ],
       "methods": []
     },
@@ -3939,7 +3909,9 @@
       "proposed": [
         "Quantum Machine Learning - Generative Modeling"
       ],
-      "methods": []
+      "methods": [
+        "Variational Quantum Algorithms (VQA)"
+      ]
     },
     "2637668": {
       "title": "Quantum Information Science and Technology for Nuclear Physics. Input into U.S. Long-Range Planning, 2023",
@@ -3997,7 +3969,7 @@
         "Computing Paradigms - Tensor Network Methods"
       ],
       "proposed": [
-        "Quantum Simulation - Equilibrium Properties and Spectra"
+        "Simulation of Quantum Systems - Equilibrium Properties and Spectra"
       ],
       "methods": [
         "Tensor Networks"
@@ -4041,7 +4013,7 @@
         "Quantum Machine Learning - Generative Modeling"
       ],
       "methods": [
-        "Quantum Generative Adversarial Networks"
+        "Variational Quantum Algorithms (VQA)"
       ]
     },
     "2655947": {
@@ -4059,7 +4031,7 @@
         "Quantum Information - Entanglement and Bell Nonlocality"
       ],
       "proposed": [
-        "Quantum Simulation - Real-Time Dynamics",
+        "Simulation of Quantum Systems - Real-Time Dynamics",
         "Quantum Information - Entanglement and Bell Nonlocality"
       ],
       "methods": []
@@ -4079,11 +4051,9 @@
       ],
       "proposed": [
         "Quantum Computing Methods - Error Control",
-        "Quantum Simulation - Equilibrium Properties and Spectra"
+        "Simulation of Quantum Systems - Equilibrium Properties and Spectra"
       ],
-      "methods": [
-        "Noise Mitigation"
-      ]
+      "methods": []
     },
     "2656704": {
       "title": "Boosted Ensembles of Qubit and Continuous Variable Quantum Support Vector Machines for B Meson Flavour Tagging",
@@ -4123,7 +4093,7 @@
         "Quantum Machine Learning - Generative Modeling"
       ],
       "methods": [
-        "Quantum Generative Adversarial Networks"
+        "Variational Quantum Algorithms (VQA)"
       ]
     },
     "2659656": {
@@ -4141,7 +4111,7 @@
       ],
       "proposed": [
         "Quantum Computing Methods - State Preparation Protocols",
-        "Quantum Simulation - Real-Time Dynamics"
+        "Simulation of Quantum Systems - Real-Time Dynamics"
       ],
       "methods": []
     },
@@ -4159,11 +4129,9 @@
         "Quantum Information - State Tomography and Characterization"
       ],
       "proposed": [
-        "Quantum Simulation - Equilibrium Properties and Spectra"
+        "Simulation of Quantum Systems - Equilibrium Properties and Spectra"
       ],
-      "methods": [
-        "Classical Shadows"
-      ]
+      "methods": []
     },
     "2670443": {
       "title": "Observation of microscopic confinement dynamics by a tunable topological $\\theta$-angle",
@@ -4179,7 +4147,7 @@
         "Computing Paradigms - Analog Quantum Simulators"
       ],
       "proposed": [
-        "Quantum Simulation - Real-Time Dynamics"
+        "Simulation of Quantum Systems - Real-Time Dynamics"
       ],
       "methods": [
         "Analog Quantum Simulation"
@@ -4222,7 +4190,7 @@
         "Quantum Algorithms - Hamiltonian Simulation and Time Evolution"
       ],
       "proposed": [
-        "Quantum Simulation - Real-Time Dynamics"
+        "Simulation of Quantum Systems - Real-Time Dynamics"
       ],
       "methods": []
     },
@@ -4301,7 +4269,7 @@
         "Quantum Algorithms - Hamiltonian Simulation and Time Evolution"
       ],
       "proposed": [
-        "Quantum Simulation - Real-Time Dynamics"
+        "Simulation of Quantum Systems - Real-Time Dynamics"
       ],
       "methods": []
     },
@@ -4321,9 +4289,7 @@
       "proposed": [
         "Quantum Search, Optimization and Estimation - Search and Combinatorial Optimization"
       ],
-      "methods": [
-        "Harrow-Hassidim-Lloyd (HHL) Algorithm"
-      ]
+      "methods": []
     },
     "2686627": {
       "title": "Scalable Circuits for Preparing Ground States on Digital Quantum Computers: The Schwinger Model Vacuum on 100 Qubits",
@@ -4362,7 +4328,7 @@
         "Quantum Algorithms - Hamiltonian Simulation and Time Evolution"
       ],
       "proposed": [
-        "Quantum Simulation - Real-Time Dynamics"
+        "Simulation of Quantum Systems - Real-Time Dynamics"
       ],
       "methods": []
     },
@@ -4382,9 +4348,7 @@
       "proposed": [
         "Quantum Computing Methods - Error Control"
       ],
-      "methods": [
-        "Noise Mitigation"
-      ]
+      "methods": []
     },
     "2711221": {
       "title": "Charged particle reconstruction for future high energy colliders with Quantum Approximate Optimization Algorithm",
@@ -4403,8 +4367,7 @@
         "Quantum Search, Optimization and Estimation - Search and Combinatorial Optimization"
       ],
       "methods": [
-        "Variational Quantum Algorithms (VQA)",
-        "Quantum Approximate Optimization Algorithm (QAOA)"
+        "Variational Quantum Algorithms (VQA)"
       ]
     },
     "2713507": {
@@ -4475,7 +4438,7 @@
         "Quantum Algorithms - Hamiltonian Simulation and Time Evolution"
       ],
       "proposed": [
-        "Quantum Simulation - Quantum Sampling"
+        "Simulation of Quantum Systems - Quantum Sampling"
       ],
       "methods": []
     },
@@ -4495,9 +4458,7 @@
       "proposed": [
         "Quantum Search, Optimization and Estimation - Search and Combinatorial Optimization"
       ],
-      "methods": [
-        "Amplitude Amplification"
-      ]
+      "methods": []
     },
     "2723906": {
       "title": "Quantum Enhancement in Dark Matter Detection with Quantum Computation",
@@ -4632,7 +4593,7 @@
         "Quantum Search, Optimization and Estimation - Numerical Integration and Statistical Inference"
       ],
       "methods": [
-        "Amplitude Estimation"
+        "Variational Quantum Algorithms (VQA)"
       ]
     },
     "2747172": {
@@ -4650,7 +4611,7 @@
         "Quantum Machine Learning - Variational Quantum Algorithms"
       ],
       "proposed": [
-        "Quantum Simulation - Real-Time Dynamics"
+        "Simulation of Quantum Systems - Real-Time Dynamics"
       ],
       "methods": [
         "Variational Quantum Algorithms (VQA)",
@@ -4712,9 +4673,7 @@
       "proposed": [
         "Quantum Computing Methods - Error Control"
       ],
-      "methods": [
-        "Noise Mitigation"
-      ]
+      "methods": []
     },
     "2752456": {
       "title": "Quantum algorithms in particle physics",
@@ -4733,10 +4692,7 @@
       "proposed": [
         "Cross-Topic Overviews"
       ],
-      "methods": [
-        "Amplitude Amplification",
-        "Amplitude Estimation"
-      ]
+      "methods": []
     },
     "2753138": {
       "title": "Nuclear scattering via quantum computing",
@@ -4752,7 +4708,7 @@
         "Quantum Algorithms - Hamiltonian Simulation and Time Evolution"
       ],
       "proposed": [
-        "Quantum Simulation - Equilibrium Properties and Spectra"
+        "Simulation of Quantum Systems - Equilibrium Properties and Spectra"
       ],
       "methods": []
     },
@@ -4775,8 +4731,7 @@
         "Quantum Computing Methods - State Preparation Protocols"
       ],
       "methods": [
-        "Variational Quantum Algorithms (VQA)",
-        "Noise Mitigation"
+        "Variational Quantum Algorithms (VQA)"
       ]
     },
     "2753918": {
@@ -4805,14 +4760,15 @@
       "doi": "10.1007/JHEP06(2024)211",
       "source": "https://inspirehep.net/literature/2756990",
       "abstract_available": true,
-      "entry": "boundary check",
-      "reason": "Neural density operators approximate the open-system evolution of the Schwinger model in a medium.",
+      "entry": "additional placement",
+      "reason": "Neural density operators follow strings in a medium over time. The authors separately construct the steady state of the open system.",
       "provisional": false,
-      "change": "unchanged",
+      "change": "primary label",
       "before": [
         "Quantum Information - Open Quantum Systems and Decoherence"
       ],
       "proposed": [
+        "Simulation of Quantum Systems - Real-Time Dynamics",
         "Quantum Information - Open Quantum Systems and Decoherence"
       ],
       "methods": []
@@ -4832,7 +4788,7 @@
         "Quantum Algorithms - State Preparation and Field Digitization"
       ],
       "proposed": [
-        "Quantum Simulation - Real-Time Dynamics"
+        "Simulation of Quantum Systems - Real-Time Dynamics"
       ],
       "methods": []
     },
@@ -4889,7 +4845,7 @@
       ],
       "proposed": [
         "Quantum Computing Methods - Representations and Encodings",
-        "Quantum Simulation - Real-Time Dynamics"
+        "Simulation of Quantum Systems - Real-Time Dynamics"
       ],
       "methods": []
     },
@@ -4946,7 +4902,7 @@
         "Quantum Algorithms - Hamiltonian Simulation and Time Evolution"
       ],
       "proposed": [
-        "Quantum Simulation - Matrix Elements and Correlation Functions"
+        "Simulation of Quantum Systems - Matrix Elements and Correlation Functions"
       ],
       "methods": []
     },
@@ -4965,7 +4921,7 @@
         "Quantum Information - Entanglement and Bell Nonlocality"
       ],
       "proposed": [
-        "Quantum Simulation - Real-Time Dynamics",
+        "Simulation of Quantum Systems - Real-Time Dynamics",
         "Quantum Information - Entanglement and Bell Nonlocality"
       ],
       "methods": []
@@ -4984,7 +4940,7 @@
         "Quantum Algorithms - Hamiltonian Simulation and Time Evolution"
       ],
       "proposed": [
-        "Quantum Simulation - Matrix Elements and Correlation Functions"
+        "Simulation of Quantum Systems - Matrix Elements and Correlation Functions"
       ],
       "methods": []
     },
@@ -5003,7 +4959,7 @@
         "Quantum Algorithms - Hamiltonian Simulation and Time Evolution"
       ],
       "proposed": [
-        "Quantum Simulation - Equilibrium Properties and Spectra"
+        "Simulation of Quantum Systems - Equilibrium Properties and Spectra"
       ],
       "methods": []
     },
@@ -5022,7 +4978,7 @@
         "Quantum Algorithms - Hamiltonian Simulation and Time Evolution"
       ],
       "proposed": [
-        "Quantum Simulation - Real-Time Dynamics",
+        "Simulation of Quantum Systems - Real-Time Dynamics",
         "Quantum Information - Entanglement Entropy and Complexity"
       ],
       "methods": []
@@ -5061,7 +5017,9 @@
       "proposed": [
         "Quantum Machine Learning - Classification and Regression"
       ],
-      "methods": []
+      "methods": [
+        "Variational Quantum Algorithms (VQA)"
+      ]
     },
     "2785266": {
       "title": "Steps Toward Quantum Simulations of Hadronization and Energy-Loss in Dense Matter",
@@ -5079,10 +5037,12 @@
         "Quantum Information - Entanglement and Bell Nonlocality"
       ],
       "proposed": [
-        "Quantum Simulation - Real-Time Dynamics",
+        "Simulation of Quantum Systems - Real-Time Dynamics",
         "Quantum Information - Entanglement and Bell Nonlocality"
       ],
-      "methods": []
+      "methods": [
+        "Variational Quantum Algorithms (VQA)"
+      ]
     },
     "2787486": {
       "title": "Quantum Vision Transformers for Quark-Gluon Classification",
@@ -5138,7 +5098,7 @@
         "Computing Paradigms - Quantum Annealing"
       ],
       "proposed": [
-        "Quantum Simulation - Real-Time Dynamics"
+        "Simulation of Quantum Systems - Real-Time Dynamics"
       ],
       "methods": [
         "Quantum Annealing"
@@ -5161,9 +5121,7 @@
       "proposed": [
         "Quantum Computing Methods - Representations and Encodings"
       ],
-      "methods": [
-        "Basis Truncation"
-      ]
+      "methods": []
     },
     "2801254": {
       "title": "Stirring the false vacuum via interacting quantized bubbles on a 5564-qubit quantum annealer",
@@ -5180,7 +5138,7 @@
         "Quantum Algorithms - Hamiltonian Simulation and Time Evolution"
       ],
       "proposed": [
-        "Quantum Simulation - Real-Time Dynamics"
+        "Simulation of Quantum Systems - Real-Time Dynamics"
       ],
       "methods": [
         "Quantum Annealing"
@@ -5243,7 +5201,7 @@
         "Quantum Algorithms - State Preparation and Field Digitization"
       ],
       "proposed": [
-        "Quantum Simulation - Real-Time Dynamics"
+        "Simulation of Quantum Systems - Real-Time Dynamics"
       ],
       "methods": [
         "Continuous-Variable and Photonic Computing"
@@ -5264,7 +5222,7 @@
         "Quantum Algorithms - Hamiltonian Simulation and Time Evolution"
       ],
       "proposed": [
-        "Quantum Simulation - Equilibrium Properties and Spectra"
+        "Simulation of Quantum Systems - Equilibrium Properties and Spectra"
       ],
       "methods": []
     },
@@ -5283,7 +5241,7 @@
         "Quantum Algorithms - Ground States and Eigenvalue Estimation"
       ],
       "proposed": [
-        "Quantum Simulation - Equilibrium Properties and Spectra"
+        "Simulation of Quantum Systems - Equilibrium Properties and Spectra"
       ],
       "methods": [
         "Tensor Networks"
@@ -5304,7 +5262,7 @@
         "Computing Paradigms - Tensor Network Methods"
       ],
       "proposed": [
-        "Quantum Simulation - Equilibrium Properties and Spectra"
+        "Simulation of Quantum Systems - Equilibrium Properties and Spectra"
       ],
       "methods": [
         "Tensor Networks",
@@ -5325,7 +5283,7 @@
         "Quantum Algorithms - Hamiltonian Simulation and Time Evolution"
       ],
       "proposed": [
-        "Quantum Simulation - Real-Time Dynamics"
+        "Simulation of Quantum Systems - Real-Time Dynamics"
       ],
       "methods": []
     },
@@ -5343,7 +5301,7 @@
         "Quantum Algorithms - Hamiltonian Simulation and Time Evolution"
       ],
       "proposed": [
-        "Quantum Simulation - Matrix Elements and Correlation Functions",
+        "Simulation of Quantum Systems - Matrix Elements and Correlation Functions",
         "Quantum Computing Methods - Benchmarking and Resource Estimation"
       ],
       "methods": []
@@ -5418,7 +5376,7 @@
         "Quantum Information - Entanglement and Bell Nonlocality"
       ],
       "proposed": [
-        "Quantum Simulation - Real-Time Dynamics",
+        "Simulation of Quantum Systems - Real-Time Dynamics",
         "Quantum Information - Entanglement and Bell Nonlocality"
       ],
       "methods": []
@@ -5479,9 +5437,7 @@
       "proposed": [
         "Quantum Search, Optimization and Estimation - Search and Combinatorial Optimization"
       ],
-      "methods": [
-        "Annealing-Inspired Optimization"
-      ]
+      "methods": []
     },
     "2823370": {
       "title": "Variational quantum simulation of ground states and thermal states for lattice gauge theory with multi-objective optimization",
@@ -5498,7 +5454,7 @@
         "Quantum Algorithms - Ground States and Eigenvalue Estimation"
       ],
       "proposed": [
-        "Quantum Simulation - Equilibrium Properties and Spectra"
+        "Simulation of Quantum Systems - Equilibrium Properties and Spectra"
       ],
       "methods": [
         "Variational Quantum Algorithms (VQA)"
@@ -5518,7 +5474,7 @@
         "Quantum Algorithms - Hamiltonian Simulation and Time Evolution"
       ],
       "proposed": [
-        "Quantum Simulation - Equilibrium Properties and Spectra"
+        "Simulation of Quantum Systems - Equilibrium Properties and Spectra"
       ],
       "methods": []
     },
@@ -5554,7 +5510,7 @@
         "Quantum Algorithms - Hamiltonian Simulation and Time Evolution"
       ],
       "proposed": [
-        "Quantum Simulation - Matrix Elements and Correlation Functions"
+        "Simulation of Quantum Systems - Matrix Elements and Correlation Functions"
       ],
       "methods": [
         "Tensor Networks"
@@ -5595,7 +5551,7 @@
         "Computing Paradigms - Tensor Network Methods"
       ],
       "proposed": [
-        "Quantum Simulation - Matrix Elements and Correlation Functions"
+        "Simulation of Quantum Systems - Matrix Elements and Correlation Functions"
       ],
       "methods": [
         "Tensor Networks"
@@ -5615,7 +5571,7 @@
         "Computing Paradigms - Tensor Network Methods"
       ],
       "proposed": [
-        "Quantum Simulation - Real-Time Dynamics"
+        "Simulation of Quantum Systems - Real-Time Dynamics"
       ],
       "methods": [
         "Variational Quantum Algorithms (VQA)",
@@ -5636,11 +5592,9 @@
         "Quantum Algorithms - Hamiltonian Simulation and Time Evolution"
       ],
       "proposed": [
-        "Quantum Simulation - Real-Time Dynamics"
+        "Simulation of Quantum Systems - Real-Time Dynamics"
       ],
-      "methods": [
-        "Noise Mitigation"
-      ]
+      "methods": []
     },
     "2840555": {
       "title": "Towards Designing Scalable Quantum-Enhanced Generative Networks for Neutrino Physics Experiments with Liquid Argon Time Projection Chambers",
@@ -5658,7 +5612,9 @@
       "proposed": [
         "Quantum Machine Learning - Generative Modeling"
       ],
-      "methods": []
+      "methods": [
+        "Variational Quantum Algorithms (VQA)"
+      ]
     },
     "2841209": {
       "title": "Quantum computation of SU(2) lattice gauge theory with continuous variables",
@@ -5697,9 +5653,7 @@
       "proposed": [
         "Quantum Search, Optimization and Estimation - Search and Combinatorial Optimization"
       ],
-      "methods": [
-        "Annealing-Inspired Optimization"
-      ]
+      "methods": []
     },
     "2841861": {
       "title": "Observation of string breaking on a (2 + 1)D Rydberg quantum simulator",
@@ -5715,7 +5669,7 @@
         "Computing Paradigms - Analog Quantum Simulators"
       ],
       "proposed": [
-        "Quantum Simulation - Real-Time Dynamics"
+        "Simulation of Quantum Systems - Real-Time Dynamics"
       ],
       "methods": [
         "Analog Quantum Simulation"
@@ -5756,7 +5710,7 @@
         "Quantum Machine Learning - Variational Quantum Algorithms"
       ],
       "proposed": [
-        "Quantum Simulation - Equilibrium Properties and Spectra"
+        "Simulation of Quantum Systems - Equilibrium Properties and Spectra"
       ],
       "methods": [
         "Variational Quantum Algorithms (VQA)"
@@ -5776,7 +5730,7 @@
         "Quantum Algorithms - Hamiltonian Simulation and Time Evolution"
       ],
       "proposed": [
-        "Quantum Simulation - Real-Time Dynamics"
+        "Simulation of Quantum Systems - Real-Time Dynamics"
       ],
       "methods": []
     },
@@ -5796,7 +5750,9 @@
       "proposed": [
         "Quantum Machine Learning - Classification and Regression"
       ],
-      "methods": []
+      "methods": [
+        "Variational Quantum Algorithms (VQA)"
+      ]
     },
     "2846314": {
       "title": "Quantum Magic and Computational Complexity in the Neutrino Sector",
@@ -5833,9 +5789,7 @@
         "Quantum Computing Methods - Quantum Circuits and Subroutines",
         "Quantum Computing Methods - Error Control"
       ],
-      "methods": [
-        "Noise Mitigation"
-      ]
+      "methods": []
     },
     "2849124": {
       "title": "Efficient Quantum Simulation of QCD Jets on the Light Front",
@@ -5851,7 +5805,7 @@
         "Quantum Algorithms - Hamiltonian Simulation and Time Evolution"
       ],
       "proposed": [
-        "Quantum Simulation - Real-Time Dynamics"
+        "Simulation of Quantum Systems - Real-Time Dynamics"
       ],
       "methods": []
     },
@@ -5869,7 +5823,7 @@
         "Computing Paradigms - Analog Quantum Simulators"
       ],
       "proposed": [
-        "Quantum Simulation - Real-Time Dynamics"
+        "Simulation of Quantum Systems - Real-Time Dynamics"
       ],
       "methods": [
         "Analog Quantum Simulation"
@@ -5882,7 +5836,7 @@
       "source": "https://inspirehep.net/literature/2850186",
       "abstract_available": true,
       "entry": "computing primary",
-      "reason": "The authors decompose Hamiltonian operations into elementary gates across a family of gauge theories.",
+      "reason": "The authors construct an evolution algorithm for SU(N) Yang-Mills theories and develop the orbifold formulation that gives them one truncated Hamiltonian.",
       "provisional": false,
       "change": "primary label",
       "before": [
@@ -5890,7 +5844,8 @@
         "Quantum Algorithms - Hamiltonian Simulation and Time Evolution"
       ],
       "proposed": [
-        "Quantum Computing Methods - Quantum Circuits and Subroutines"
+        "Simulation of Quantum Systems - Real-Time Dynamics",
+        "Quantum Computing Methods - Representations and Encodings"
       ],
       "methods": []
     },
@@ -5910,7 +5865,9 @@
       "proposed": [
         "Quantum Machine Learning - Classification and Regression"
       ],
-      "methods": []
+      "methods": [
+        "Variational Quantum Algorithms (VQA)"
+      ]
     },
     "2852136": {
       "title": "Quantum Simulation of Large Nc Lattice Gauge Theories",
@@ -5944,7 +5901,7 @@
         "Quantum Algorithms - Hamiltonian Simulation and Time Evolution"
       ],
       "proposed": [
-        "Quantum Simulation - Equilibrium Properties and Spectra"
+        "Simulation of Quantum Systems - Equilibrium Properties and Spectra"
       ],
       "methods": []
     },
@@ -5963,7 +5920,7 @@
         "Quantum Algorithms - Ground States and Eigenvalue Estimation"
       ],
       "proposed": [
-        "Quantum Simulation - Equilibrium Properties and Spectra"
+        "Simulation of Quantum Systems - Equilibrium Properties and Spectra"
       ],
       "methods": [
         "Tensor Networks"
@@ -5985,9 +5942,7 @@
       "proposed": [
         "Quantum Computing Methods - Error Control"
       ],
-      "methods": [
-        "Noise Mitigation"
-      ]
+      "methods": []
     },
     "2858748": {
       "title": "Grassmann tensor renormalization group for the massive Schwinger model with a $θ$ term using staggered fermions",
@@ -6003,7 +5958,7 @@
         "Computing Paradigms - Tensor Network Methods"
       ],
       "proposed": [
-        "Quantum Simulation - Equilibrium Properties and Spectra"
+        "Simulation of Quantum Systems - Equilibrium Properties and Spectra"
       ],
       "methods": [
         "Tensor Networks"
@@ -6044,7 +5999,7 @@
         "Quantum Sensors - Atomic, Molecular, and Nuclear Platforms"
       ],
       "proposed": [
-        "Quantum Simulation - Real-Time Dynamics"
+        "Simulation of Quantum Systems - Real-Time Dynamics"
       ],
       "methods": []
     },
@@ -6064,7 +6019,9 @@
       "proposed": [
         "Quantum Machine Learning - Classification and Regression"
       ],
-      "methods": []
+      "methods": [
+        "Variational Quantum Algorithms (VQA)"
+      ]
     },
     "2868480": {
       "title": "Quantum Simulation of Nuclear Linear Response",
@@ -6080,7 +6037,7 @@
         "Quantum Algorithms - Hamiltonian Simulation and Time Evolution"
       ],
       "proposed": [
-        "Quantum Simulation - Matrix Elements and Correlation Functions"
+        "Simulation of Quantum Systems - Matrix Elements and Correlation Functions"
       ],
       "methods": []
     },
@@ -6100,9 +6057,7 @@
       "proposed": [
         "Quantum Computing Methods - Error Control"
       ],
-      "methods": [
-        "Noise Mitigation"
-      ]
+      "methods": []
     },
     "2873823": {
       "title": "Quantum Simulation of non-Abelian Lattice Gauge Theories: a variational approach to $\\mathbb{D}_8$",
@@ -6139,7 +6094,7 @@
         "Quantum Algorithms - Hamiltonian Simulation and Time Evolution"
       ],
       "proposed": [
-        "Quantum Simulation - Real-Time Dynamics"
+        "Simulation of Quantum Systems - Real-Time Dynamics"
       ],
       "methods": [
         "Continuous-Variable and Photonic Computing"
@@ -6159,7 +6114,7 @@
         "Computing Paradigms - Quantum Annealing"
       ],
       "proposed": [
-        "Quantum Simulation - Real-Time Dynamics"
+        "Simulation of Quantum Systems - Real-Time Dynamics"
       ],
       "methods": [
         "Quantum Annealing"
@@ -6179,7 +6134,7 @@
         "Computing Paradigms - Tensor Network Methods"
       ],
       "proposed": [
-        "Quantum Simulation - Real-Time Dynamics"
+        "Simulation of Quantum Systems - Real-Time Dynamics"
       ],
       "methods": [
         "Tensor Networks"
@@ -6201,10 +6156,7 @@
       "proposed": [
         "Quantum Search, Optimization and Estimation - Numerical Integration and Statistical Inference"
       ],
-      "methods": [
-        "Amplitude Estimation",
-        "Quantum Walks"
-      ]
+      "methods": []
     },
     "2893520": {
       "title": "A Novel Quantum Realization of Jet Clustering in High-Energy Physics Experiments",
@@ -6223,8 +6175,7 @@
         "Quantum Search, Optimization and Estimation - Search and Combinatorial Optimization"
       ],
       "methods": [
-        "Variational Quantum Algorithms (VQA)",
-        "Quantum Approximate Optimization Algorithm (QAOA)"
+        "Variational Quantum Algorithms (VQA)"
       ]
     },
     "2894383": {
@@ -6259,11 +6210,9 @@
         "Quantum Algorithms - Hamiltonian Simulation and Time Evolution"
       ],
       "proposed": [
-        "Quantum Simulation - Real-Time Dynamics"
+        "Simulation of Quantum Systems - Real-Time Dynamics"
       ],
-      "methods": [
-        "Noise Mitigation"
-      ]
+      "methods": []
     },
     "2900982": {
       "title": "Efficient Truncations of SU($N_c$) Lattice Gauge Theory for Quantum Simulation",
@@ -6301,9 +6250,7 @@
       "proposed": [
         "Quantum Computing Methods - Representations and Encodings"
       ],
-      "methods": [
-        "Basis Truncation"
-      ]
+      "methods": []
     },
     "2910451": {
       "title": "Parton Distribution Functions in the Schwinger model from Tensor Network States",
@@ -6319,7 +6266,7 @@
         "Computing Paradigms - Tensor Network Methods"
       ],
       "proposed": [
-        "Quantum Simulation - Matrix Elements and Correlation Functions"
+        "Simulation of Quantum Systems - Matrix Elements and Correlation Functions"
       ],
       "methods": [
         "Tensor Networks"
@@ -6339,7 +6286,7 @@
         "Quantum Machine Learning - Variational Quantum Algorithms"
       ],
       "proposed": [
-        "Quantum Simulation - Equilibrium Properties and Spectra"
+        "Simulation of Quantum Systems - Equilibrium Properties and Spectra"
       ],
       "methods": [
         "Variational Quantum Algorithms (VQA)"
@@ -6360,7 +6307,7 @@
         "Quantum Machine Learning - Variational Quantum Algorithms"
       ],
       "proposed": [
-        "Quantum Simulation - Equilibrium Properties and Spectra"
+        "Simulation of Quantum Systems - Equilibrium Properties and Spectra"
       ],
       "methods": [
         "Variational Quantum Algorithms (VQA)"
@@ -6380,7 +6327,7 @@
         "Quantum Algorithms - Hamiltonian Simulation and Time Evolution"
       ],
       "proposed": [
-        "Quantum Simulation - Real-Time Dynamics",
+        "Simulation of Quantum Systems - Real-Time Dynamics",
         "Quantum Computing Methods - State Preparation Protocols"
       ],
       "methods": []
@@ -6400,7 +6347,7 @@
         "Quantum Algorithms - State Preparation and Field Digitization"
       ],
       "proposed": [
-        "Quantum Simulation - Real-Time Dynamics"
+        "Simulation of Quantum Systems - Real-Time Dynamics"
       ],
       "methods": []
     },
@@ -6418,7 +6365,7 @@
         "Computing Paradigms - Analog Quantum Simulators"
       ],
       "proposed": [
-        "Quantum Simulation - Real-Time Dynamics"
+        "Simulation of Quantum Systems - Real-Time Dynamics"
       ],
       "methods": [
         "Analog Quantum Simulation"
@@ -6438,7 +6385,7 @@
         "Computing Paradigms - Analog Quantum Simulators"
       ],
       "proposed": [
-        "Quantum Simulation - Real-Time Dynamics"
+        "Simulation of Quantum Systems - Real-Time Dynamics"
       ],
       "methods": []
     },
@@ -6456,7 +6403,7 @@
         "Quantum Algorithms - Hamiltonian Simulation and Time Evolution"
       ],
       "proposed": [
-        "Quantum Simulation - Real-Time Dynamics"
+        "Simulation of Quantum Systems - Real-Time Dynamics"
       ],
       "methods": []
     },
@@ -6474,7 +6421,7 @@
         "Quantum Algorithms - Hamiltonian Simulation and Time Evolution"
       ],
       "proposed": [
-        "Quantum Simulation - Real-Time Dynamics"
+        "Simulation of Quantum Systems - Real-Time Dynamics"
       ],
       "methods": [
         "Tensor Networks"
@@ -6516,11 +6463,9 @@
         "Computing Paradigms - Analog Quantum Simulators"
       ],
       "proposed": [
-        "Quantum Simulation - Real-Time Dynamics"
+        "Simulation of Quantum Systems - Real-Time Dynamics"
       ],
-      "methods": [
-        "Noise Mitigation"
-      ]
+      "methods": []
     },
     "2931674": {
       "title": "Real-time Estimators for Scattering Observables: A full account of finite volume errors for quantum simulation",
@@ -6536,7 +6481,7 @@
         "Quantum Algorithms - Hamiltonian Simulation and Time Evolution"
       ],
       "proposed": [
-        "Quantum Simulation - Matrix Elements and Correlation Functions"
+        "Simulation of Quantum Systems - Matrix Elements and Correlation Functions"
       ],
       "methods": []
     },
@@ -6576,7 +6521,9 @@
       "proposed": [
         "Quantum Machine Learning - Representation Learning and Anomaly Detection"
       ],
-      "methods": []
+      "methods": [
+        "Variational Quantum Algorithms (VQA)"
+      ]
     },
     "2935723": {
       "title": "Quantum simulation of fermionic non-Abelian lattice gauge theories in $(2+1)$D with built-in gauge protection",
@@ -6613,7 +6560,7 @@
         "Quantum Information - Entanglement and Bell Nonlocality"
       ],
       "proposed": [
-        "Quantum Simulation - Real-Time Dynamics",
+        "Simulation of Quantum Systems - Real-Time Dynamics",
         "Quantum Information - Entanglement and Bell Nonlocality"
       ],
       "methods": [
@@ -6655,7 +6602,7 @@
         "Quantum Information - Entanglement and Bell Nonlocality"
       ],
       "proposed": [
-        "Quantum Simulation - Real-Time Dynamics",
+        "Simulation of Quantum Systems - Real-Time Dynamics",
         "Quantum Computing Methods - State Preparation Protocols"
       ],
       "methods": [
@@ -6670,14 +6617,14 @@
       "source": "https://inspirehep.net/literature/2938319",
       "abstract_available": true,
       "entry": "computing primary",
-      "reason": "The authors build a general circuit construction for implementing lattice Hamiltonians and bound its cost.",
+      "reason": "The authors give explicit circuits for evolving theories with bosons and fermions, including QCD, and bound the cost.",
       "provisional": false,
       "change": "primary label",
       "before": [
         "Quantum Algorithms - Hamiltonian Simulation and Time Evolution"
       ],
       "proposed": [
-        "Quantum Computing Methods - Quantum Circuits and Subroutines"
+        "Simulation of Quantum Systems - Real-Time Dynamics"
       ],
       "methods": []
     },
@@ -6696,7 +6643,7 @@
         "Quantum Algorithms - Ground States and Eigenvalue Estimation"
       ],
       "proposed": [
-        "Quantum Simulation - Equilibrium Properties and Spectra"
+        "Simulation of Quantum Systems - Equilibrium Properties and Spectra"
       ],
       "methods": [
         "Variational Quantum Algorithms (VQA)"
@@ -6717,7 +6664,7 @@
         "Quantum Algorithms - Hamiltonian Simulation and Time Evolution"
       ],
       "proposed": [
-        "Quantum Simulation - Real-Time Dynamics"
+        "Simulation of Quantum Systems - Real-Time Dynamics"
       ],
       "methods": [
         "Tensor Networks"
@@ -6738,7 +6685,7 @@
         "Quantum Algorithms - Hamiltonian Simulation and Time Evolution"
       ],
       "proposed": [
-        "Quantum Simulation - Matrix Elements and Correlation Functions"
+        "Simulation of Quantum Systems - Matrix Elements and Correlation Functions"
       ],
       "methods": []
     },
@@ -6776,7 +6723,7 @@
         "Quantum Machine Learning - Variational Quantum Algorithms"
       ],
       "proposed": [
-        "Quantum Simulation - Equilibrium Properties and Spectra"
+        "Simulation of Quantum Systems - Equilibrium Properties and Spectra"
       ],
       "methods": [
         "Variational Quantum Algorithms (VQA)"
@@ -6796,7 +6743,7 @@
         "Quantum Machine Learning - Variational Quantum Algorithms"
       ],
       "proposed": [
-        "Quantum Simulation - Equilibrium Properties and Spectra"
+        "Simulation of Quantum Systems - Equilibrium Properties and Spectra"
       ],
       "methods": [
         "Variational Quantum Algorithms (VQA)",
@@ -6818,7 +6765,7 @@
         "Quantum Algorithms - Hamiltonian Simulation and Time Evolution"
       ],
       "proposed": [
-        "Quantum Simulation - Real-Time Dynamics"
+        "Simulation of Quantum Systems - Real-Time Dynamics"
       ],
       "methods": [
         "Analog Quantum Simulation"
@@ -6860,7 +6807,7 @@
         "Quantum Algorithms - Hamiltonian Simulation and Time Evolution"
       ],
       "proposed": [
-        "Quantum Simulation - Real-Time Dynamics"
+        "Simulation of Quantum Systems - Real-Time Dynamics"
       ],
       "methods": [
         "Analog Quantum Simulation"
@@ -6880,7 +6827,7 @@
         "Quantum Algorithms - Hamiltonian Simulation and Time Evolution"
       ],
       "proposed": [
-        "Quantum Simulation - Real-Time Dynamics"
+        "Simulation of Quantum Systems - Real-Time Dynamics"
       ],
       "methods": []
     },
@@ -6898,8 +6845,8 @@
         "Quantum Algorithms - Hamiltonian Simulation and Time Evolution"
       ],
       "proposed": [
-        "Quantum Simulation - Equilibrium Properties and Spectra",
-        "Quantum Simulation - Matrix Elements and Correlation Functions"
+        "Simulation of Quantum Systems - Equilibrium Properties and Spectra",
+        "Simulation of Quantum Systems - Matrix Elements and Correlation Functions"
       ],
       "methods": []
     },
@@ -6917,7 +6864,7 @@
         "Quantum Machine Learning - Variational Quantum Algorithms"
       ],
       "proposed": [
-        "Quantum Simulation - Equilibrium Properties and Spectra"
+        "Simulation of Quantum Systems - Equilibrium Properties and Spectra"
       ],
       "methods": [
         "Variational Quantum Algorithms (VQA)"
@@ -6937,7 +6884,7 @@
         "Computing Paradigms - Tensor Network Methods"
       ],
       "proposed": [
-        "Quantum Simulation - Real-Time Dynamics"
+        "Simulation of Quantum Systems - Real-Time Dynamics"
       ],
       "methods": [
         "Tensor Networks"
@@ -6958,7 +6905,7 @@
         "Quantum Algorithms - Hamiltonian Simulation and Time Evolution"
       ],
       "proposed": [
-        "Quantum Simulation - Real-Time Dynamics"
+        "Simulation of Quantum Systems - Real-Time Dynamics"
       ],
       "methods": [
         "Tensor Networks"
@@ -6981,9 +6928,7 @@
       "proposed": [
         "Quantum Computing Methods - Representations and Encodings"
       ],
-      "methods": [
-        "Basis Truncation"
-      ]
+      "methods": []
     },
     "2973345": {
       "title": "Bridging Quantum Computing and Nuclear Structure: Atomic Nuclei on a Trapped-Ion Quantum Computer",
@@ -6999,7 +6944,7 @@
         "Quantum Machine Learning - Variational Quantum Algorithms"
       ],
       "proposed": [
-        "Quantum Simulation - Equilibrium Properties and Spectra"
+        "Simulation of Quantum Systems - Equilibrium Properties and Spectra"
       ],
       "methods": [
         "Variational Quantum Algorithms (VQA)"
@@ -7042,7 +6987,7 @@
         "Quantum Algorithms - Hamiltonian Simulation and Time Evolution"
       ],
       "proposed": [
-        "Quantum Simulation - Real-Time Dynamics"
+        "Simulation of Quantum Systems - Real-Time Dynamics"
       ],
       "methods": [
         "Analog Quantum Simulation"
@@ -7084,10 +7029,11 @@
         "Quantum Information - Entanglement and Bell Nonlocality"
       ],
       "proposed": [
-        "Quantum Simulation - Real-Time Dynamics"
+        "Simulation of Quantum Systems - Real-Time Dynamics"
       ],
       "methods": [
-        "Continuous-Variable and Photonic Computing"
+        "Continuous-Variable and Photonic Computing",
+        "Analog Quantum Simulation"
       ]
     },
     "3062810": {
@@ -7145,7 +7091,9 @@
       "proposed": [
         "Quantum Machine Learning - Classification and Regression"
       ],
-      "methods": []
+      "methods": [
+        "Variational Quantum Algorithms (VQA)"
+      ]
     },
     "3068434": {
       "title": "Quasiparticle pairing encoding of atomic nuclei for quantum annealing",
@@ -7223,7 +7171,7 @@
         "Quantum Algorithms - Hamiltonian Simulation and Time Evolution"
       ],
       "proposed": [
-        "Quantum Simulation - Matrix Elements and Correlation Functions"
+        "Simulation of Quantum Systems - Matrix Elements and Correlation Functions"
       ],
       "methods": []
     },
@@ -7241,7 +7189,7 @@
         "Quantum Algorithms - Hamiltonian Simulation and Time Evolution"
       ],
       "proposed": [
-        "Quantum Simulation - Real-Time Dynamics"
+        "Simulation of Quantum Systems - Real-Time Dynamics"
       ],
       "methods": []
     },
@@ -7278,7 +7226,7 @@
         "Quantum Algorithms - Ground States and Eigenvalue Estimation"
       ],
       "proposed": [
-        "Quantum Simulation - Equilibrium Properties and Spectra"
+        "Simulation of Quantum Systems - Equilibrium Properties and Spectra"
       ],
       "methods": []
     },
@@ -7301,9 +7249,7 @@
       "proposed": [
         "Quantum Metrology - Entanglement-Enhanced Sensing"
       ],
-      "methods": [
-        "Noise Mitigation"
-      ]
+      "methods": []
     },
     "3080921": {
       "title": "Quantum Boltzmann Machines for Sample-Efficient Reinforcement Learning",
@@ -7323,8 +7269,7 @@
         "Quantum Machine Learning - Reinforcement Learning"
       ],
       "methods": [
-        "Quantum Annealing",
-        "Reinforcement Learning"
+        "Quantum Annealing"
       ]
     },
     "3085232": {
@@ -7341,7 +7286,7 @@
         "Quantum Information - Entanglement Entropy and Complexity"
       ],
       "proposed": [
-        "Quantum Simulation - Real-Time Dynamics",
+        "Simulation of Quantum Systems - Real-Time Dynamics",
         "Quantum Information - Entanglement Entropy and Complexity"
       ],
       "methods": [
@@ -7384,7 +7329,7 @@
         "Computing Paradigms - Tensor Network Methods"
       ],
       "proposed": [
-        "Quantum Simulation - Matrix Elements and Correlation Functions"
+        "Simulation of Quantum Systems - Matrix Elements and Correlation Functions"
       ],
       "methods": [
         "Tensor Networks"
@@ -7422,7 +7367,7 @@
         "Quantum Algorithms - Hamiltonian Simulation and Time Evolution"
       ],
       "proposed": [
-        "Quantum Simulation - Matrix Elements and Correlation Functions"
+        "Simulation of Quantum Systems - Matrix Elements and Correlation Functions"
       ],
       "methods": [
         "Tensor Networks"
@@ -7446,8 +7391,7 @@
       ],
       "methods": [
         "Analog Quantum Simulation",
-        "Tensor Networks",
-        "Noise Mitigation"
+        "Tensor Networks"
       ]
     },
     "3103920": {
@@ -7504,7 +7448,7 @@
         "Quantum Algorithms - Hamiltonian Simulation and Time Evolution"
       ],
       "proposed": [
-        "Quantum Simulation - Real-Time Dynamics"
+        "Simulation of Quantum Systems - Real-Time Dynamics"
       ],
       "methods": []
     },
@@ -7522,7 +7466,7 @@
         "Quantum Algorithms - Hamiltonian Simulation and Time Evolution"
       ],
       "proposed": [
-        "Quantum Simulation - Real-Time Dynamics"
+        "Simulation of Quantum Systems - Real-Time Dynamics"
       ],
       "methods": []
     },
@@ -7540,7 +7484,7 @@
         "Quantum Algorithms - Hamiltonian Simulation and Time Evolution"
       ],
       "proposed": [
-        "Quantum Simulation - Real-Time Dynamics"
+        "Simulation of Quantum Systems - Real-Time Dynamics"
       ],
       "methods": []
     },
@@ -7640,7 +7584,7 @@
         "Quantum Algorithms - Hamiltonian Simulation and Time Evolution"
       ],
       "proposed": [
-        "Quantum Simulation - Matrix Elements and Correlation Functions"
+        "Simulation of Quantum Systems - Matrix Elements and Correlation Functions"
       ],
       "methods": []
     },
@@ -7676,7 +7620,7 @@
         "Quantum Machine Learning - Variational Quantum Algorithms"
       ],
       "proposed": [
-        "Quantum Simulation - Equilibrium Properties and Spectra"
+        "Simulation of Quantum Systems - Equilibrium Properties and Spectra"
       ],
       "methods": [
         "Variational Quantum Algorithms (VQA)"
@@ -7697,7 +7641,7 @@
         "Quantum Algorithms - Hamiltonian Simulation and Time Evolution"
       ],
       "proposed": [
-        "Quantum Simulation - Real-Time Dynamics"
+        "Simulation of Quantum Systems - Real-Time Dynamics"
       ],
       "methods": []
     },
@@ -7716,7 +7660,7 @@
         "Quantum Algorithms - Hamiltonian Simulation and Time Evolution"
       ],
       "proposed": [
-        "Quantum Simulation - Real-Time Dynamics"
+        "Simulation of Quantum Systems - Real-Time Dynamics"
       ],
       "methods": []
     },
@@ -7734,7 +7678,7 @@
         "Quantum Algorithms - Hamiltonian Simulation and Time Evolution"
       ],
       "proposed": [
-        "Quantum Simulation - Real-Time Dynamics"
+        "Simulation of Quantum Systems - Real-Time Dynamics"
       ],
       "methods": []
     },
@@ -7752,7 +7696,7 @@
         "Quantum Algorithms - Hamiltonian Simulation and Time Evolution"
       ],
       "proposed": [
-        "Quantum Simulation - Matrix Elements and Correlation Functions"
+        "Simulation of Quantum Systems - Matrix Elements and Correlation Functions"
       ],
       "methods": []
     },
@@ -7853,7 +7797,7 @@
         "Quantum Algorithms - Hamiltonian Simulation and Time Evolution"
       ],
       "proposed": [
-        "Quantum Simulation - Real-Time Dynamics"
+        "Simulation of Quantum Systems - Real-Time Dynamics"
       ],
       "methods": []
     },
@@ -7871,7 +7815,7 @@
         "Quantum Algorithms - Hamiltonian Simulation and Time Evolution"
       ],
       "proposed": [
-        "Quantum Simulation - Real-Time Dynamics"
+        "Simulation of Quantum Systems - Real-Time Dynamics"
       ],
       "methods": []
     },
@@ -7890,7 +7834,7 @@
         "Quantum Algorithms - State Preparation and Field Digitization"
       ],
       "proposed": [
-        "Quantum Simulation - Real-Time Dynamics"
+        "Simulation of Quantum Systems - Real-Time Dynamics"
       ],
       "methods": []
     },
@@ -7911,9 +7855,7 @@
       "proposed": [
         "Quantum Sensors - Superconducting and Solid-State Platforms"
       ],
-      "methods": [
-        "Quantum Error Correction"
-      ]
+      "methods": []
     },
     "3162363": {
       "title": "Qubit-efficient variational algorithm for nuclear structure",
@@ -7949,7 +7891,7 @@
         "Quantum Algorithms - Hamiltonian Simulation and Time Evolution"
       ],
       "proposed": [
-        "Quantum Simulation - Equilibrium Properties and Spectra"
+        "Simulation of Quantum Systems - Equilibrium Properties and Spectra"
       ],
       "methods": [
         "Variational Quantum Algorithms (VQA)",
@@ -7971,7 +7913,7 @@
         "Quantum Algorithms - Hamiltonian Simulation and Time Evolution"
       ],
       "proposed": [
-        "Quantum Simulation - Real-Time Dynamics"
+        "Simulation of Quantum Systems - Real-Time Dynamics"
       ],
       "methods": [
         "Continuous-Variable and Photonic Computing"
@@ -7992,7 +7934,7 @@
         "Quantum Algorithms - Hamiltonian Simulation and Time Evolution"
       ],
       "proposed": [
-        "Quantum Simulation - Real-Time Dynamics"
+        "Simulation of Quantum Systems - Real-Time Dynamics"
       ],
       "methods": [
         "Quantum Annealing",
@@ -8014,7 +7956,7 @@
         "Quantum Algorithms - Ground States and Eigenvalue Estimation"
       ],
       "proposed": [
-        "Quantum Simulation - Equilibrium Properties and Spectra"
+        "Simulation of Quantum Systems - Equilibrium Properties and Spectra"
       ],
       "methods": [
         "Variational Quantum Algorithms (VQA)"
@@ -8055,7 +7997,7 @@
         "Quantum Algorithms - Ground States and Eigenvalue Estimation"
       ],
       "proposed": [
-        "Quantum Simulation - Equilibrium Properties and Spectra"
+        "Simulation of Quantum Systems - Equilibrium Properties and Spectra"
       ],
       "methods": [
         "Variational Quantum Algorithms (VQA)"
@@ -8135,7 +8077,7 @@
         "Quantum Algorithms - Hamiltonian Simulation and Time Evolution"
       ],
       "proposed": [
-        "Quantum Simulation - Real-Time Dynamics"
+        "Simulation of Quantum Systems - Real-Time Dynamics"
       ],
       "methods": []
     },
@@ -8212,7 +8154,7 @@
         "Quantum Algorithms - Hamiltonian Simulation and Time Evolution"
       ],
       "proposed": [
-        "Quantum Simulation - Real-Time Dynamics",
+        "Simulation of Quantum Systems - Real-Time Dynamics",
         "Quantum Information - Open Quantum Systems and Decoherence"
       ],
       "methods": []

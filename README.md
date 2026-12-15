@@ -454,10 +454,10 @@ References:
 
 ##  $\textbf{\color{#9BC53D}{Quantum Information Science (QIS) Topics}}$
 
-For quantum computing papers, start with the goal of the calculation. Quantum Simulation groups calculations of physical properties and dynamics. Quantum Machine Learning covers models learned from data or feedback. Quantum Search, Optimization and Estimation groups problems such as assigning hits to tracks and evaluating integrals. Use Quantum Computing Methods when the central result is a component, a design or an assessment of performance. Cross-Topic Overviews collects surveys that span several questions. Method tags let readers follow a technique across topics. [Read about QIS methods](#qis-methods).
+For quantum computing papers, start with the goal of the calculation. Simulation of Quantum Systems groups calculations of physical properties and dynamics. Quantum Machine Learning covers models learned from data or feedback. Quantum Search, Optimization and Estimation groups problems such as assigning hits to tracks and evaluating integrals. Use Quantum Computing Methods when the central result is a component, a design or an assessment of performance. Cross-Topic Overviews collects surveys that span several questions. Five method tags mark the approach to computation and let readers follow it across topics. [Read about QIS methods](#qis-methods).
 
 <details>
-<summary> <b>Quantum Simulation - Equilibrium Properties and Spectra: </b> <a href="/BY_QIS/README.md#textbfcolor5bc0ebquantum-simulation---equilibrium-properties-and-spectra"> Link to Papers </a>  <code>Expand for Description</code> </summary>
+<summary> <b>Simulation of Quantum Systems - Equilibrium Properties and Spectra: </b> <a href="/BY_QIS/README.md#textbfcolor5bc0ebsimulation-of-quantum-systems---equilibrium-properties-and-spectra"> Link to Papers </a>  <code>Expand for Description</code> </summary>
 
 
 
@@ -468,11 +468,11 @@ References:
 </details>
 
 <details>
-<summary> <b>Quantum Simulation - Real-Time Dynamics: </b> <a href="/BY_QIS/README.md#textbfcolor5bc0ebquantum-simulation---real-time-dynamics"> Link to Papers </a>  <code>Expand for Description</code> </summary>
+<summary> <b>Simulation of Quantum Systems - Real-Time Dynamics: </b> <a href="/BY_QIS/README.md#textbfcolor5bc0ebsimulation-of-quantum-systems---real-time-dynamics"> Link to Papers </a>  <code>Expand for Description</code> </summary>
 
 
 
-How does a system evolve from a specified initial state? Examples include neutrino flavor conversion, the collision of wave packets and the breaking of a confining string. This section covers algorithms for Hamiltonian evolution and studies of the resulting dynamics. When the calculation uses evolution to extract a specified response function, see Matrix Elements and Correlation Functions.
+How does a system evolve from a specified initial state? Examples include neutrino flavor conversion, the collision of wave packets and the breaking of a confining string. This section covers algorithms for Hamiltonian evolution and studies of the resulting dynamics. A paper that gives a complete evolution algorithm belongs here even if it reports circuits and gate counts without simulating the dynamics. When the calculation uses evolution to extract a specified response function, see Matrix Elements and Correlation Functions.
 
 Richard Feynman first proposed the idea of quantum simulation in 1982, where he noted that simulating quantum systems on a classical computer was hard because the number of resources required grows exponentially with the size of the system, and suggested that quantum systems could be efficiently simulated by other quantum systems. Consider a general quantum simulation problem: finding the state of a quantum system described by a wavefunction $\ket{\psi}$ at some time $t$. Focusing on the case of time-independent Hamiltonian and assuming $\hbar = 1$, the solution of the Schrödinger equation $\frac{d}{dt}\ket{\psi} = -iH\ket{\psi}$ is given by $\ket{\psi(t)} = e^{-iHt} \ket{\psi(0)}$, where $H$ is the Hamiltonian of the system. The goal is to solve for $\ket{\psi(t)}$ given the initial state $\ket{\psi(0)}$ and the Hamiltonian $H$. Seth Lloyd later showed that Feynman's idea of quantum simulation could be implemented on a quantum computer. For each degree of freedom of the system, a quantum register can be allocated containing a sufficient number of qubits to approximate the state of that degree of freedom to some desired accuracy. The Hamiltonian of the system can be written as as $H = \sum_{l=1}^m H_l$, where each $H_l$ operates on only a few degrees of freedom. The Trotter decomposition can be used to approximate the time evolution operator over a single small step $\Delta t$ as $e^{-iH\Delta t} = e^{-iH_1 \Delta t} e^{-iH_2 \Delta t} \cdots e^{-iH_m \Delta t} + \mathcal{O}(\Delta t^2)$. Each $e^{-iH_l \Delta t}$ can be simulated using quantum gates on the qubits in the register corresponding to the degrees of freedom that $H_l$ operates on. To simulate the time evolution of the system for a total time $t$, this process is repeated $t = n \Delta t$ times, giving $e^{-iHt} = (e^{-iH\Delta t})^n = \left( \prod_l e^{-iH_l \Delta t} \right)^n + \mathcal{O}\left(\frac{t^2}{n}\right)$. The quantum simulation takes $\mathcal{O}(mn)$ steps, and reproduces the original time evolution to an accuracy of $h^2 t^2 m^2 / n$, where $h$ is the average size of $\lVert[H_j, H_k]\rVert$. This approach allows to simulate quantum systems that are intractable for classical computers, such as many-body quantum systems, quantum chemistry problems, and high-energy physics phenomena.
 
@@ -485,7 +485,7 @@ References:
 </details>
 
 <details>
-<summary> <b>Quantum Simulation - Matrix Elements and Correlation Functions: </b> <a href="/BY_QIS/README.md#textbfcolor5bc0ebquantum-simulation---matrix-elements-and-correlation-functions"> Link to Papers </a>  <code>Expand for Description</code> </summary>
+<summary> <b>Simulation of Quantum Systems - Matrix Elements and Correlation Functions: </b> <a href="/BY_QIS/README.md#textbfcolor5bc0ebsimulation-of-quantum-systems---matrix-elements-and-correlation-functions"> Link to Papers </a>  <code>Expand for Description</code> </summary>
 
 
 
@@ -496,14 +496,18 @@ References:
 </details>
 
 <details>
-<summary> <b>Quantum Simulation - Quantum Sampling: </b> <a href="/BY_QIS/README.md#textbfcolor5bc0ebquantum-simulation---quantum-sampling"> Link to Papers </a>  <code>Expand for Description</code> </summary>
+<summary> <b>Simulation of Quantum Systems - Quantum Sampling: </b> <a href="/BY_QIS/README.md#textbfcolor5bc0ebsimulation-of-quantum-systems---quantum-sampling"> Link to Papers </a>  <code>Expand for Description</code> </summary>
 
 
 
 A sampling algorithm draws individual outcomes from a probability distribution specified by a physical model. A run might return outgoing particle momenta or the history of a parton shower. The distribution of these outcomes is the target. For a generator that learns a distribution from example events, see Generative Modeling.
+
+A quantum walk can generate such outcomes, including the emission history of a parton shower. A random walk is a random process that describes a path that consists of a sequence of steps that are determined randomly. An example of a one dimensional discrete random walk is a random walk on the integer number line starting at $0$, and each step moves $+1$ or $-1$ with an equal probability, which is analogous to flipping a coin then, depending on the outcome, move forward or backwards on the number line. This can be described as a Markov chain, a sequence of random variables with the property that the probability of moving to the next step only depends on the current step and not the previous step, i.e. $p(X_{n+1} = x | X_1 = x_1, X_2 = x_2, \ldots) = p(X_{n+1} = x | X_n = x_n)$. This can be extended to higher dimensions. An example of a continuous random walk is Brownian motion, the random motion of particles in a medium. The quantum discrete random walk defines the movement of a walker in position basis, $\mathcal{H}_P = \{ \ket{i} : i \in \mathbb{Z} \}$, controlled by the coin in the spin-1/2 basis, $\mathcal{H}_C = \{\ket{\uparrow}, \ket{\downarrow}\}$. The translation of the walker can be represented by the unitary operator $T = \sum \ket{i + 1} \bra{i} \otimes \ket{\uparrow} \bra{\uparrow} + \sum \ket{i-1} \bra{i} \otimes \ket{\downarrow} \bra{\downarrow} $, where the index $i$ runs over $\mathbb{Z}$. Therefore, $T \ket{i} \ket{\uparrow} = \ket{i + 1} \ket{\uparrow}$ and $T \ket{i} \ket{\downarrow} = \ket{i-1} \ket{\downarrow}$. A single step of the random walk is constructed from a coin flip unitary operation $C$ and the translation operator, $T$. Therefore, a single step can be represented as a unitary operator $U = T \cdot (C \otimes \mathbb{I})$. An $N$-step quantum walk is defined by $U^N$. In the quantum random walk, the coin register is not measured during each step. This introduces interference, which is drastically different from the classical random walk.
+
 References:
   - Quantum Algorithms for Quantum Field Theories: https://arxiv.org/abs/1111.3633
   - A quantum walk approach to simulating parton showers: https://arxiv.org/abs/2109.13975
+  - Quantum Random Walks - A Comprehensive Review: https://arxiv.org/abs/1201.4780
 </details>
 
 <details>
@@ -664,7 +668,7 @@ References:
 
 
 
-Some reviews and white papers span several research questions without giving any one of them priority. This entry collects those overviews. A review focused on one question, such as how to prepare a vacuum state, appears alongside research on that question. The paper type remains a separate bibliographic attribute.
+Some reviews and white papers span several research questions without giving any one of them priority. This entry collects those overviews. A review focused on one question, such as how to prepare a vacuum state, appears alongside research on that question. A survey that stays within one group, such as quantum machine learning, appears under the topic it treats most. The paper type remains a separate bibliographic attribute.
 References:
   - Quantum Computing for Data Analysis in High-Energy Physics: https://arxiv.org/abs/2203.08805
   - Snowmass Computational Frontier: Topical Group Report on Quantum Computing: https://arxiv.org/abs/2209.06786
@@ -834,17 +838,33 @@ TBW
 
 ## QIS Methods
 
-These notes explain techniques used across research topics. Each heading matches a method tag in the paper lists.
+These notes explain the five approaches to computation used as method tags in the paper lists.
 
-<a name="qis-method-quantum-walks"></a>
+<a name="qis-method-variational-quantum-algorithms-vqa"></a>
 
 <details>
-<summary><b>Quantum Walks</b> <code>Expand for Description</code></summary>
+<summary><b>Variational Quantum Algorithms (VQA)</b> <code>Expand for Description</code></summary>
 
-A random walk is a random process that describes a path that consists of a sequence of steps that are determined randomly. An example of a one dimensional discrete random walk is a random walk on the integer number line starting at $0$, and each step moves $+1$ or $-1$ with an equal probability, which is analogous to flipping a coin then, depending on the outcome, move forward or backwards on the number line. This can be described as a Markov chain, a sequence of random variables with the property that the probability of moving to the next step only depends on the current step and not the previous step, i.e. $p(X_{n+1} = x | X_1 = x_1, X_2 = x_2, \ldots) = p(X_{n+1} = x | X_n = x_n)$. This can be extended to higher dimensions. An example of a continuous random walk is Brownian motion, the random motion of particles in a medium. The quantum discrete random walk defines the movement of a walker in position basis, $\mathcal{H}_P = \{ \ket{i} : i \in \mathbb{Z} \}$, controlled by the coin in the spin-1/2 basis, $\mathcal{H}_C = \{\ket{\uparrow}, \ket{\downarrow}\}$. The translation of the walker can be represented by the unitary operator $T = \sum \ket{i + 1} \bra{i} \otimes \ket{\uparrow} \bra{\uparrow} + \sum \ket{i-1} \bra{i} \otimes \ket{\downarrow} \bra{\downarrow} $, where the index $i$ runs over $\mathbb{Z}$. Therefore, $T \ket{i} \ket{\uparrow} = \ket{i + 1} \ket{\uparrow}$ and $T \ket{i} \ket{\downarrow} = \ket{i-1} \ket{\downarrow}$. A single step of the random walk is constructed from a coin flip unitary operation $C$ and the translation operator, $T$. Therefore, a single step can be represented as a unitary operator $U = T \cdot (C \otimes \mathbb{I})$. An $N$-step quantum walk is defined by $U^N$. In the quantum random walk, the coin register is not measured during each step. This introduces interference, which is drastically different from the classical random walk.
+Variational Quantum Algorithms (VQAs) are hybrid quantum-classical algorithms developed for near-term, noisy quantum computers. A VQA consists of three ingredients: (1) a parameterized quantum circuit (PQC), also called an ansatz, that prepares a trial state $U(\theta)\ket{0}^{\otimes n}$; (2) a cost function $C(\theta)$ that encodes the problem to be solved and is evaluated by quantum measurements; and (3) a classical optimizer that updates the parameters $\theta$ to minimize (or maximize) the cost. The quantum computer performs the state preparation and measurement, while the classical computer handles the parameter update, with the two communicating iteratively until convergence. The Variational Quantum Eigensolver (VQE) is the canonical VQA for ground-state preparation. It minimizes the energy $C(\theta) = \bra{\psi(\theta)} H \ket{\psi(\theta)}$, where $\ket{\psi(\theta)} = U(\theta)\ket{0}^{\otimes n}$ is the trial state prepared by the ansatz, to approximate the ground state of a target Hamiltonian. The Quantum Approximate Optimization Algorithm (QAOA) is the canonical VQA for combinatorial optimization. The VQA framework also underlies supervised quantum machine learning methods such as variational quantum classifiers (VQCs) and quantum neural networks (QNNs), and unsupervised quantum machine learning methods such as quantum generative adversarial networks (qGANs) and quantum autoencoders.
 
 References:
-  - Quantum Random Walks - A Comprehensive Review: https://arxiv.org/abs/1201.4780
+  - Variational quantum algorithms: https://arxiv.org/abs/2012.09265
+  - A Quantum Approximate Optimization Algorithm: https://arxiv.org/abs/1411.4028
+  - The theory of variational hybrid quantum-classical algorithms: https://arxiv.org/abs/1509.04279
+
+</details>
+
+<a name="qis-method-tensor-networks"></a>
+
+<details>
+<summary><b>Tensor Networks</b> <code>Expand for Description</code></summary>
+
+A tensor network writes the state of a many-body system as a product of small tensors joined along shared indices. For a chain of $N$ sites with local dimension $d$, a matrix product state (MPS) takes the form $\ket{\psi} = \sum_{s_1, \ldots, s_N} A_1^{s_1} A_2^{s_2} \cdots A_N^{s_N} \ket{s_1 s_2 \ldots s_N}$, where each $A_i^{s_i}$ is a matrix of size at most $D \times D$, with vectors at the two ends. The bond dimension $D$ limits the entanglement entropy across any cut to $\log D$. An MPS needs at most $N d D^2$ parameters, compared with $d^N$ amplitudes for a general state. Ground states of gapped local Hamiltonians in one dimension obey an area law for entanglement and can be approximated well at moderate $D$. The density matrix renormalization group (DMRG) optimizes an MPS to find ground states and low excited states. Other algorithms evolve the state in real time until the growth of entanglement makes the required $D$ too large. Projected entangled pair states (PEPS) extend the construction to two or more dimensions. Most of these calculations run on classical computers. They avoid the sign problem of Monte Carlo sampling, which opens lattice gauge theories at finite density and in real time to calculation. A tensor network can also set the layout of a quantum circuit.
+
+References:
+  - A Practical Introduction to Tensor Networks - Matrix Product States and Projected Entangled Pair States: https://arxiv.org/abs/1306.2164
+  - The density-matrix renormalization group in the age of matrix product states: https://arxiv.org/abs/1008.3477
+  - Review on Novel Methods for Lattice Gauge Theories: https://arxiv.org/abs/1910.00257
 
 </details>
 
@@ -861,6 +881,21 @@ References:
 
 </details>
 
+<a name="qis-method-analog-quantum-simulation"></a>
+
+<details>
+<summary><b>Analog Quantum Simulation</b> <code>Expand for Description</code></summary>
+
+An analog quantum simulator is a controllable quantum system whose Hamiltonian is engineered to match the one under study. The experiment prepares an initial state, lets the simulator evolve under its own Hamiltonian $H_{\mathrm{sim}}$ and measures the result. When a mapping between the two systems gives $H_{\mathrm{sim}} \approx H_{\mathrm{target}}$, the evolution $e^{-i H_{\mathrm{sim}} t}$ reproduces the dynamics of the target model. A digital simulation would break this evolution into a sequence of gates. Platforms include ultracold atoms in optical lattices, arrays of Rydberg atoms, trapped ions, superconducting circuits and photonic systems. For lattice gauge theories, a central task is to enforce Gauss's law, for example by giving a large energy cost to states that violate it. Another line of work uses excitations of a laboratory medium to reproduce fields on a curved spacetime. Sound waves of long wavelength in a flowing Bose-Einstein condensate obey the equation of a massless scalar field in an effective curved metric, and the flow can be arranged to include a horizon. The accuracy of an analog simulation depends on how well the engineered Hamiltonian is known and on decoherence during the evolution.
+
+References:
+  - Quantum Simulation: https://arxiv.org/abs/1308.6253
+  - Quantum Simulations of Lattice Gauge Theories using Ultracold Atoms in Optical Lattices: https://arxiv.org/abs/1503.02312
+  - Simulating Lattice Gauge Theories within Quantum Technologies: https://arxiv.org/abs/1911.00003
+  - Analogue gravity: https://arxiv.org/abs/gr-qc/0505065
+
+</details>
+
 <a name="qis-method-continuous-variable-and-photonic-computing"></a>
 
 <details>
@@ -872,20 +907,6 @@ References:
   - Quantum computation over continuous variables: https://arxiv.org/abs/quant-ph/9810082
   - Quantum information with continuous variables: https://arxiv.org/abs/quant-ph/0410100
   - Gaussian Quantum Information: https://arxiv.org/abs/1110.3234
-
-</details>
-
-<a name="qis-method-variational-quantum-algorithms-vqa"></a>
-
-<details>
-<summary><b>Variational Quantum Algorithms (VQA)</b> <code>Expand for Description</code></summary>
-
-Variational Quantum Algorithms (VQAs) are hybrid quantum-classical algorithms developed for near-term, noisy quantum computers. A VQA consists of three ingredients: (1) a parameterized quantum circuit (PQC), also called an ansatz, that prepares a trial state $U(\theta)\ket{0}^{\otimes n}$; (2) a cost function $C(\theta)$ that encodes the problem to be solved and is evaluated by quantum measurements; and (3) a classical optimizer that updates the parameters $\theta$ to minimize (or maximize) the cost. The quantum computer performs the state preparation and measurement, while the classical computer handles the parameter update, with the two communicating iteratively until convergence. The Variational Quantum Eigensolver (VQE) is the canonical VQA for ground-state preparation. It minimizes the energy $C(\theta) = \bra{\psi(\theta)} H \ket{\psi(\theta)}$, where $\ket{\psi(\theta)} = U(\theta)\ket{0}^{\otimes n}$ is the trial state prepared by the ansatz, to approximate the ground state of a target Hamiltonian. The Quantum Approximate Optimization Algorithm (QAOA) is the canonical VQA for combinatorial optimization. The VQA framework also underlies supervised quantum machine learning methods such as variational quantum classifiers (VQCs) and quantum neural networks (QNNs), and unsupervised quantum machine learning methods such as quantum generative adversarial networks (qGANs) and quantum autoencoders.
-
-References:
-  - Variational quantum algorithms: https://arxiv.org/abs/2012.09265
-  - A Quantum Approximate Optimization Algorithm: https://arxiv.org/abs/1411.4028
-  - The theory of variational hybrid quantum-classical algorithms: https://arxiv.org/abs/1509.04279
 
 </details>
 

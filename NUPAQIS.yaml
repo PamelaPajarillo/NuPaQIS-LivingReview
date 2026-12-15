@@ -108,7 +108,6 @@
 - ID: 3079074
   NUPA_Categories: Dark Matter - Axion-Photon Coupling; Dark Matter - Dark Photons and Hidden Sectors
   QIS_Categories: Quantum Metrology - Entanglement-Enhanced Sensing
-  QIS_Methods: Noise Mitigation
 
 - ID: 2613294
   NUPA_Categories: Dark Matter - Axion-Photon Coupling
@@ -389,7 +388,6 @@
 - ID: 3157169
   NUPA_Categories: Dark Matter - Axion-Photon Coupling
   QIS_Categories: Quantum Sensors - Superconducting and Solid-State Platforms
-  QIS_Methods: Quantum Error Correction
 
 - ID: 3173033
   NUPA_Categories: Dark Matter - Axion-Photon Coupling
@@ -456,7 +454,7 @@
 
 - ID: 2073078
   NUPA_Categories: Dark Matter - Dark Photons and Hidden Sectors
-  QIS_Categories: Quantum Simulation - Quantum Sampling
+  QIS_Categories: Simulation of Quantum Systems - Quantum Sampling
 
 - ID: 2135969
   NUPA_Categories: Dark Matter - Dark Photons and Hidden Sectors
@@ -903,7 +901,7 @@
 
 - ID: 2626691
   NUPA_Categories: Data Analysis - Anomaly Detection
-  QIS_Categories: Quantum Machine Learning - Classification and Regression
+  QIS_Categories: Quantum Machine Learning - Representation Learning and Anomaly Detection; Quantum Machine Learning - Classification and Regression
 
 - ID: 2626710
   NUPA_Categories: Data Analysis - Anomaly Detection
@@ -912,7 +910,7 @@
 - ID: 2655301
   NUPA_Categories: Data Analysis - Anomaly Detection; Data Analysis - Event Generation and Simulation
   QIS_Categories: Quantum Machine Learning - Representation Learning and Anomaly Detection; Quantum Machine Learning - Generative Modeling
-  QIS_Methods: Quantum Generative Adversarial Networks
+  QIS_Methods: Variational Quantum Algorithms (VQA)
 
 - ID: 2740326
   NUPA_Categories: Data Analysis - Anomaly Detection
@@ -952,8 +950,10 @@
   QIS_Methods: Quantum Annealing
 
 - ID: 1796743
+  Paper_Type: Review
   NUPA_Categories: Data Analysis - Event Classification
-  QIS_Categories: Cross-Topic Overviews
+  QIS_Categories: Quantum Machine Learning - Classification and Regression
+  QIS_Methods: Quantum Annealing; Variational Quantum Algorithms (VQA)
 
 - ID: 1866420
   NUPA_Categories: Data Analysis - Event Classification
@@ -968,7 +968,6 @@
 - ID: 1976537
   NUPA_Categories: Data Analysis - Event Classification
   QIS_Categories: Quantum Search, Optimization and Estimation - Search and Combinatorial Optimization
-  QIS_Methods: Amplitude Amplification
 
 - ID: 1853006
   NUPA_Categories: Data Analysis - Event Classification
@@ -986,7 +985,7 @@
 - ID: 2085107
   Paper_Type: Review
   NUPA_Categories: Data Analysis - Event Classification
-  QIS_Categories: Cross-Topic Overviews
+  QIS_Categories: Quantum Machine Learning - Classification and Regression
   QIS_Methods: Variational Quantum Algorithms (VQA)
 
 - ID: 2633485
@@ -1001,14 +1000,17 @@
 - ID: 2845295
   NUPA_Categories: Data Analysis - Event Classification
   QIS_Categories: Quantum Machine Learning - Classification and Regression
+  QIS_Methods: Variational Quantum Algorithms (VQA)
 
 - ID: 2850199
   NUPA_Categories: Data Analysis - Event Classification
   QIS_Categories: Quantum Machine Learning - Classification and Regression
+  QIS_Methods: Variational Quantum Algorithms (VQA)
 
 - ID: 3065063
   NUPA_Categories: Data Analysis - Event Classification
   QIS_Categories: Quantum Machine Learning - Classification and Regression
+  QIS_Methods: Variational Quantum Algorithms (VQA)
 
 - ID: 3125318
   NUPA_Categories: Data Analysis - Event Classification
@@ -1027,6 +1029,7 @@
 - ID: 2933317
   NUPA_Categories: Data Analysis - Event Classification
   QIS_Categories: Quantum Machine Learning - Representation Learning and Anomaly Detection
+  QIS_Methods: Variational Quantum Algorithms (VQA)
 
 - ID: 1781933
   NUPA_Categories: Data Analysis - Event Classification
@@ -1088,62 +1091,61 @@
 - ID: 1843063
   NUPA_Categories: Data Analysis - Event Generation and Simulation
   QIS_Categories: Quantum Machine Learning - Generative Modeling
-  QIS_Methods: Continuous-Variable and Photonic Computing; Quantum Generative Adversarial Networks
+  QIS_Methods: Continuous-Variable and Photonic Computing; Variational Quantum Algorithms (VQA)
 
 - ID: 2091037
+  Paper_Type: Review
   NUPA_Categories: Data Analysis - Event Generation and Simulation; Data Analysis - Track Reconstruction; Data Analysis - Event Classification
   QIS_Categories: Cross-Topic Overviews
 
 - ID: 1863769
   NUPA_Categories: Data Analysis - Event Generation and Simulation
   QIS_Categories: Quantum Search, Optimization and Estimation - Search and Combinatorial Optimization
-  QIS_Methods: Amplitude Amplification
 
 - ID: 2744332
   NUPA_Categories: Data Analysis - Event Generation and Simulation
   QIS_Categories: Quantum Search, Optimization and Estimation - Numerical Integration and Statistical Inference
-  QIS_Methods: Amplitude Estimation
+  QIS_Methods: Variational Quantum Algorithms (VQA)
 
 - ID: 1728687
   NUPA_Categories: Data Analysis - Event Generation and Simulation
-  QIS_Categories: Quantum Simulation - Quantum Sampling
+  QIS_Categories: Simulation of Quantum Systems - Quantum Sampling
 
 - ID: 1820606
   NUPA_Categories: Data Analysis - Event Generation and Simulation
-  QIS_Categories: Quantum Simulation - Quantum Sampling; Quantum Simulation - Matrix Elements and Correlation Functions
+  QIS_Categories: Simulation of Quantum Systems - Quantum Sampling; Simulation of Quantum Systems - Matrix Elements and Correlation Functions
 
 - ID: 2054717
   NUPA_Categories: Data Analysis - Event Generation and Simulation
-  QIS_Categories: Quantum Simulation - Quantum Sampling
-  QIS_Methods: Tensor Networks; Quantum Walks
+  QIS_Categories: Simulation of Quantum Systems - Quantum Sampling
+  QIS_Methods: Tensor Networks
 
 - ID: 2064292
+  Paper_Type: Whitepaper
   NUPA_Categories: Data Analysis - Event Generation and Simulation; Field Theory - Effective Field Theories; Lattice Field Theories - Gauge Theories
   QIS_Categories: Cross-Topic Overviews
   QIS_Methods: Tensor Networks
 
 - ID: 2121169
   NUPA_Categories: Data Analysis - Event Generation and Simulation
-  QIS_Categories: Quantum Simulation - Quantum Sampling
-  QIS_Methods: Quantum Walks
+  QIS_Categories: Simulation of Quantum Systems - Quantum Sampling
 
 - ID: 2151492
+  Paper_Type: Whitepaper
   NUPA_Categories: Data Analysis - Event Generation and Simulation
   QIS_Categories: Cross-Topic Overviews
 
 - ID: 2715777
   NUPA_Categories: Data Analysis - Event Generation and Simulation
-  QIS_Categories: Quantum Simulation - Quantum Sampling
+  QIS_Categories: Simulation of Quantum Systems - Quantum Sampling
 
 - ID: 1933807
   NUPA_Categories: Data Analysis - Event Generation and Simulation
-  QIS_Categories: Quantum Simulation - Quantum Sampling
-  QIS_Methods: Quantum Walks
+  QIS_Categories: Simulation of Quantum Systems - Quantum Sampling
 
 - ID: 2892342
   NUPA_Categories: Data Analysis - Event Generation and Simulation; Experimental Techniques - Detector Technologies
   QIS_Categories: Quantum Search, Optimization and Estimation - Numerical Integration and Statistical Inference
-  QIS_Methods: Amplitude Estimation; Quantum Walks
 
 - ID: 2673374
   NUPA_Categories: Data Analysis - Event Generation and Simulation; Lattice Field Theories - Gauge Theories; Lattice Field Theories - Schwinger Model
@@ -1153,31 +1155,32 @@
 - ID: 1854278
   NUPA_Categories: Data Analysis - Event Generation and Simulation
   QIS_Categories: Quantum Machine Learning - Generative Modeling
-  QIS_Methods: Variational Quantum Algorithms (VQA); Quantum Generative Adversarial Networks
+  QIS_Methods: Variational Quantum Algorithms (VQA)
 
 - ID: 1944902
   NUPA_Categories: Data Analysis - Event Generation and Simulation
   QIS_Categories: Quantum Machine Learning - Generative Modeling
-  QIS_Methods: Quantum Generative Adversarial Networks
+  QIS_Methods: Variational Quantum Algorithms (VQA)
 
 - ID: 2001819
   NUPA_Categories: Data Analysis - Event Generation and Simulation
   QIS_Categories: Quantum Search, Optimization and Estimation - Numerical Integration and Statistical Inference
-  QIS_Methods: Amplitude Estimation; Quantum Generative Adversarial Networks
+  QIS_Methods: Variational Quantum Algorithms (VQA)
 
 - ID: 2089215
   NUPA_Categories: Data Analysis - Event Generation and Simulation
   QIS_Categories: Quantum Machine Learning - Generative Modeling
-  QIS_Methods: Quantum Generative Adversarial Networks
+  QIS_Methods: Variational Quantum Algorithms (VQA)
 
 - ID: 2636778
   NUPA_Categories: Data Analysis - Event Generation and Simulation
   QIS_Categories: Quantum Machine Learning - Generative Modeling
+  QIS_Methods: Variational Quantum Algorithms (VQA)
 
 - ID: 2659249
   NUPA_Categories: Data Analysis - Event Generation and Simulation
   QIS_Categories: Quantum Machine Learning - Generative Modeling
-  QIS_Methods: Quantum Generative Adversarial Networks
+  QIS_Methods: Variational Quantum Algorithms (VQA)
 
 - ID: 2731366
   NUPA_Categories: Data Analysis - Event Generation and Simulation
@@ -1185,12 +1188,14 @@
   QIS_Methods: Quantum Annealing
 
 - ID: 2820252
+  Paper_Type: Review
   NUPA_Categories: Data Analysis - Event Generation and Simulation; Experimental Techniques - Detector Technologies; Data Analysis - Event Classification
   QIS_Categories: Cross-Topic Overviews
 
 - ID: 2840555
   NUPA_Categories: Data Analysis - Event Generation and Simulation
   QIS_Categories: Quantum Machine Learning - Generative Modeling
+  QIS_Methods: Variational Quantum Algorithms (VQA)
 
 - ID: 2843890
   NUPA_Categories: Data Analysis - Event Generation and Simulation
@@ -1204,7 +1209,7 @@
 
 - ID: 1867955
   NUPA_Categories: Data Analysis - Event Generation and Simulation; Quantum Chromodynamics - Hadron Structure and Deep Inelastic Scattering
-  QIS_Categories: Quantum Simulation - Matrix Elements and Correlation Functions
+  QIS_Categories: Simulation of Quantum Systems - Matrix Elements and Correlation Functions
   QIS_Methods: Variational Quantum Algorithms (VQA)
 
 - ID: 2047246
@@ -1251,42 +1256,40 @@
   QIS_Methods: Quantum Annealing
 
 - ID: 2675145
+  Paper_Type: Whitepaper
   NUPA_Categories: Data Analysis - Jet Reconstruction; Data Analysis - Track Reconstruction; Data Analysis - Event Classification; Data Analysis - Event Generation and Simulation; Experimental Techniques - Detector Technologies; Lattice Field Theories - Gauge Theories
   QIS_Categories: Cross-Topic Overviews
 
 - ID: 2841223
   NUPA_Categories: Data Analysis - Jet Reconstruction
   QIS_Categories: Quantum Search, Optimization and Estimation - Search and Combinatorial Optimization
-  QIS_Methods: Annealing-Inspired Optimization
 
 - ID: 1751122
   NUPA_Categories: Data Analysis - Jet Reconstruction
   QIS_Categories: Quantum Search, Optimization and Estimation - Search and Combinatorial Optimization
-  QIS_Methods: Quantum Annealing; Amplitude Amplification
+  QIS_Methods: Quantum Annealing
 
 - ID: 2153724
   NUPA_Categories: Data Analysis - Jet Reconstruction
   QIS_Categories: Quantum Search, Optimization and Estimation - Search and Combinatorial Optimization
-  QIS_Methods: Amplitude Amplification
 
 - ID: 2752456
   Paper_Type: Review
   NUPA_Categories: Data Analysis - Jet Reconstruction; Data Analysis - Event Generation and Simulation
   QIS_Categories: Cross-Topic Overviews
-  QIS_Methods: Amplitude Amplification; Amplitude Estimation
 
 - ID: 2893520
   NUPA_Categories: Data Analysis - Jet Reconstruction
   QIS_Categories: Quantum Search, Optimization and Estimation - Search and Combinatorial Optimization
-  QIS_Methods: Variational Quantum Algorithms (VQA); Quantum Approximate Optimization Algorithm (QAOA)
+  QIS_Methods: Variational Quantum Algorithms (VQA)
 
 - ID: 2136025
   NUPA_Categories: Data Analysis - Jet Reconstruction
-  QIS_Categories: Quantum Simulation - Real-Time Dynamics
+  QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics
 
 - ID: 2849124
   NUPA_Categories: Data Analysis - Jet Reconstruction; Quantum Chromodynamics - Jets and Hadronization
-  QIS_Categories: Quantum Simulation - Real-Time Dynamics
+  QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics
 
 - ID: 2656704
   NUPA_Categories: Data Analysis - Jet Reconstruction; Data Analysis - Event Classification
@@ -1309,7 +1312,6 @@
 - ID: 2066509
   NUPA_Categories: Data Analysis - Jet Reconstruction
   QIS_Categories: Quantum Search, Optimization and Estimation - Search and Combinatorial Optimization
-  QIS_Methods: Amplitude Amplification
 
 - ID: 2039391
   NUPA_Categories: Data Analysis - Jet Reconstruction
@@ -1347,7 +1349,7 @@
 - ID: 1749369
   NUPA_Categories: Data Analysis - Track Reconstruction
   QIS_Categories: Quantum Search, Optimization and Estimation - Search and Combinatorial Optimization
-  QIS_Methods: Annealing-Inspired Optimization
+  QIS_Methods: Quantum Annealing
 
 - ID: 1785920
   NUPA_Categories: Data Analysis - Track Reconstruction
@@ -1361,39 +1363,35 @@
 - ID: 1832645
   NUPA_Categories: Data Analysis - Track Reconstruction
   QIS_Categories: Quantum Computing Methods - Benchmarking and Resource Estimation
-  QIS_Methods: Quantum Annealing; Quantum Associative Memory
+  QIS_Methods: Quantum Annealing
 
 - ID: 2823220
   NUPA_Categories: Data Analysis - Track Reconstruction
   QIS_Categories: Quantum Search, Optimization and Estimation - Search and Combinatorial Optimization
-  QIS_Methods: Annealing-Inspired Optimization
 
 - ID: 1718110
   NUPA_Categories: Data Analysis - Track Reconstruction
   QIS_Categories: Quantum Computing Methods - Benchmarking and Resource Estimation
-  QIS_Methods: Quantum Associative Memory
 
 - ID: 1860508
   NUPA_Categories: Data Analysis - Track Reconstruction
   QIS_Categories: Quantum Computing Methods - Benchmarking and Resource Estimation
-  QIS_Methods: Amplitude Amplification
 
 - ID: 2717866
   NUPA_Categories: Data Analysis - Track Reconstruction
   QIS_Categories: Quantum Search, Optimization and Estimation - Search and Combinatorial Optimization
-  QIS_Methods: Amplitude Amplification
 
 - ID: 2684188
   NUPA_Categories: Data Analysis - Track Reconstruction
   QIS_Categories: Quantum Search, Optimization and Estimation - Search and Combinatorial Optimization
-  QIS_Methods: Harrow-Hassidim-Lloyd (HHL) Algorithm
 
 - ID: 1806878
   NUPA_Categories: Data Analysis - Track Reconstruction
   QIS_Categories: Quantum Machine Learning - Classification and Regression
-  QIS_Methods: Tensor Networks
+  QIS_Methods: Tensor Networks; Variational Quantum Algorithms (VQA)
 
 - ID: 1832545
+  Paper_Type: Review
   NUPA_Categories: Data Analysis - Track Reconstruction; Data Analysis - Event Classification
   QIS_Categories: Cross-Topic Overviews
 
@@ -1409,12 +1407,15 @@
 - ID: 2785199
   NUPA_Categories: Data Analysis - Track Reconstruction
   QIS_Categories: Quantum Machine Learning - Classification and Regression
+  QIS_Methods: Variational Quantum Algorithms (VQA)
 
 - ID: 2866934
   NUPA_Categories: Data Analysis - Track Reconstruction
   QIS_Categories: Quantum Machine Learning - Classification and Regression
+  QIS_Methods: Variational Quantum Algorithms (VQA)
 
 - ID: 3085415
+  Paper_Type: Review
   NUPA_Categories: Data Analysis - Track Reconstruction; Data Analysis - Event Classification
   QIS_Categories: Cross-Topic Overviews
   QIS_Methods: Variational Quantum Algorithms (VQA); Quantum Annealing
@@ -1440,7 +1441,7 @@
 
 - ID: 1929650
   NUPA_Categories: Data Analysis - Track Reconstruction
-  QIS_Categories: Quantum Computing Methods - Benchmarking and Resource Estimation
+  QIS_Categories: Quantum Machine Learning - Classification and Regression; Quantum Computing Methods - Benchmarking and Resource Estimation
   QIS_Methods: Variational Quantum Algorithms (VQA)
 
 - ID: 2032051
@@ -1456,7 +1457,7 @@
 - ID: 2711221
   NUPA_Categories: Data Analysis - Track Reconstruction
   QIS_Categories: Quantum Search, Optimization and Estimation - Search and Combinatorial Optimization
-  QIS_Methods: Variational Quantum Algorithms (VQA); Quantum Approximate Optimization Algorithm (QAOA)
+  QIS_Methods: Variational Quantum Algorithms (VQA)
 
 # ----- Experimental Techniques - Accelerator Physics and Controls (4 primary) -----
 
@@ -1464,12 +1465,12 @@
 - ID: 2155336
   NUPA_Categories: Experimental Techniques - Accelerator Physics and Controls
   QIS_Categories: Quantum Machine Learning - Reinforcement Learning
-  QIS_Methods: Quantum Annealing; Reinforcement Learning
+  QIS_Methods: Quantum Annealing
 
 - ID: 3080921
   NUPA_Categories: Experimental Techniques - Accelerator Physics and Controls
   QIS_Categories: Quantum Machine Learning - Reinforcement Learning
-  QIS_Methods: Quantum Annealing; Reinforcement Learning
+  QIS_Methods: Quantum Annealing
 
 - ID: 2784879
   NUPA_Categories: Experimental Techniques - Accelerator Physics and Controls
@@ -1491,7 +1492,6 @@
 - ID: 2702829
   NUPA_Categories: Experimental Techniques - Detector Technologies
   QIS_Categories: Quantum Computing Methods - Error Control
-  QIS_Methods: Noise Mitigation
 
 - ID: 1724800
   Paper_Type: Whitepaper
@@ -1542,31 +1542,30 @@
 
 - ID: 652868
   NUPA_Categories: Field Theory - Cosmological Backgrounds
-  QIS_Categories: Quantum Simulation - Real-Time Dynamics
+  QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics
   QIS_Methods: Analog Quantum Simulation
 
 - ID: 2801254
   NUPA_Categories: Field Theory - Cosmological Backgrounds
-  QIS_Categories: Quantum Simulation - Real-Time Dynamics
+  QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics
   QIS_Methods: Quantum Annealing
 
 - ID: 3172600
   NUPA_Categories: Field Theory - Cosmological Backgrounds
-  QIS_Categories: Quantum Simulation - Real-Time Dynamics
+  QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics
   QIS_Methods: Quantum Annealing; Tensor Networks
 
 - ID: 1818700
   NUPA_Categories: Field Theory - Cosmological Backgrounds
-  QIS_Categories: Quantum Simulation - Real-Time Dynamics
+  QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics
 
 - ID: 2836984
   NUPA_Categories: Field Theory - Cosmological Backgrounds
-  QIS_Categories: Quantum Simulation - Real-Time Dynamics
-  QIS_Methods: Noise Mitigation
+  QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics
 
 - ID: 3152384
   NUPA_Categories: Field Theory - Cosmological Backgrounds
-  QIS_Categories: Quantum Simulation - Real-Time Dynamics
+  QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics
 
 - ID: 1798340
   NUPA_Categories: Field Theory - Cosmological Backgrounds
@@ -1581,12 +1580,12 @@
 
 - ID: 1765494
   NUPA_Categories: Field Theory - Effective Field Theories
-  QIS_Categories: Quantum Simulation - Matrix Elements and Correlation Functions; Quantum Simulation - Equilibrium Properties and Spectra
+  QIS_Categories: Simulation of Quantum Systems - Matrix Elements and Correlation Functions; Simulation of Quantum Systems - Equilibrium Properties and Spectra
   QIS_Methods: Variational Quantum Algorithms (VQA)
 
 - ID: 1845763
   NUPA_Categories: Field Theory - Effective Field Theories
-  QIS_Categories: Quantum Simulation - Matrix Elements and Correlation Functions
+  QIS_Categories: Simulation of Quantum Systems - Matrix Elements and Correlation Functions
 
 - ID: 2734688
   NUPA_Categories: Field Theory - Effective Field Theories
@@ -1611,12 +1610,12 @@
 
 - ID: 1647601
   NUPA_Categories: Field Theory - Effective Field Theories
-  QIS_Categories: Quantum Simulation - Equilibrium Properties and Spectra
+  QIS_Categories: Simulation of Quantum Systems - Equilibrium Properties and Spectra
   QIS_Methods: Variational Quantum Algorithms (VQA)
 
 - ID: 2114953
   NUPA_Categories: Field Theory - Effective Field Theories
-  QIS_Categories: Quantum Simulation - Equilibrium Properties and Spectra
+  QIS_Categories: Simulation of Quantum Systems - Equilibrium Properties and Spectra
   QIS_Methods: Continuous-Variable and Photonic Computing
 
 - ID: 1811389
@@ -1875,16 +1874,16 @@
 
 - ID: 1459064
   NUPA_Categories: Lattice Field Theories - Gauge Theories
-  QIS_Categories: Quantum Simulation - Real-Time Dynamics; Quantum Information - Entanglement and Bell Nonlocality
+  QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics; Quantum Information - Entanglement and Bell Nonlocality
 
 - ID: 1722024
   NUPA_Categories: Lattice Field Theories - Gauge Theories
-  QIS_Categories: Quantum Computing Methods - Simulator and System Design; Quantum Simulation - Real-Time Dynamics
+  QIS_Categories: Quantum Computing Methods - Simulator and System Design; Simulation of Quantum Systems - Real-Time Dynamics
   QIS_Methods: Analog Quantum Simulation
 
 - ID: 1729243
   NUPA_Categories: Lattice Field Theories - Gauge Theories
-  QIS_Categories: Quantum Simulation - Equilibrium Properties and Spectra
+  QIS_Categories: Simulation of Quantum Systems - Equilibrium Properties and Spectra
 
 - ID: 1748650
   NUPA_Categories: Lattice Field Theories - Gauge Theories
@@ -1902,6 +1901,7 @@
   QIS_Methods: Analog Quantum Simulation
 
 - ID: 1881583
+  Paper_Type: Review
   NUPA_Categories: Lattice Field Theories - Gauge Theories; Field Theory - Effective Field Theories
   QIS_Categories: Cross-Topic Overviews
 
@@ -1911,19 +1911,19 @@
 
 - ID: 2107137
   NUPA_Categories: Lattice Field Theories - Gauge Theories
-  QIS_Categories: Quantum Simulation - Real-Time Dynamics
+  QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics
 
 - ID: 2155128
   NUPA_Categories: Lattice Field Theories - Gauge Theories
-  QIS_Categories: Quantum Simulation - Real-Time Dynamics
+  QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics
 
 - ID: 2161656
   NUPA_Categories: Lattice Field Theories - Gauge Theories
-  QIS_Categories: Quantum Simulation - Real-Time Dynamics; Quantum Simulation - Matrix Elements and Correlation Functions; Quantum Information - Entanglement and Bell Nonlocality
+  QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics; Simulation of Quantum Systems - Matrix Elements and Correlation Functions; Quantum Information - Entanglement and Bell Nonlocality
 
 - ID: 2670443
   NUPA_Categories: Lattice Field Theories - Gauge Theories
-  QIS_Categories: Quantum Simulation - Real-Time Dynamics
+  QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics
   QIS_Methods: Analog Quantum Simulation
 
 - ID: 2747173
@@ -1934,11 +1934,11 @@
 - ID: 2753868
   NUPA_Categories: Lattice Field Theories - Gauge Theories
   QIS_Categories: Quantum Computing Methods - State Preparation Protocols
-  QIS_Methods: Variational Quantum Algorithms (VQA); Noise Mitigation
+  QIS_Methods: Variational Quantum Algorithms (VQA)
 
 - ID: 2757972
   NUPA_Categories: Lattice Field Theories - Gauge Theories
-  QIS_Categories: Quantum Simulation - Real-Time Dynamics
+  QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics
 
 - ID: 2811637
   NUPA_Categories: Lattice Field Theories - Gauge Theories
@@ -1946,59 +1946,57 @@
 
 - ID: 2813740
   NUPA_Categories: Lattice Field Theories - Gauge Theories
-  QIS_Categories: Quantum Simulation - Real-Time Dynamics; Quantum Information - Entanglement and Bell Nonlocality
+  QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics; Quantum Information - Entanglement and Bell Nonlocality
 
 - ID: 2841861
   NUPA_Categories: Lattice Field Theories - Gauge Theories
-  QIS_Categories: Quantum Simulation - Real-Time Dynamics
+  QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics
   QIS_Methods: Analog Quantum Simulation
 
 - ID: 2847530
   NUPA_Categories: Lattice Field Theories - Gauge Theories
   QIS_Categories: Quantum Computing Methods - Quantum Circuits and Subroutines; Quantum Computing Methods - Error Control
-  QIS_Methods: Noise Mitigation
 
 - ID: 2850049
   NUPA_Categories: Lattice Field Theories - Gauge Theories
-  QIS_Categories: Quantum Simulation - Real-Time Dynamics
+  QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics
   QIS_Methods: Analog Quantum Simulation
 
 - ID: 2924433
   NUPA_Categories: Lattice Field Theories - Gauge Theories
-  QIS_Categories: Quantum Simulation - Real-Time Dynamics
+  QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics
   QIS_Methods: Analog Quantum Simulation
 
 - ID: 2925564
   NUPA_Categories: Lattice Field Theories - Gauge Theories
-  QIS_Categories: Quantum Simulation - Real-Time Dynamics
+  QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics
 
 - ID: 2931439
   NUPA_Categories: Lattice Field Theories - Gauge Theories
-  QIS_Categories: Quantum Simulation - Real-Time Dynamics
-  QIS_Methods: Noise Mitigation
+  QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics
 
 - ID: 2954838
   NUPA_Categories: Lattice Field Theories - Gauge Theories
-  QIS_Categories: Quantum Simulation - Real-Time Dynamics
+  QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics
   QIS_Methods: Analog Quantum Simulation
 
 - ID: 2958959
   NUPA_Categories: Lattice Field Theories - Gauge Theories
-  QIS_Categories: Quantum Simulation - Real-Time Dynamics
+  QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics
   QIS_Methods: Analog Quantum Simulation
 
 - ID: 3098812
   NUPA_Categories: Lattice Field Theories - Gauge Theories
   QIS_Categories: Quantum Computing Methods - Simulator and System Design
-  QIS_Methods: Analog Quantum Simulation; Tensor Networks; Noise Mitigation
+  QIS_Methods: Analog Quantum Simulation; Tensor Networks
 
 - ID: 3142476
   NUPA_Categories: Lattice Field Theories - Gauge Theories
-  QIS_Categories: Quantum Simulation - Real-Time Dynamics
+  QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics
 
 - ID: 3142477
   NUPA_Categories: Lattice Field Theories - Gauge Theories
-  QIS_Categories: Quantum Simulation - Real-Time Dynamics
+  QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics
 
 - ID: 2841209
   NUPA_Categories: Lattice Field Theories - Gauge Theories
@@ -2012,7 +2010,7 @@
 
 - ID: 1851893
   NUPA_Categories: Lattice Field Theories - Gauge Theories
-  QIS_Categories: Quantum Simulation - Equilibrium Properties and Spectra; Quantum Simulation - Real-Time Dynamics
+  QIS_Categories: Simulation of Quantum Systems - Equilibrium Properties and Spectra; Simulation of Quantum Systems - Real-Time Dynamics
   QIS_Methods: Quantum Annealing
 
 - ID: 684398
@@ -2022,12 +2020,12 @@
 
 - ID: 1258607
   NUPA_Categories: Lattice Field Theories - Gauge Theories; Lattice Field Theories - Scalar and Fermion Theories
-  QIS_Categories: Quantum Simulation - Equilibrium Properties and Spectra
+  QIS_Categories: Simulation of Quantum Systems - Equilibrium Properties and Spectra
   QIS_Methods: Tensor Networks
 
 - ID: 1325807
   NUPA_Categories: Lattice Field Theories - Gauge Theories
-  QIS_Categories: Quantum Computing Methods - Representations and Encodings; Quantum Simulation - Equilibrium Properties and Spectra
+  QIS_Categories: Quantum Computing Methods - Representations and Encodings; Simulation of Quantum Systems - Equilibrium Properties and Spectra
   QIS_Methods: Tensor Networks
 
 - ID: 1351227
@@ -2036,13 +2034,14 @@
   QIS_Methods: Analog Quantum Simulation
 
 - ID: 1421166
+  Paper_Type: Review
   NUPA_Categories: Lattice Field Theories - Gauge Theories
   QIS_Categories: Cross-Topic Overviews
   QIS_Methods: Analog Quantum Simulation; Tensor Networks
 
 - ID: 1610859
   NUPA_Categories: Lattice Field Theories - Gauge Theories
-  QIS_Categories: Quantum Computing Methods - Representations and Encodings; Quantum Simulation - Equilibrium Properties and Spectra; Quantum Information - Entanglement Entropy and Complexity
+  QIS_Categories: Quantum Computing Methods - Representations and Encodings; Simulation of Quantum Systems - Equilibrium Properties and Spectra; Quantum Information - Entanglement Entropy and Complexity
   QIS_Methods: Tensor Networks
 
 - ID: 1633441
@@ -2052,15 +2051,16 @@
 
 - ID: 1691209
   NUPA_Categories: Lattice Field Theories - Gauge Theories
-  QIS_Categories: Quantum Simulation - Equilibrium Properties and Spectra
+  QIS_Categories: Simulation of Quantum Systems - Equilibrium Properties and Spectra
   QIS_Methods: Tensor Networks
 
 - ID: 1713518
   NUPA_Categories: Lattice Field Theories - Gauge Theories
-  QIS_Categories: Quantum Simulation - Equilibrium Properties and Spectra
+  QIS_Categories: Simulation of Quantum Systems - Equilibrium Properties and Spectra
   QIS_Methods: Tensor Networks
 
 - ID: 1762586
+  Paper_Type: Review
   NUPA_Categories: Lattice Field Theories - Gauge Theories
   QIS_Categories: Cross-Topic Overviews
   QIS_Methods: Analog Quantum Simulation; Tensor Networks
@@ -2071,6 +2071,7 @@
   QIS_Methods: Analog Quantum Simulation; Tensor Networks
 
 - ID: 2048957
+  Paper_Type: Whitepaper
   NUPA_Categories: Lattice Field Theories - Gauge Theories
   QIS_Categories: Cross-Topic Overviews
   QIS_Methods: Tensor Networks
@@ -2080,16 +2081,17 @@
   QIS_Categories: Quantum Computing Methods - Quantum Circuits and Subroutines
 
 - ID: 2675039
+  Paper_Type: Review
   NUPA_Categories: Lattice Field Theories - Gauge Theories
   QIS_Categories: Cross-Topic Overviews
 
 - ID: 2759081
   NUPA_Categories: Lattice Field Theories - Gauge Theories
-  QIS_Categories: Quantum Computing Methods - Representations and Encodings; Quantum Simulation - Real-Time Dynamics
+  QIS_Categories: Quantum Computing Methods - Representations and Encodings; Simulation of Quantum Systems - Real-Time Dynamics
 
 - ID: 2833044
   NUPA_Categories: Lattice Field Theories - Gauge Theories
-  QIS_Categories: Quantum Simulation - Real-Time Dynamics
+  QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics
   QIS_Methods: Variational Quantum Algorithms (VQA); Tensor Networks
 
 - ID: 2900982
@@ -2097,6 +2099,7 @@
   QIS_Categories: Quantum Computing Methods - Representations and Encodings
 
 - ID: 2957684
+  Paper_Type: Review
   NUPA_Categories: Lattice Field Theories - Gauge Theories
   QIS_Categories: Cross-Topic Overviews
   QIS_Methods: Tensor Networks
@@ -2104,7 +2107,6 @@
 - ID: 1988127
   NUPA_Categories: Lattice Field Theories - Gauge Theories
   QIS_Categories: Quantum Computing Methods - Error Control
-  QIS_Methods: Quantum Error Correction
 
 - ID: 2626033
   NUPA_Categories: Lattice Field Theories - Gauge Theories
@@ -2117,11 +2119,10 @@
 - ID: 2858246
   NUPA_Categories: Lattice Field Theories - Gauge Theories
   QIS_Categories: Quantum Computing Methods - Error Control
-  QIS_Methods: Noise Mitigation
 
 - ID: 694221
   NUPA_Categories: Lattice Field Theories - Gauge Theories
-  QIS_Categories: Quantum Simulation - Real-Time Dynamics
+  QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics
 
 - ID: 1202281
   NUPA_Categories: Lattice Field Theories - Gauge Theories
@@ -2134,7 +2135,7 @@
 
 - ID: 1726096
   NUPA_Categories: Lattice Field Theories - Gauge Theories
-  QIS_Categories: Quantum Simulation - Real-Time Dynamics; Quantum Simulation - Matrix Elements and Correlation Functions
+  QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics; Simulation of Quantum Systems - Matrix Elements and Correlation Functions
 
 - ID: 1750012
   NUPA_Categories: Lattice Field Theories - Gauge Theories
@@ -2142,26 +2143,26 @@
 
 - ID: 1804749
   NUPA_Categories: Lattice Field Theories - Gauge Theories
-  QIS_Categories: Quantum Simulation - Matrix Elements and Correlation Functions
+  QIS_Categories: Simulation of Quantum Systems - Matrix Elements and Correlation Functions
 
 - ID: 1895087
   NUPA_Categories: Lattice Field Theories - Gauge Theories
-  QIS_Categories: Quantum Simulation - Real-Time Dynamics
+  QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics
   QIS_Methods: Analog Quantum Simulation
 
 - ID: 2106012
   NUPA_Categories: Lattice Field Theories - Gauge Theories
-  QIS_Categories: Quantum Simulation - Equilibrium Properties and Spectra; Quantum Simulation - Real-Time Dynamics
+  QIS_Categories: Simulation of Quantum Systems - Equilibrium Properties and Spectra; Simulation of Quantum Systems - Real-Time Dynamics
   QIS_Methods: Quantum Annealing
 
 - ID: 2628722
+  Paper_Type: Review
   NUPA_Categories: Lattice Field Theories - Gauge Theories
   QIS_Categories: Cross-Topic Overviews
 
 - ID: 2656563
   NUPA_Categories: Lattice Field Theories - Gauge Theories
-  QIS_Categories: Quantum Computing Methods - Error Control; Quantum Simulation - Equilibrium Properties and Spectra
-  QIS_Methods: Noise Mitigation
+  QIS_Categories: Quantum Computing Methods - Error Control; Simulation of Quantum Systems - Equilibrium Properties and Spectra
 
 - ID: 2803471
   NUPA_Categories: Lattice Field Theories - Gauge Theories
@@ -2170,7 +2171,7 @@
 
 - ID: 2808364
   NUPA_Categories: Lattice Field Theories - Gauge Theories
-  QIS_Categories: Quantum Simulation - Equilibrium Properties and Spectra
+  QIS_Categories: Simulation of Quantum Systems - Equilibrium Properties and Spectra
   QIS_Methods: Tensor Networks; Variational Quantum Algorithms (VQA)
 
 - ID: 2852136
@@ -2179,11 +2180,11 @@
 
 - ID: 2925572
   NUPA_Categories: Lattice Field Theories - Gauge Theories
-  QIS_Categories: Quantum Simulation - Real-Time Dynamics
+  QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics
 
 - ID: 2925824
   NUPA_Categories: Lattice Field Theories - Gauge Theories
-  QIS_Categories: Quantum Simulation - Real-Time Dynamics
+  QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics
   QIS_Methods: Tensor Networks
 
 - ID: 2935723
@@ -2197,7 +2198,7 @@
 
 - ID: 3152851
   NUPA_Categories: Lattice Field Theories - Gauge Theories
-  QIS_Categories: Quantum Simulation - Real-Time Dynamics
+  QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics
 
 - ID: 1680642
   NUPA_Categories: Lattice Field Theories - Gauge Theories
@@ -2234,7 +2235,7 @@
 
 - ID: 1893456
   NUPA_Categories: Lattice Field Theories - Gauge Theories
-  QIS_Categories: Quantum Simulation - Real-Time Dynamics; Quantum Computing Methods - Benchmarking and Resource Estimation
+  QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics; Quantum Computing Methods - Benchmarking and Resource Estimation
 
 - ID: 1969341
   NUPA_Categories: Lattice Field Theories - Gauge Theories
@@ -2254,7 +2255,7 @@
 
 - ID: 2618622
   NUPA_Categories: Lattice Field Theories - Gauge Theories
-  QIS_Categories: Quantum Computing Methods - Benchmarking and Resource Estimation
+  QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics; Quantum Computing Methods - Benchmarking and Resource Estimation
 
 - ID: 2713507
   NUPA_Categories: Lattice Field Theories - Gauge Theories
@@ -2282,7 +2283,7 @@
 
 - ID: 2850186
   NUPA_Categories: Lattice Field Theories - Gauge Theories
-  QIS_Categories: Quantum Computing Methods - Quantum Circuits and Subroutines
+  QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics; Quantum Computing Methods - Representations and Encodings
 
 - ID: 2983512
   NUPA_Categories: Lattice Field Theories - Gauge Theories
@@ -2295,7 +2296,7 @@
 
 - ID: 3109674
   NUPA_Categories: Lattice Field Theories - Gauge Theories
-  QIS_Categories: Quantum Simulation - Real-Time Dynamics
+  QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics
 
 - ID: 3130198
   NUPA_Categories: Lattice Field Theories - Gauge Theories
@@ -2307,12 +2308,12 @@
 
 - ID: 1847158
   NUPA_Categories: Lattice Field Theories - Gauge Theories
-  QIS_Categories: Quantum Simulation - Equilibrium Properties and Spectra
+  QIS_Categories: Simulation of Quantum Systems - Equilibrium Properties and Spectra
   QIS_Methods: Variational Quantum Algorithms (VQA)
 
 - ID: 2823370
   NUPA_Categories: Lattice Field Theories - Gauge Theories
-  QIS_Categories: Quantum Simulation - Equilibrium Properties and Spectra
+  QIS_Categories: Simulation of Quantum Systems - Equilibrium Properties and Spectra
   QIS_Methods: Variational Quantum Algorithms (VQA)
 
 - ID: 2873823
@@ -2322,7 +2323,7 @@
 
 - ID: 2954603
   NUPA_Categories: Lattice Field Theories - Gauge Theories
-  QIS_Categories: Quantum Simulation - Equilibrium Properties and Spectra
+  QIS_Categories: Simulation of Quantum Systems - Equilibrium Properties and Spectra
   QIS_Methods: Variational Quantum Algorithms (VQA); Tensor Networks
 
 - ID: 2069448
@@ -2334,25 +2335,25 @@
 
 - ID: 1082274
   NUPA_Categories: Lattice Field Theories - Scalar and Fermion Theories; Field Theory - Effective Field Theories; Field Theory - Scattering Amplitudes
-  QIS_Categories: Quantum Simulation - Quantum Sampling
+  QIS_Categories: Simulation of Quantum Systems - Quantum Sampling
 
 - ID: 2919034
   NUPA_Categories: Lattice Field Theories - Scalar and Fermion Theories
-  QIS_Categories: Quantum Simulation - Real-Time Dynamics
+  QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics
 
 - ID: 2805631
   NUPA_Categories: Lattice Field Theories - Scalar and Fermion Theories
-  QIS_Categories: Quantum Simulation - Real-Time Dynamics
+  QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics
   QIS_Methods: Continuous-Variable and Photonic Computing
 
 - ID: 2875247
   NUPA_Categories: Lattice Field Theories - Scalar and Fermion Theories
-  QIS_Categories: Quantum Simulation - Real-Time Dynamics
+  QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics
   QIS_Methods: Continuous-Variable and Photonic Computing
 
 - ID: 2937836
   NUPA_Categories: Lattice Field Theories - Scalar and Fermion Theories
-  QIS_Categories: Quantum Simulation - Real-Time Dynamics; Quantum Computing Methods - State Preparation Protocols
+  QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics; Quantum Computing Methods - State Preparation Protocols
   QIS_Methods: Continuous-Variable and Photonic Computing; Tensor Networks
 
 - ID: 1647955
@@ -2363,15 +2364,14 @@
 - ID: 1917079
   NUPA_Categories: Lattice Field Theories - Scalar and Fermion Theories; Lattice Field Theories - Gauge Theories
   QIS_Categories: Quantum Computing Methods - Error Control
-  QIS_Methods: Quantum Error Correction
 
 - ID: 945972
   NUPA_Categories: Lattice Field Theories - Scalar and Fermion Theories
-  QIS_Categories: Quantum Simulation - Quantum Sampling
+  QIS_Categories: Simulation of Quantum Systems - Quantum Sampling
 
 - ID: 1292843
   NUPA_Categories: Lattice Field Theories - Scalar and Fermion Theories
-  QIS_Categories: Quantum Simulation - Quantum Sampling
+  QIS_Categories: Simulation of Quantum Systems - Quantum Sampling
 
 - ID: 1705931
   NUPA_Categories: Lattice Field Theories - Scalar and Fermion Theories
@@ -2379,16 +2379,15 @@
 
 - ID: 2177490
   NUPA_Categories: Lattice Field Theories - Scalar and Fermion Theories
-  QIS_Categories: Quantum Simulation - Real-Time Dynamics
-  QIS_Methods: Noise Mitigation
+  QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics
 
 - ID: 2809322
   NUPA_Categories: Lattice Field Theories - Scalar and Fermion Theories
-  QIS_Categories: Quantum Simulation - Matrix Elements and Correlation Functions; Quantum Computing Methods - Benchmarking and Resource Estimation
+  QIS_Categories: Simulation of Quantum Systems - Matrix Elements and Correlation Functions; Quantum Computing Methods - Benchmarking and Resource Estimation
 
 - ID: 2854621
   NUPA_Categories: Lattice Field Theories - Scalar and Fermion Theories
-  QIS_Categories: Quantum Simulation - Equilibrium Properties and Spectra
+  QIS_Categories: Simulation of Quantum Systems - Equilibrium Properties and Spectra
 
 - ID: 3123842
   NUPA_Categories: Lattice Field Theories - Scalar and Fermion Theories
@@ -2409,7 +2408,7 @@
 
 - ID: 1777907
   NUPA_Categories: Lattice Field Theories - Scalar and Fermion Theories
-  QIS_Categories: Quantum Simulation - Real-Time Dynamics
+  QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics
 
 - ID: 1803554
   NUPA_Categories: Lattice Field Theories - Scalar and Fermion Theories
@@ -2439,7 +2438,7 @@
 
 - ID: 1997826
   NUPA_Categories: Lattice Field Theories - Schwinger Model; Lattice Field Theories - Gauge Theories
-  QIS_Categories: Quantum Simulation - Real-Time Dynamics; Quantum Computing Methods - Benchmarking and Resource Estimation
+  QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics; Quantum Computing Methods - Benchmarking and Resource Estimation
 
 - ID: 2831853
   NUPA_Categories: Lattice Field Theories - Schwinger Model
@@ -2448,56 +2447,56 @@
 
 - ID: 2916499
   NUPA_Categories: Lattice Field Theories - Schwinger Model
-  QIS_Categories: Quantum Simulation - Equilibrium Properties and Spectra
+  QIS_Categories: Simulation of Quantum Systems - Equilibrium Properties and Spectra
   QIS_Methods: Variational Quantum Algorithms (VQA)
 
 - ID: 3075553
   NUPA_Categories: Lattice Field Theories - Schwinger Model
-  QIS_Categories: Quantum Simulation - Equilibrium Properties and Spectra
+  QIS_Categories: Simulation of Quantum Systems - Equilibrium Properties and Spectra
 
 - ID: 1233709
   NUPA_Categories: Lattice Field Theories - Schwinger Model
-  QIS_Categories: Quantum Simulation - Equilibrium Properties and Spectra
+  QIS_Categories: Simulation of Quantum Systems - Equilibrium Properties and Spectra
   QIS_Methods: Tensor Networks
 
 - ID: 1331799
   NUPA_Categories: Lattice Field Theories - Schwinger Model
-  QIS_Categories: Quantum Simulation - Equilibrium Properties and Spectra
+  QIS_Categories: Simulation of Quantum Systems - Equilibrium Properties and Spectra
   QIS_Methods: Tensor Networks
 
 - ID: 1366032
   NUPA_Categories: Lattice Field Theories - Schwinger Model
-  QIS_Categories: Quantum Simulation - Equilibrium Properties and Spectra
+  QIS_Categories: Simulation of Quantum Systems - Equilibrium Properties and Spectra
   QIS_Methods: Tensor Networks
 
 - ID: 1428669
   NUPA_Categories: Lattice Field Theories - Schwinger Model
-  QIS_Categories: Quantum Simulation - Equilibrium Properties and Spectra
+  QIS_Categories: Simulation of Quantum Systems - Equilibrium Properties and Spectra
   QIS_Methods: Tensor Networks
 
 - ID: 1495554
   NUPA_Categories: Lattice Field Theories - Schwinger Model
-  QIS_Categories: Quantum Simulation - Equilibrium Properties and Spectra
+  QIS_Categories: Simulation of Quantum Systems - Equilibrium Properties and Spectra
   QIS_Methods: Tensor Networks
 
 - ID: 1501486
   NUPA_Categories: Lattice Field Theories - Schwinger Model
-  QIS_Categories: Quantum Simulation - Real-Time Dynamics
+  QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics
   QIS_Methods: Tensor Networks
 
 - ID: 1747759
   NUPA_Categories: Lattice Field Theories - Schwinger Model
-  QIS_Categories: Quantum Simulation - Equilibrium Properties and Spectra
+  QIS_Categories: Simulation of Quantum Systems - Equilibrium Properties and Spectra
   QIS_Methods: Tensor Networks
 
 - ID: 1762814
   NUPA_Categories: Lattice Field Theories - Schwinger Model
-  QIS_Categories: Quantum Computing Methods - Representations and Encodings; Quantum Simulation - Equilibrium Properties and Spectra
+  QIS_Categories: Quantum Computing Methods - Representations and Encodings; Simulation of Quantum Systems - Equilibrium Properties and Spectra
   QIS_Methods: Tensor Networks
 
 - ID: 2644172
   NUPA_Categories: Lattice Field Theories - Schwinger Model
-  QIS_Categories: Quantum Simulation - Equilibrium Properties and Spectra
+  QIS_Categories: Simulation of Quantum Systems - Equilibrium Properties and Spectra
   QIS_Methods: Tensor Networks
 
 - ID: 2686627
@@ -2507,110 +2506,109 @@
 
 - ID: 2747172
   NUPA_Categories: Lattice Field Theories - Schwinger Model; Lattice Field Theories - Gauge Theories
-  QIS_Categories: Quantum Simulation - Real-Time Dynamics
+  QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics
   QIS_Methods: Variational Quantum Algorithms (VQA); Tensor Networks
 
 - ID: 2808167
   NUPA_Categories: Lattice Field Theories - Schwinger Model
-  QIS_Categories: Quantum Simulation - Equilibrium Properties and Spectra
+  QIS_Categories: Simulation of Quantum Systems - Equilibrium Properties and Spectra
   QIS_Methods: Tensor Networks
 
 - ID: 2833038
   NUPA_Categories: Lattice Field Theories - Schwinger Model
-  QIS_Categories: Quantum Simulation - Matrix Elements and Correlation Functions
+  QIS_Categories: Simulation of Quantum Systems - Matrix Elements and Correlation Functions
   QIS_Methods: Tensor Networks
 
 - ID: 2855351
   NUPA_Categories: Lattice Field Theories - Schwinger Model
-  QIS_Categories: Quantum Simulation - Equilibrium Properties and Spectra
+  QIS_Categories: Simulation of Quantum Systems - Equilibrium Properties and Spectra
   QIS_Methods: Tensor Networks
 
 - ID: 2858748
   NUPA_Categories: Lattice Field Theories - Schwinger Model
-  QIS_Categories: Quantum Simulation - Equilibrium Properties and Spectra
+  QIS_Categories: Simulation of Quantum Systems - Equilibrium Properties and Spectra
   QIS_Methods: Tensor Networks
 
 - ID: 2890866
   NUPA_Categories: Lattice Field Theories - Schwinger Model
-  QIS_Categories: Quantum Simulation - Real-Time Dynamics
+  QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics
   QIS_Methods: Tensor Networks
 
 - ID: 2910451
   NUPA_Categories: Lattice Field Theories - Schwinger Model
-  QIS_Categories: Quantum Simulation - Matrix Elements and Correlation Functions
+  QIS_Categories: Simulation of Quantum Systems - Matrix Elements and Correlation Functions
   QIS_Methods: Tensor Networks
 
 - ID: 2936538
   NUPA_Categories: Lattice Field Theories - Schwinger Model
-  QIS_Categories: Quantum Simulation - Real-Time Dynamics; Quantum Information - Entanglement and Bell Nonlocality
+  QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics; Quantum Information - Entanglement and Bell Nonlocality
   QIS_Methods: Tensor Networks
 
 - ID: 2969505
   NUPA_Categories: Lattice Field Theories - Schwinger Model
-  QIS_Categories: Quantum Simulation - Real-Time Dynamics
+  QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics
   QIS_Methods: Tensor Networks
 
 - ID: 2969509
   NUPA_Categories: Lattice Field Theories - Schwinger Model
-  QIS_Categories: Quantum Simulation - Real-Time Dynamics
+  QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics
   QIS_Methods: Tensor Networks
 
 - ID: 3085861
   NUPA_Categories: Lattice Field Theories - Schwinger Model
-  QIS_Categories: Quantum Simulation - Matrix Elements and Correlation Functions
+  QIS_Categories: Simulation of Quantum Systems - Matrix Elements and Correlation Functions
   QIS_Methods: Tensor Networks
 
 - ID: 1805462
   NUPA_Categories: Lattice Field Theories - Schwinger Model
   QIS_Categories: Quantum Computing Methods - Error Control
-  QIS_Methods: Noise Mitigation
 
 - ID: 2871162
   NUPA_Categories: Lattice Field Theories - Schwinger Model
   QIS_Categories: Quantum Computing Methods - Error Control
-  QIS_Methods: Noise Mitigation
 
 - ID: 2779997
   NUPA_Categories: Lattice Field Theories - Schwinger Model
-  QIS_Categories: Quantum Simulation - Equilibrium Properties and Spectra
+  QIS_Categories: Simulation of Quantum Systems - Equilibrium Properties and Spectra
 
 - ID: 2807258
   NUPA_Categories: Lattice Field Theories - Schwinger Model
-  QIS_Categories: Quantum Simulation - Equilibrium Properties and Spectra
+  QIS_Categories: Simulation of Quantum Systems - Equilibrium Properties and Spectra
 
 - ID: 1782360
   NUPA_Categories: Lattice Field Theories - Schwinger Model; Lattice Field Theories - Gauge Theories
-  QIS_Categories: Quantum Simulation - Real-Time Dynamics
+  QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics
 
 - ID: 1868802
   NUPA_Categories: Lattice Field Theories - Schwinger Model; Lattice Field Theories - Gauge Theories
-  QIS_Categories: Quantum Simulation - Real-Time Dynamics
+  QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics
 
 - ID: 2772912
   NUPA_Categories: Lattice Field Theories - Schwinger Model
-  QIS_Categories: Quantum Simulation - Real-Time Dynamics; Quantum Information - Entanglement and Bell Nonlocality
+  QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics; Quantum Information - Entanglement and Bell Nonlocality
 
 - ID: 2785266
   NUPA_Categories: Lattice Field Theories - Schwinger Model; Lattice Field Theories - Gauge Theories
-  QIS_Categories: Quantum Simulation - Real-Time Dynamics; Quantum Information - Entanglement and Bell Nonlocality
+  QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics; Quantum Information - Entanglement and Bell Nonlocality
+  QIS_Methods: Variational Quantum Algorithms (VQA)
 
 - ID: 2831849
   NUPA_Categories: Lattice Field Theories - Schwinger Model
-  QIS_Categories: Quantum Simulation - Matrix Elements and Correlation Functions
+  QIS_Categories: Simulation of Quantum Systems - Matrix Elements and Correlation Functions
   QIS_Methods: Tensor Networks
 
 - ID: 2918564
   NUPA_Categories: Lattice Field Theories - Schwinger Model
-  QIS_Categories: Quantum Simulation - Real-Time Dynamics; Quantum Computing Methods - State Preparation Protocols
+  QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics; Quantum Computing Methods - State Preparation Protocols
 
 - ID: 3094672
   NUPA_Categories: Lattice Field Theories - Schwinger Model
-  QIS_Categories: Quantum Simulation - Matrix Elements and Correlation Functions
+  QIS_Categories: Simulation of Quantum Systems - Matrix Elements and Correlation Functions
   QIS_Methods: Tensor Networks
 
 - ID: 1773807
   NUPA_Categories: Lattice Field Theories - Schwinger Model
-  QIS_Categories: Quantum Simulation - Equilibrium Properties and Spectra
+  QIS_Categories: Simulation of Quantum Systems - Equilibrium Properties and Spectra
 
 - ID: 2811633
   NUPA_Categories: Lattice Field Theories - Schwinger Model
@@ -2623,11 +2621,11 @@
 
 - ID: 2756990
   NUPA_Categories: Lattice Field Theories - Schwinger Model
-  QIS_Categories: Quantum Information - Open Quantum Systems and Decoherence
+  QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics; Quantum Information - Open Quantum Systems and Decoherence
 
 - ID: 1659289
   NUPA_Categories: Lattice Field Theories - Schwinger Model
-  QIS_Categories: Quantum Simulation - Real-Time Dynamics
+  QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics
   QIS_Methods: Variational Quantum Algorithms (VQA)
 
 - ID: 2727388
@@ -2650,59 +2648,58 @@
 
 - ID: 2793024
   NUPA_Categories: Neutrino Physics - Collective Flavor Dynamics
-  QIS_Categories: Quantum Simulation - Real-Time Dynamics
+  QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics
   QIS_Methods: Quantum Annealing
 
 - ID: 2877601
   NUPA_Categories: Neutrino Physics - Collective Flavor Dynamics
-  QIS_Categories: Quantum Simulation - Real-Time Dynamics
+  QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics
   QIS_Methods: Quantum Annealing
 
 - ID: 2027686
   NUPA_Categories: Neutrino Physics - Collective Flavor Dynamics
-  QIS_Categories: Quantum Simulation - Real-Time Dynamics
+  QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics
   QIS_Methods: Tensor Networks
 
 - ID: 1848445
   NUPA_Categories: Neutrino Physics - Collective Flavor Dynamics
-  QIS_Categories: Quantum Simulation - Real-Time Dynamics
+  QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics
 
 - ID: 1856576
   NUPA_Categories: Neutrino Physics - Collective Flavor Dynamics
-  QIS_Categories: Quantum Simulation - Real-Time Dynamics
+  QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics
 
 - ID: 2107140
   NUPA_Categories: Neutrino Physics - Collective Flavor Dynamics
-  QIS_Categories: Quantum Simulation - Real-Time Dynamics
+  QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics
 
 - ID: 2165955
   NUPA_Categories: Neutrino Physics - Collective Flavor Dynamics
-  QIS_Categories: Quantum Information - Entanglement and Bell Nonlocality; Quantum Simulation - Real-Time Dynamics
+  QIS_Categories: Quantum Information - Entanglement and Bell Nonlocality; Simulation of Quantum Systems - Real-Time Dynamics
 
 - ID: 2655947
   NUPA_Categories: Neutrino Physics - Collective Flavor Dynamics
-  QIS_Categories: Quantum Simulation - Real-Time Dynamics; Quantum Information - Entanglement and Bell Nonlocality
+  QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics; Quantum Information - Entanglement and Bell Nonlocality
 
 - ID: 2809312
   NUPA_Categories: Neutrino Physics - Collective Flavor Dynamics
-  QIS_Categories: Quantum Simulation - Real-Time Dynamics
+  QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics
 
 - ID: 2896308
   NUPA_Categories: Neutrino Physics - Collective Flavor Dynamics
-  QIS_Categories: Quantum Simulation - Real-Time Dynamics
-  QIS_Methods: Noise Mitigation
+  QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics
 
 - ID: 2960970
   NUPA_Categories: Neutrino Physics - Collective Flavor Dynamics
-  QIS_Categories: Quantum Simulation - Real-Time Dynamics
+  QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics
 
 - ID: 3115286
   NUPA_Categories: Neutrino Physics - Collective Flavor Dynamics
-  QIS_Categories: Quantum Simulation - Real-Time Dynamics
+  QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics
 
 - ID: 3142507
   NUPA_Categories: Neutrino Physics - Collective Flavor Dynamics
-  QIS_Categories: Quantum Simulation - Real-Time Dynamics
+  QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics
 
 - ID: 616685
   NUPA_Categories: Neutrino Physics - Collective Flavor Dynamics
@@ -2734,7 +2731,7 @@
 
 - ID: 2780714
   NUPA_Categories: Neutrino Physics - Collective Flavor Dynamics
-  QIS_Categories: Quantum Simulation - Real-Time Dynamics; Quantum Information - Entanglement Entropy and Complexity
+  QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics; Quantum Information - Entanglement Entropy and Complexity
 
 - ID: 2860385
   NUPA_Categories: Neutrino Physics - Collective Flavor Dynamics
@@ -2742,12 +2739,12 @@
 
 - ID: 2942057
   NUPA_Categories: Neutrino Physics - Collective Flavor Dynamics
-  QIS_Categories: Quantum Simulation - Real-Time Dynamics
+  QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics
   QIS_Methods: Tensor Networks
 
 - ID: 3085232
   NUPA_Categories: Neutrino Physics - Collective Flavor Dynamics
-  QIS_Categories: Quantum Simulation - Real-Time Dynamics; Quantum Information - Entanglement Entropy and Complexity
+  QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics; Quantum Information - Entanglement Entropy and Complexity
   QIS_Methods: Tensor Networks
 
 - ID: 1748657
@@ -2776,7 +2773,7 @@
 
 - ID: 2620111
   NUPA_Categories: Neutrino Physics - Collective Flavor Dynamics
-  QIS_Categories: Quantum Information - Entanglement and Bell Nonlocality; Quantum Simulation - Real-Time Dynamics
+  QIS_Categories: Quantum Information - Entanglement and Bell Nonlocality; Simulation of Quantum Systems - Real-Time Dynamics
 
 - ID: 2623791
   NUPA_Categories: Neutrino Physics - Collective Flavor Dynamics
@@ -2812,11 +2809,11 @@
 
 - ID: 2689337
   NUPA_Categories: Neutrino Physics - Collective Flavor Dynamics
-  QIS_Categories: Quantum Simulation - Real-Time Dynamics
+  QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics
 
 - ID: 3151146
   NUPA_Categories: Neutrino Physics - Collective Flavor Dynamics
-  QIS_Categories: Quantum Simulation - Real-Time Dynamics
+  QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics
 
 - ID: 2964571
   NUPA_Categories: Neutrino Physics - Collective Flavor Dynamics; Dark Matter - Axion-Nucleon and EDM Coupling; Dark Matter - Dark Photons and Hidden Sectors
@@ -2854,17 +2851,17 @@
 
 - ID: 3003976
   NUPA_Categories: Neutrino Physics - Oscillations and Propagation
-  QIS_Categories: Quantum Simulation - Real-Time Dynamics
+  QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics
   QIS_Methods: Analog Quantum Simulation
 
 - ID: 3169576
   NUPA_Categories: Neutrino Physics - Oscillations and Propagation
-  QIS_Categories: Quantum Simulation - Real-Time Dynamics
+  QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics
   QIS_Methods: Continuous-Variable and Photonic Computing
 
 - ID: 1731055
   NUPA_Categories: Neutrino Physics - Oscillations and Propagation
-  QIS_Categories: Quantum Simulation - Real-Time Dynamics
+  QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics
 
 - ID: 1965216
   NUPA_Categories: Neutrino Physics - Oscillations and Propagation
@@ -2872,15 +2869,15 @@
 
 - ID: 2861912
   NUPA_Categories: Neutrino Physics - Oscillations and Propagation
-  QIS_Categories: Quantum Simulation - Real-Time Dynamics
+  QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics
 
 - ID: 3074851
   NUPA_Categories: Neutrino Physics - Oscillations and Propagation
-  QIS_Categories: Quantum Simulation - Real-Time Dynamics
+  QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics
 
 - ID: 3114784
   NUPA_Categories: Neutrino Physics - Oscillations and Propagation
-  QIS_Categories: Quantum Simulation - Real-Time Dynamics
+  QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics
 
 - ID: 1804052
   NUPA_Categories: Neutrino Physics - Oscillations and Propagation
@@ -3267,8 +3264,8 @@
 
 - ID: 3040590
   NUPA_Categories: New Forces and Precision Tests - Tests of Gravity and Equivalence Principle
-  QIS_Categories: Quantum Simulation - Real-Time Dynamics
-  QIS_Methods: Continuous-Variable and Photonic Computing
+  QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics
+  QIS_Methods: Continuous-Variable and Photonic Computing; Analog Quantum Simulation
 
 - ID: 1916222
   NUPA_Categories: New Forces and Precision Tests - Tests of Gravity and Equivalence Principle
@@ -3310,69 +3307,67 @@
 
 - ID: 1665838
   NUPA_Categories: Nuclear Many-Body Physics - Nuclear Reactions and Response
-  QIS_Categories: Quantum Simulation - Matrix Elements and Correlation Functions
+  QIS_Categories: Simulation of Quantum Systems - Matrix Elements and Correlation Functions
 
 - ID: 1798900
   NUPA_Categories: Nuclear Many-Body Physics - Nuclear Reactions and Response
-  QIS_Categories: Quantum Simulation - Real-Time Dynamics
+  QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics
 
 - ID: 1848334
   NUPA_Categories: Nuclear Many-Body Physics - Nuclear Reactions and Response
-  QIS_Categories: Quantum Simulation - Equilibrium Properties and Spectra
+  QIS_Categories: Simulation of Quantum Systems - Equilibrium Properties and Spectra
 
 - ID: 1960204
   NUPA_Categories: Nuclear Many-Body Physics - Nuclear Reactions and Response
-  QIS_Categories: Quantum Simulation - Matrix Elements and Correlation Functions
-  QIS_Methods: Noise Mitigation
+  QIS_Categories: Simulation of Quantum Systems - Matrix Elements and Correlation Functions
 
 - ID: 2165975
   NUPA_Categories: Nuclear Many-Body Physics - Nuclear Reactions and Response
-  QIS_Categories: Quantum Simulation - Matrix Elements and Correlation Functions
+  QIS_Categories: Simulation of Quantum Systems - Matrix Elements and Correlation Functions
 
 - ID: 2175444
   NUPA_Categories: Nuclear Many-Body Physics - Nuclear Reactions and Response
-  QIS_Categories: Quantum Simulation - Matrix Elements and Correlation Functions
+  QIS_Categories: Simulation of Quantum Systems - Matrix Elements and Correlation Functions
 
 - ID: 2635084
   NUPA_Categories: Nuclear Many-Body Physics - Nuclear Reactions and Response
-  QIS_Categories: Quantum Simulation - Matrix Elements and Correlation Functions
+  QIS_Categories: Simulation of Quantum Systems - Matrix Elements and Correlation Functions
 
 - ID: 2659656
   NUPA_Categories: Nuclear Many-Body Physics - Nuclear Reactions and Response
-  QIS_Categories: Quantum Computing Methods - State Preparation Protocols; Quantum Simulation - Real-Time Dynamics
+  QIS_Categories: Quantum Computing Methods - State Preparation Protocols; Simulation of Quantum Systems - Real-Time Dynamics
 
 - ID: 2750978
   NUPA_Categories: Nuclear Many-Body Physics - Nuclear Reactions and Response
   QIS_Categories: Quantum Computing Methods - Error Control
-  QIS_Methods: Noise Mitigation
 
 - ID: 2753138
   NUPA_Categories: Nuclear Many-Body Physics - Nuclear Reactions and Response
-  QIS_Categories: Quantum Simulation - Equilibrium Properties and Spectra
+  QIS_Categories: Simulation of Quantum Systems - Equilibrium Properties and Spectra
 
 - ID: 2772871
   NUPA_Categories: Nuclear Many-Body Physics - Nuclear Reactions and Response
-  QIS_Categories: Quantum Simulation - Matrix Elements and Correlation Functions
+  QIS_Categories: Simulation of Quantum Systems - Matrix Elements and Correlation Functions
 
 - ID: 2773547
   NUPA_Categories: Nuclear Many-Body Physics - Nuclear Reactions and Response
-  QIS_Categories: Quantum Simulation - Matrix Elements and Correlation Functions
+  QIS_Categories: Simulation of Quantum Systems - Matrix Elements and Correlation Functions
 
 - ID: 2826938
   NUPA_Categories: Nuclear Many-Body Physics - Nuclear Reactions and Response
-  QIS_Categories: Quantum Simulation - Equilibrium Properties and Spectra
+  QIS_Categories: Simulation of Quantum Systems - Equilibrium Properties and Spectra
 
 - ID: 2868480
   NUPA_Categories: Nuclear Many-Body Physics - Nuclear Reactions and Response
-  QIS_Categories: Quantum Simulation - Matrix Elements and Correlation Functions
+  QIS_Categories: Simulation of Quantum Systems - Matrix Elements and Correlation Functions
 
 - ID: 2931674
   NUPA_Categories: Nuclear Many-Body Physics - Nuclear Reactions and Response
-  QIS_Categories: Quantum Simulation - Matrix Elements and Correlation Functions
+  QIS_Categories: Simulation of Quantum Systems - Matrix Elements and Correlation Functions
 
 - ID: 3129786
   NUPA_Categories: Nuclear Many-Body Physics - Nuclear Reactions and Response
-  QIS_Categories: Quantum Simulation - Matrix Elements and Correlation Functions
+  QIS_Categories: Simulation of Quantum Systems - Matrix Elements and Correlation Functions
 
 - ID: 2730558
   NUPA_Categories: Nuclear Many-Body Physics - Nuclear Reactions and Response
@@ -3384,7 +3379,7 @@
 
 - ID: 2912609
   NUPA_Categories: Nuclear Many-Body Physics - Nuclear Reactions and Response
-  QIS_Categories: Quantum Simulation - Equilibrium Properties and Spectra
+  QIS_Categories: Simulation of Quantum Systems - Equilibrium Properties and Spectra
   QIS_Methods: Variational Quantum Algorithms (VQA)
 
 # ----- Nuclear Many-Body Physics - Nuclear Structure (43 primary) -----
@@ -3397,15 +3392,15 @@
 
 - ID: 1800731
   NUPA_Categories: Nuclear Many-Body Physics - Nuclear Structure
-  QIS_Categories: Quantum Computing Methods - State Preparation Protocols; Quantum Simulation - Equilibrium Properties and Spectra
+  QIS_Categories: Quantum Computing Methods - State Preparation Protocols; Simulation of Quantum Systems - Equilibrium Properties and Spectra
 
 - ID: 2097578
   NUPA_Categories: Nuclear Many-Body Physics - Nuclear Structure
-  QIS_Categories: Quantum Simulation - Matrix Elements and Correlation Functions
+  QIS_Categories: Simulation of Quantum Systems - Matrix Elements and Correlation Functions
 
 - ID: 3178711
   NUPA_Categories: Nuclear Many-Body Physics - Nuclear Structure
-  QIS_Categories: Quantum Simulation - Equilibrium Properties and Spectra
+  QIS_Categories: Simulation of Quantum Systems - Equilibrium Properties and Spectra
   QIS_Methods: Variational Quantum Algorithms (VQA)
 
 - ID: 2801534
@@ -3448,7 +3443,6 @@
 - ID: 2798386
   NUPA_Categories: Nuclear Many-Body Physics - Nuclear Structure
   QIS_Categories: Quantum Computing Methods - Representations and Encodings
-  QIS_Methods: Basis Truncation
 
 - ID: 2878129
   NUPA_Categories: Nuclear Many-Body Physics - Nuclear Structure
@@ -3457,12 +3451,10 @@
 - ID: 2906581
   NUPA_Categories: Nuclear Many-Body Physics - Nuclear Structure
   QIS_Categories: Quantum Computing Methods - Representations and Encodings
-  QIS_Methods: Basis Truncation
 
 - ID: 2969974
   NUPA_Categories: Nuclear Many-Body Physics - Nuclear Structure
   QIS_Categories: Quantum Computing Methods - Representations and Encodings
-  QIS_Methods: Basis Truncation
 
 - ID: 3085277
   NUPA_Categories: Nuclear Many-Body Physics - Nuclear Structure
@@ -3478,8 +3470,7 @@
 
 - ID: 2668892
   NUPA_Categories: Nuclear Many-Body Physics - Nuclear Structure
-  QIS_Categories: Quantum Simulation - Equilibrium Properties and Spectra
-  QIS_Methods: Classical Shadows
+  QIS_Categories: Simulation of Quantum Systems - Equilibrium Properties and Spectra
 
 - ID: 3072426
   NUPA_Categories: Nuclear Many-Body Physics - Nuclear Structure
@@ -3487,18 +3478,18 @@
 
 - ID: 1828963
   NUPA_Categories: Nuclear Many-Body Physics - Nuclear Structure
-  QIS_Categories: Quantum Simulation - Equilibrium Properties and Spectra
-  QIS_Methods: Variational Quantum Algorithms (VQA); Noise Mitigation
+  QIS_Categories: Simulation of Quantum Systems - Equilibrium Properties and Spectra
+  QIS_Methods: Variational Quantum Algorithms (VQA)
 
 - ID: 1942116
   NUPA_Categories: Nuclear Many-Body Physics - Nuclear Structure
-  QIS_Categories: Quantum Simulation - Equilibrium Properties and Spectra
+  QIS_Categories: Quantum Computing Methods - State Preparation Protocols
   QIS_Methods: Variational Quantum Algorithms (VQA)
 
 - ID: 2044795
   NUPA_Categories: Nuclear Many-Body Physics - Nuclear Structure
-  QIS_Categories: Quantum Simulation - Equilibrium Properties and Spectra
-  QIS_Methods: Variational Quantum Algorithms (VQA); Noise Mitigation
+  QIS_Categories: Simulation of Quantum Systems - Equilibrium Properties and Spectra
+  QIS_Methods: Variational Quantum Algorithms (VQA)
 
 - ID: 2044813
   NUPA_Categories: Nuclear Many-Body Physics - Nuclear Structure
@@ -3507,21 +3498,21 @@
 
 - ID: 2075440
   NUPA_Categories: Nuclear Many-Body Physics - Nuclear Structure
-  QIS_Categories: Quantum Simulation - Equilibrium Properties and Spectra
-  QIS_Methods: Variational Quantum Algorithms (VQA); Noise Mitigation
+  QIS_Categories: Simulation of Quantum Systems - Equilibrium Properties and Spectra
+  QIS_Methods: Variational Quantum Algorithms (VQA)
 
 - ID: 2087104
   NUPA_Categories: Nuclear Many-Body Physics - Nuclear Structure
-  QIS_Categories: Quantum Simulation - Equilibrium Properties and Spectra
+  QIS_Categories: Simulation of Quantum Systems - Equilibrium Properties and Spectra
 
 - ID: 2152925
   NUPA_Categories: Nuclear Many-Body Physics - Nuclear Structure
-  QIS_Categories: Quantum Simulation - Equilibrium Properties and Spectra
+  QIS_Categories: Simulation of Quantum Systems - Equilibrium Properties and Spectra
   QIS_Methods: Variational Quantum Algorithms (VQA)
 
 - ID: 2630150
   NUPA_Categories: Nuclear Many-Body Physics - Nuclear Structure
-  QIS_Categories: Quantum Simulation - Equilibrium Properties and Spectra
+  QIS_Categories: Simulation of Quantum Systems - Equilibrium Properties and Spectra
   QIS_Methods: Variational Quantum Algorithms (VQA)
 
 - ID: 2714841
@@ -3535,12 +3526,12 @@
 
 - ID: 2844844
   NUPA_Categories: Nuclear Many-Body Physics - Nuclear Structure
-  QIS_Categories: Quantum Simulation - Equilibrium Properties and Spectra
+  QIS_Categories: Simulation of Quantum Systems - Equilibrium Properties and Spectra
   QIS_Methods: Variational Quantum Algorithms (VQA)
 
 - ID: 2938567
   NUPA_Categories: Nuclear Many-Body Physics - Nuclear Structure
-  QIS_Categories: Quantum Simulation - Equilibrium Properties and Spectra
+  QIS_Categories: Simulation of Quantum Systems - Equilibrium Properties and Spectra
   QIS_Methods: Variational Quantum Algorithms (VQA)
 
 - ID: 2950739
@@ -3550,17 +3541,17 @@
 
 - ID: 2952170
   NUPA_Categories: Nuclear Many-Body Physics - Nuclear Structure
-  QIS_Categories: Quantum Simulation - Equilibrium Properties and Spectra
+  QIS_Categories: Simulation of Quantum Systems - Equilibrium Properties and Spectra
   QIS_Methods: Variational Quantum Algorithms (VQA)
 
 - ID: 2968937
   NUPA_Categories: Nuclear Many-Body Physics - Nuclear Structure
-  QIS_Categories: Quantum Simulation - Equilibrium Properties and Spectra
+  QIS_Categories: Simulation of Quantum Systems - Equilibrium Properties and Spectra
   QIS_Methods: Variational Quantum Algorithms (VQA)
 
 - ID: 2973345
   NUPA_Categories: Nuclear Many-Body Physics - Nuclear Structure
-  QIS_Categories: Quantum Simulation - Equilibrium Properties and Spectra
+  QIS_Categories: Simulation of Quantum Systems - Equilibrium Properties and Spectra
   QIS_Methods: Variational Quantum Algorithms (VQA)
 
 - ID: 3033949
@@ -3570,7 +3561,7 @@
 
 - ID: 3130748
   NUPA_Categories: Nuclear Many-Body Physics - Nuclear Structure
-  QIS_Categories: Quantum Simulation - Equilibrium Properties and Spectra
+  QIS_Categories: Simulation of Quantum Systems - Equilibrium Properties and Spectra
   QIS_Methods: Variational Quantum Algorithms (VQA)
 
 - ID: 3148487
@@ -3585,7 +3576,7 @@
 
 - ID: 3186373
   NUPA_Categories: Nuclear Many-Body Physics - Nuclear Structure
-  QIS_Categories: Quantum Simulation - Equilibrium Properties and Spectra
+  QIS_Categories: Simulation of Quantum Systems - Equilibrium Properties and Spectra
   QIS_Methods: Variational Quantum Algorithms (VQA)
 
 # ----- Particle Scattering and Decays - Charged Leptons (6 primary) -----
@@ -3699,7 +3690,7 @@
 # ----- Particle Scattering and Decays - Hadrons (32 primary) -----
 
 
-- ID: 2938333
+- ID: 3201422
   NUPA_Categories: Particle Scattering and Decays - Hadrons
   QIS_Categories: Quantum Information - Entanglement and Bell Nonlocality
 
@@ -4112,32 +4103,33 @@
 
 - ID: 1827811
   NUPA_Categories: Quantum Chromodynamics - Hadron Structure and Deep Inelastic Scattering
-  QIS_Categories: Quantum Simulation - Matrix Elements and Correlation Functions
+  QIS_Categories: Simulation of Quantum Systems - Matrix Elements and Correlation Functions
 
 - ID: 2182416
   NUPA_Categories: Quantum Chromodynamics - Hadron Structure and Deep Inelastic Scattering
-  QIS_Categories: Quantum Simulation - Matrix Elements and Correlation Functions
+  QIS_Categories: Simulation of Quantum Systems - Matrix Elements and Correlation Functions
 
 - ID: 2938319
   NUPA_Categories: Quantum Chromodynamics - Hadron Structure and Deep Inelastic Scattering
-  QIS_Categories: Quantum Computing Methods - Quantum Circuits and Subroutines
+  QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics
 
 - ID: 2962438
   NUPA_Categories: Quantum Chromodynamics - Hadron Structure and Deep Inelastic Scattering
-  QIS_Categories: Quantum Simulation - Equilibrium Properties and Spectra; Quantum Simulation - Matrix Elements and Correlation Functions
+  QIS_Categories: Simulation of Quantum Systems - Equilibrium Properties and Spectra; Simulation of Quantum Systems - Matrix Elements and Correlation Functions
 
 - ID: 3075216
+  Paper_Type: Review
   NUPA_Categories: Quantum Chromodynamics - Hadron Structure and Deep Inelastic Scattering
   QIS_Categories: Cross-Topic Overviews
 
 - ID: 3164532
   NUPA_Categories: Quantum Chromodynamics - Hadron Structure and Deep Inelastic Scattering
-  QIS_Categories: Quantum Simulation - Equilibrium Properties and Spectra
+  QIS_Categories: Simulation of Quantum Systems - Equilibrium Properties and Spectra
   QIS_Methods: Variational Quantum Algorithms (VQA); Tensor Networks
 
 - ID: 3191799
   NUPA_Categories: Quantum Chromodynamics - Hadron Structure and Deep Inelastic Scattering
-  QIS_Categories: Quantum Simulation - Real-Time Dynamics
+  QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics
 
 - ID: 893119
   NUPA_Categories: Quantum Chromodynamics - Hadron Structure and Deep Inelastic Scattering
@@ -4277,14 +4269,14 @@
 
 - ID: 1821937
   NUPA_Categories: Quantum Chromodynamics - Heavy-Ion Collisions and Quark-Gluon Plasma; Quantum Chromodynamics - Jets and Hadronization
-  QIS_Categories: Quantum Simulation - Real-Time Dynamics
-  QIS_Methods: Noise Mitigation
+  QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics
 
 - ID: 1857844
   NUPA_Categories: Quantum Chromodynamics - Heavy-Ion Collisions and Quark-Gluon Plasma; Quantum Chromodynamics - Jets and Hadronization
-  QIS_Categories: Quantum Simulation - Real-Time Dynamics
+  QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics
 
 - ID: 3063252
+  Paper_Type: Review
   NUPA_Categories: Quantum Chromodynamics - Heavy-Ion Collisions and Quark-Gluon Plasma
   QIS_Categories: Cross-Topic Overviews
 
@@ -4375,22 +4367,22 @@
 
 - ID: 3198197
   NUPA_Categories: Quantum Chromodynamics - Heavy-Ion Collisions and Quark-Gluon Plasma
-  QIS_Categories: Quantum Simulation - Real-Time Dynamics; Quantum Information - Open Quantum Systems and Decoherence
+  QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics; Quantum Information - Open Quantum Systems and Decoherence
 
 # ----- Quantum Chromodynamics - Jets and Hadronization (16 primary) -----
 
 
 - ID: 2944584
   NUPA_Categories: Quantum Chromodynamics - Jets and Hadronization
-  QIS_Categories: Quantum Simulation - Matrix Elements and Correlation Functions
+  QIS_Categories: Simulation of Quantum Systems - Matrix Elements and Correlation Functions
 
 - ID: 1939482
   NUPA_Categories: Quantum Chromodynamics - Jets and Hadronization; Quantum Chromodynamics - Heavy-Ion Collisions and Quark-Gluon Plasma
-  QIS_Categories: Quantum Simulation - Real-Time Dynamics
+  QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics
 
 - ID: 2083185
   NUPA_Categories: Quantum Chromodynamics - Jets and Hadronization; Quantum Chromodynamics - Heavy-Ion Collisions and Quark-Gluon Plasma
-  QIS_Categories: Quantum Simulation - Real-Time Dynamics
+  QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics
 
 - ID: 2640041
   NUPA_Categories: Quantum Chromodynamics - Jets and Hadronization
@@ -4398,19 +4390,19 @@
 
 - ID: 2674335
   NUPA_Categories: Quantum Chromodynamics - Jets and Hadronization; Quantum Chromodynamics - Heavy-Ion Collisions and Quark-Gluon Plasma
-  QIS_Categories: Quantum Simulation - Real-Time Dynamics
+  QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics
 
 - ID: 2678499
   NUPA_Categories: Quantum Chromodynamics - Jets and Hadronization; Quantum Chromodynamics - Heavy-Ion Collisions and Quark-Gluon Plasma
-  QIS_Categories: Quantum Simulation - Real-Time Dynamics
+  QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics
 
 - ID: 2845261
   NUPA_Categories: Quantum Chromodynamics - Jets and Hadronization
-  QIS_Categories: Quantum Simulation - Real-Time Dynamics
+  QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics
 
 - ID: 3071711
   NUPA_Categories: Quantum Chromodynamics - Jets and Hadronization; Quantum Chromodynamics - Hadron Structure and Deep Inelastic Scattering
-  QIS_Categories: Quantum Simulation - Matrix Elements and Correlation Functions
+  QIS_Categories: Simulation of Quantum Systems - Matrix Elements and Correlation Functions
 
 - ID: 3129469
   NUPA_Categories: Quantum Chromodynamics - Jets and Hadronization
@@ -4419,7 +4411,7 @@
 
 - ID: 3144049
   NUPA_Categories: Quantum Chromodynamics - Jets and Hadronization; Quantum Chromodynamics - Heavy-Ion Collisions and Quark-Gluon Plasma
-  QIS_Categories: Quantum Simulation - Matrix Elements and Correlation Functions
+  QIS_Categories: Simulation of Quantum Systems - Matrix Elements and Correlation Functions
 
 - ID: 2940821
   NUPA_Categories: Quantum Chromodynamics - Jets and Hadronization; Quantum Chromodynamics - Hadron Structure and Deep Inelastic Scattering
