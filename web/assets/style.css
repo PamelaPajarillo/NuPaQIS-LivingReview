@@ -1085,6 +1085,8 @@ a:hover { color: var(--link-hover); }
 
 mjx-container { font-size: 1em !important; }
 mjx-container svg { vertical-align: -0.12em; }
+.prose mjx-container { display: inline-block; max-width: 100%; overflow-x: clip; }
+.prose mjx-container svg { max-width: 100%; height: auto; }
 
 /* ---------- collapsible sections ---------- */
 

@@ -19,7 +19,7 @@
 
   function blankState() {
     return {
-      query: '', nupa: new Set(), qis: new Set(),
+      query: '', nupa: new Set(), qis: new Set(), qis_methods: new Set(),
       years: new Set(), types: new Set(), cell: null
     };
   }
@@ -88,7 +88,7 @@
       paper._haystack = [
         paper.title, paper.key, paper.journal || '',
         paper.authors.map(function (a) { return a.name; }).join(' '),
-        paper.nupa.join(' '), paper.qis.join(' ')
+        paper.nupa.join(' '), paper.qis.join(' '), (paper.qis_methods || []).join(' ')
       ].join(' ').toLowerCase();
     }
     return paper._haystack;
@@ -97,6 +97,9 @@
   function matches(paper) {
     if (state.nupa.size && !paper.nupa.some(function (c) { return state.nupa.has(c); })) return false;
     if (state.qis.size && !paper.qis.some(function (c) { return state.qis.has(c); })) return false;
+    if (state.qis_methods.size && !(paper.qis_methods || []).some(function (m) {
+      return state.qis_methods.has(m);
+    })) return false;
     if (state.years.size && !state.years.has(String(paper.year))) return false;
     if (state.types.size && !(paper.types || []).some(function (t) { return state.types.has(t); })) return false;
     if (state.cell) {
@@ -491,9 +494,7 @@
 
         var row = node('li', {}, [anchor]);
 
-        /* A definition marker, not a second link: it appears only on the 34
-           topics that have a description written, sits tight against the name,
-           and stays muted so the row still reads as one thing. */
+        /* Only topics with a written description get a definition link. */
         if (info[name] && info[name].status === 'written') {
           var define = node('a', {
             class: 'topic-define',
@@ -747,6 +748,10 @@
 
   // ---------- descriptions page ----------
 
+  function methodId(name) {
+    return 'qis-method-' + slug(name);
+  }
+
   function renderDescriptions() {
     var written = 0, stubs = 0, words = 0;
     var query = state.query;
@@ -755,9 +760,16 @@
     el.contents.innerHTML = '';
 
     [['nupa', 'Nuclear and Particle Physics'],
-     ['qis', 'Quantum Information Science']].forEach(function (pair) {
+     ['qis', 'Quantum Information Science'],
+     ['qis_methods', 'QIS Methods']].forEach(function (pair) {
       var axis = pair[0];
-      var categories = byGroup(data.categories[axis]).map(function (name) {
+      var isMethod = axis === 'qis_methods';
+      var section = isMethod ? 'qis' : axis;
+      var notes = data.categories.qis_methods || {};
+      var categories = isMethod ? Object.keys(notes).map(function (name) {
+        return { name: name, description: notes[name], status: 'written', group: null,
+          words: notes[name].split(/\s+/).length };
+      }) : byGroup(data.categories[axis]).map(function (name) {
         return (axis === 'nupa' ? index.nupaInfo : index.qisInfo)[name];
       });
 
@@ -769,7 +781,7 @@
       if (!shown.length) return;
 
       el.descriptions.appendChild(node('h3', {
-        class: 'axis-heading axis-' + axis, id: 'axis-' + axis, text: pair[1]
+        class: 'axis-heading axis-' + section, id: 'axis-' + axis, text: pair[1]
       }));
 
       var contentsGroup = node('div', { class: 'contents-group' }, [
@@ -784,7 +796,7 @@
 
         /* The heatmap group is the layer between an axis and its topics, the
            same grouping the sidebar filters use. */
-        if (category.group !== lastGroup) {
+        if (category.group !== lastGroup && category.group !== category.name) {
           lastGroup = category.group;
           el.descriptions.appendChild(node('h4', {
             class: 'group-heading axis-' + axis, text: category.group
@@ -794,9 +806,9 @@
           }));
         }
 
-        var id = slug(category.name);
+        var id = isMethod ? methodId(category.name) : slug(category.name);
         var count = data.papers.filter(function (paper) {
-          return paper[axis].indexOf(category.name) !== -1;
+          return (paper[axis] || []).indexOf(category.name) !== -1;
         }).length;
 
         var head = node('div', { class: 'desc-head' }, [
@@ -810,7 +822,7 @@
 
         var papersLink = node('a', {
           class: 'desc-link',
-          href: link(axis, '#' + axis + '=' + encodeURIComponent(category.name)),
+          href: link(section, '#' + axis + '=' + encodeURIComponent(category.name)),
           text: 'See the ' + count + ' paper' + (count === 1 ? '' : 's') + ' →'
         });
         if (ROUTED) {
@@ -818,11 +830,11 @@
             event.preventDefault();
             var patch = { cell: null };
             patch[axis] = new Set([category.name]);
-            go(axis, '', patch);
+            go(section, '', patch);
           });
         }
 
-        var article = node('details', { class: 'desc axis-' + axis, id: id }, [
+        var article = node('details', { class: 'desc axis-' + section, id: id }, [
           node('summary', { class: 'desc-summary' }, [head])
         ]);
 
@@ -852,7 +864,7 @@
 
     if (!el.descriptions.children.length) {
       el.descriptions.appendChild(node('p', { class: 'empty',
-        text: 'No topic descriptions match that search.' }));
+        text: 'No topic or method descriptions match that search.' }));
     }
 
     typesetMath(el.descriptions);
@@ -907,6 +919,9 @@
           node('label', { for: groupBox.id, text: groupName }),
           node('span', { class: 'facet-count', text: groupTotal })
         ]));
+
+        // A standalone topic such as Cross-Topic Overviews needs one checkbox.
+        if (members.length === 1 && groupName === value) return;
       }
 
       var id = kind + '-' + slug(value);
@@ -942,7 +957,7 @@
     /* Grouped facets label their columns above each area; an ungrouped one
        such as paper type needs a single legend at the top instead. */
     var head = groups ? [] : [node('p', { class: 'facet-legend' }, [
-      node('span', { text: 'Type' }),
+      node('span', { text: kind === 'qis_methods' ? 'Method' : 'Type' }),
       node('span', { class: 'facet-count', text: 'Number of Papers' })
     ])];
 
@@ -1025,7 +1040,7 @@
       nupa: ['Nuclear and Particle Physics', 'nupa', nupaNames, index.nupaGroup],
       qis: ['Quantum Information Science', 'qis', qisNames, index.qisGroup]
     };
-    // The page's own axis comes first; all four open, each capped in height.
+    // The page's own axis comes first.
     var order = PAGE === 'qis' ? ['qis', 'nupa'] : ['nupa', 'qis'];
 
     el.facets.innerHTML = '';
@@ -1034,6 +1049,13 @@
       el.facets.appendChild(facetBlock(block[0], block[1], block[2],
         facetCounts(block[1], block[2]), block[3], true));
     });
+    var methods = Array.from(new Set(data.papers.flatMap(function (paper) {
+      return paper.qis_methods || [];
+    }))).sort();
+    if (methods.length) {
+      el.facets.appendChild(facetBlock('QIS Methods', 'qis_methods', methods,
+        facetCounts('qis_methods', methods), null, state.qis_methods.size > 0));
+    }
     el.facets.appendChild(yearBlock());
     el.facets.appendChild(facetBlock('Paper type', 'types', types,
       facetCounts('types', types), null, true));
@@ -1055,7 +1077,7 @@
         if (el.search) el.search.value = '';
       });
     }
-    [['nupa', 'physics'], ['qis', 'quantum'], ['types', 'type']].forEach(function (pair) {
+    [['nupa', 'physics'], ['qis', 'quantum'], ['qis_methods', 'method'], ['types', 'type']].forEach(function (pair) {
       state[pair[0]].forEach(function (value) {
         add(pair[1], value, function () { state[pair[0]].delete(value); });
       });
@@ -1119,6 +1141,23 @@
       facts.push('Published in ' + paper.journal + (paper.published ? ', ' + paper.published : ''));
     }
     facts.push('Cite as ' + paper.key);
+    var factsLine = node('p', { class: 'paper-facts', text: facts.join(' · ') });
+    (paper.qis_methods || []).forEach(function (method, i) {
+      factsLine.appendChild(document.createTextNode(i ? ' · ' : ' · Methods: '));
+      if (!(data.categories.qis_methods || {})[method]) {
+        factsLine.appendChild(document.createTextNode(method));
+        return;
+      }
+      var id = methodId(method);
+      var note = node('a', { href: link('descriptions', '#' + id), text: method });
+      if (ROUTED) {
+        note.addEventListener('click', function (event) {
+          event.preventDefault();
+          go('descriptions', '', { scrollTo: id });
+        });
+      }
+      factsLine.appendChild(note);
+    });
 
     /* Categories are labelled by axis, not only coloured: "Reviews" exists on
        both axes, so two identical chips side by side would be unreadable. */
@@ -1160,7 +1199,7 @@
       ]),
       node('div', { class: 'paper-body' }, [
         authors,
-        node('p', { class: 'paper-facts', text: facts.join(' · ') }),
+        factsLine,
         chipRow('nupa', 'NuPa'),
         chipRow('qis', 'QIS'),
         node('div', { class: 'paper-links' }, links)
@@ -1185,6 +1224,10 @@
       (groups[category.group] = groups[category.group] || []).push(category.name);
     });
     Object.keys(groups).forEach(function (group) {
+      if (groups[group].length === 1 && groups[group][0] === group) {
+        picker.appendChild(node('option', { value: slug(group), text: group }));
+        return;
+      }
       var optgroup = node('optgroup', { label: group });
       groups[group].forEach(function (name) {
         optgroup.appendChild(node('option', { value: slug(name), text: name }));
@@ -1253,7 +1296,7 @@
        page. Once the list is small enough to read, they open themselves. */
     var sectionCount = Object.keys(buckets).length;
     var filtering = !!(state.query || state.cell || state.nupa.size ||
-      state.qis.size || state.years.size || state.types.size);
+      state.qis.size || state.qis_methods.size || state.years.size || state.types.size);
     // Closed is for browsing the whole review; once you have narrowed it,
     // seeing 22 shut headings instead of your results is no help.
     var openAll = filtering || papers.length <= 40 || sectionCount === 1;
@@ -1347,7 +1390,7 @@
     if (ROUTED) return;
     var parts = [];
     if (state.query) parts.push('q=' + encodeURIComponent(state.query));
-    ['nupa', 'qis', 'years', 'types'].forEach(function (axis) {
+    ['nupa', 'qis', 'qis_methods', 'years', 'types'].forEach(function (axis) {
       if (state[axis].size) {
         parts.push(axis + '=' + Array.from(state[axis]).map(encodeURIComponent).join('|'));
       }

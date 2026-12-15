@@ -11,7 +11,7 @@ Run after (or instead of) make_nupaqis.py:
 
 Output:
     web/data/papers.json      one record per paper
-    web/data/categories.json  category names, groups and descriptions
+    web/data/categories.json  topic descriptions and QIS method notes
 """
 
 import html as html_module
@@ -23,7 +23,7 @@ import subprocess
 import xml.etree.ElementTree as ET
 from datetime import date, timezone, datetime
 
-from utils import get_categories, get_dataframe
+from utils import get_categories, get_dataframe, get_method_descriptions
 
 YAML_FILE = 'NUPAQIS.yaml'
 CATEGORIES_YAML = 'NUPAQIS_CATEGORIES.yaml'
@@ -197,6 +197,7 @@ def build_papers(df):
             'nupa_primary': nupa_primary,
             'qis': qis_all,
             'qis_primary': qis_primary,
+            'qis_methods': [s.strip() for s in row.get('QIS_Methods', '').split(';') if s.strip()],
             'types': paper_types(row.get('Paper_Types')),
             'bibtex': row['bibtex'].strip(),
         })
@@ -274,6 +275,7 @@ def main():
     categories = {
         'nupa': build_categories(nupa, nupa_desc, nupa_group),
         'qis': build_categories(qis, qis_desc, qis_group),
+        'qis_methods': get_method_descriptions(),
     }
 
     os.makedirs(OUT_DIR, exist_ok=True)

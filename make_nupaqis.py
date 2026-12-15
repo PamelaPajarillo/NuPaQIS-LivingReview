@@ -6,6 +6,7 @@ CATEGORIES_YAML = 'NUPAQIS_CATEGORIES.yaml'
 
 # Get categories from CSV file
 categories_nupa, descrip_nupa, heatmap_nupa, categories_qis, descrip_qis, heatmap_qis = get_categories(CATEGORIES_YAML)
+method_descriptions = get_method_descriptions()
 
 # Get dataframe of BibTeX and CSV
 df = get_dataframe(YAML_FILE, categories_nupa, categories_qis)
@@ -34,7 +35,25 @@ OUTPUT_FILE_MAIN.write("The NuPa and QIS topics and a plot of the papers by NuPa
 OUTPUT_FILE_MAIN.write("##  $\\textbf{\color{#5BC0EB}{Nuclear and Particle Physics (NuPa) Topics}}$\n\n")
 list_subcategories_to_md(OUTPUT_FILE_MAIN, categories_nupa, descrip_nupa, "NUPA")
 OUTPUT_FILE_MAIN.write("##  $\\textbf{\color{#9BC53D}{Quantum Information Science (QIS) Topics}}$\n\n")
+COMPUTING_GUIDE = (
+    "For quantum computing papers, start with the goal of the calculation. "
+    "Quantum Simulation groups calculations of physical properties and dynamics. "
+    "Quantum Machine Learning covers models learned from data or feedback. "
+    "Quantum Search, Optimization and Estimation groups problems such as assigning hits to tracks and evaluating integrals. "
+    "Use Quantum Computing Methods when the central result is a component, a design or an assessment of performance. "
+    "Cross-Topic Overviews collects surveys that span several questions. "
+    "Method tags let readers follow a technique across topics."
+)
+OUTPUT_FILE_MAIN.write(COMPUTING_GUIDE + " [Read about QIS methods](#qis-methods).\n\n")
 list_subcategories_to_md(OUTPUT_FILE_MAIN, categories_qis, descrip_qis, "QIS")
+
+OUTPUT_FILE_MAIN.write("## QIS Methods\n\n")
+OUTPUT_FILE_MAIN.write("These notes explain techniques used across research topics. "
+                       "Each heading matches a method tag in the paper lists.\n\n")
+for name, description in method_descriptions.items():
+    OUTPUT_FILE_MAIN.write(f'<a name="{method_anchor(name)}"></a>\n\n<details>\n')
+    OUTPUT_FILE_MAIN.write(f'<summary><b>{html.escape(name)}</b> <code>Expand for Description</code></summary>\n\n')
+    OUTPUT_FILE_MAIN.write(description + "\n\n</details>\n\n")
 
 # ***** PLOT -----------------------------------------------------------------------
 histogram_by_year(df)
@@ -55,14 +74,15 @@ OUTPUT_FILE_MAIN.close()
 OUTPUT_FILE_NUPA.write("# **A Living Review of Quantum Information Science in Nuclear and Particle Physics Organized by Nuclear and Particle Physics Topics**\n\n")
 OUTPUT_FILE_NUPA.write("[![BY_QIS](https://img.shields.io/badge/Link_to-Living_Review_by_Quantum_Information_Science-9BC53D)](/BY_QIS#a-living-review-of-quantum-information-science-in-nuclear-and-particle-physics-organized-by-qis-topics) \t\n")
 OUTPUT_FILE_NUPA.write("[![NUPA_TO_MAIN](https://img.shields.io/badge/Link_to-Living_Review_Home_-FDE74C)](/../../#readme) \n\n")
-write_papers_to_md(df, OUTPUT_FILE_NUPA, categories_nupa, categories_qis, "NUPA", "QIS")
+write_papers_to_md(df, OUTPUT_FILE_NUPA, categories_nupa, categories_qis, "NUPA", "QIS", method_descriptions)
 OUTPUT_FILE_NUPA.close()
 
 # ***** BY QIS MD -----------------------------------------------------------------------
 OUTPUT_FILE_QIS.write("#  **A Living Review of Quantum Information Science in Nuclear and Particle Physics Organized by Quantum Information Science Topics**\n\n")
 OUTPUT_FILE_QIS.write("[![QIS_TO_NUPA](https://img.shields.io/badge/Link_to-Living_Review_by_Nuclear_and_Particle_Physics-5BC0EB)](/BY_NUPA#a-living-review-of-quantum-information-science-in-nuclear-and-particle-physics-organized-by-nupa-topics) \t\n")
 OUTPUT_FILE_QIS.write("[![QIS_TO_MAIN](https://img.shields.io/badge/Link_to-Living_Review_Home_-FDE74C)](/../../#readme) \n\n")
-write_papers_to_md(df, OUTPUT_FILE_QIS, categories_qis, categories_nupa, "QIS", "NUPA")
+OUTPUT_FILE_QIS.write(COMPUTING_GUIDE + " [Read about QIS methods](../README.md#qis-methods).\n\n")
+write_papers_to_md(df, OUTPUT_FILE_QIS, categories_qis, categories_nupa, "QIS", "NUPA", method_descriptions)
 OUTPUT_FILE_QIS.close()
 
 # ***** ------------------------------------------------------------------------------------
@@ -72,6 +92,7 @@ OUTPUT_FILE_QIS.close()
 OUTPUT_FILE = open("INTRODUCTION.tex","w")
 OUTPUT_FILE.write('\section{Introduction}\n\n')
 OUTPUT_FILE.write('The purpose of this note is to collect references for quantum information science as applied to particle and nuclear physics.  The papers are listed in reverse chronological order.  In order to be as useful as possible, this document will continually change. Please check back \\footnote[2]{See \href{https://github.com/PamelaPajarillo/NUPAQIS-LivingReview}{https://github.com/PamelaPajarillo/NUPAQIS-LivingReview}.} regularly.  You can simply download the .bib file to get all of the latest references.  Suggestions are most welcome.')
+OUTPUT_FILE.write("\n\n" + COMPUTING_GUIDE + "\n")
 OUTPUT_FILE_NUPA = open("BYNUPA.tex","w")
 OUTPUT_FILE_QIS = open("BYQIS.tex","w")
 OUTPUT_FILE_BIB = open("NUPAQIS.bib","w")
