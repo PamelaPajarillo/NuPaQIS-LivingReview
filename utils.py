@@ -5,6 +5,7 @@ import html
 import hashlib
 import time
 import functools
+import textwrap
 import unicodedata
 import warnings
 import xml.etree.ElementTree as ET
@@ -468,7 +469,7 @@ def format_pub_info(run, date_arxiv, date_doi, eprint, eprint_url, doi, doi_url)
             str_doi += date(int(date_vec_doi[0]), 1, 1).strftime("%Y")
             
     if str_arxiv != '' and str_doi != '':
-        return str_arxiv + ' ' +  str_doi
+        return str_arxiv + ('' if run == 'md' else ' ') + str_doi
     elif str_arxiv != '' and str_doi == '':
         return str_arxiv
     elif str_arxiv == '' and str_doi != '':
@@ -571,6 +572,10 @@ def get_dataframe(yaml_file, categories_hep, categories_qis):
     df["NUPA_Secondary"] = df["NUPA_Categories"].apply(lambda x: sort_categories(x, primary = False))
     df["QIS_Primary"] = df["QIS_Categories"].apply(lambda x: sort_categories(x, primary = True))
     df["QIS_Secondary"] = df["QIS_Categories"].apply(lambda x: sort_categories(x, primary = False))
+    # A solver or platform is searchable independently of the paper's objectives.
+    if "QIS_Methods" not in df:
+        df["QIS_Methods"] = ""
+    df["QIS_Methods"] = df["QIS_Methods"].fillna("")
 
     def get_inspirehep_metadata(label, http):
         url = 'https://inspirehep.net/api/literature/' + str(label)
@@ -744,7 +749,7 @@ def get_dataframe(yaml_file, categories_hep, categories_qis):
     df["year"] = df.apply(lambda x: get_year(str(x['arxiv_date']), str(x['doi_date'])), axis=1)
     # Compress dataframe with useful information
     df = df[["ID", "title", "authors", "authors_url", "eprint", "doi", "eprint_url", "doi_url", "inspirehep_url", "Publish_Info_md", "Publish_Info_latex",
-             "NUPA_Primary", "NUPA_Secondary", "QIS_Primary", "QIS_Secondary", "bibtex_tag", "bibtex", "year", "Paper_Types", "Paper_Types_str"]]
+             "NUPA_Primary", "NUPA_Secondary", "QIS_Primary", "QIS_Secondary", "bibtex_tag", "bibtex", "year", "Paper_Types", "Paper_Types_str", "QIS_Methods"]]
     
     # Check for identical bibtex entries
     if df['bibtex'].duplicated().any():
@@ -755,6 +760,25 @@ def get_dataframe(yaml_file, categories_hep, categories_qis):
         sys.exit(1)
 
     return df
+
+def get_method_descriptions():
+    """Read notes keyed by the exact tags used in QIS_Methods."""
+    with open('NUPAQIS_METHODS.yaml', encoding='utf-8') as file:
+        return {name: entry['Description'] for name, entry in yaml.safe_load(file).items()}
+
+
+def get_ai_text(categories_yaml):
+    """Names of the topics and methods whose description includes text written by AI."""
+    with open(categories_yaml, encoding='utf-8') as file:
+        names = [entry['Category'] for document in yaml.safe_load_all(file)
+                 for entry in document or [] if entry.get('AI_Text')]
+    with open('NUPAQIS_METHODS.yaml', encoding='utf-8') as file:
+        return names + [name for name, entry in yaml.safe_load(file).items() if entry.get('AI_Text')]
+
+
+def method_anchor(name):
+    return 'qis-method-' + re.sub(r'[^a-z0-9]+', '-', name.lower()).strip('-')
+
 
 def get_categories(yaml_file):
     # Read YAML file
@@ -782,7 +806,7 @@ def plot_histogram(df, run):
     bar_color = "skyblue" if run == 'NUPA' else "lightgreen"
     # Plot
     bars = plt.bar(counts.index, counts.values, color=bar_color)
-    plt.xlabel("%s Categories" % title, fontsize=25)
+    plt.xlabel("%s Categories" % title, fontsize=25, labelpad=16 if run == "QIS" else None)
     plt.ylabel("Number of Papers", fontsize=25)
     plt.title("Number of Papers in the %s Category" % title, fontsize=25, pad=20)
     plt.xticks(rotation=75, ha='right', fontsize=20)
@@ -801,8 +825,9 @@ def plot_histogram(df, run):
 
 def plot_2D_nupaqis_heatmap(df, categories_nupa, categories_qis, heatmap_nupa, heatmap_qis):
 
-    nupa_heatmap = ['Dark Matter', 'Data Analysis and Experimental Techniques', 'Field Theory', 'Gravitation', 'Neutrino Physics', 'New Forces and Precision Tests', 'Nuclear Many-Body Physics', 'Particle Scattering and Decays', 'Quantum Chromodynamics']
-    qis_heatmap = ['Quantum Algorithms', 'Computing Paradigms', 'Quantum Machine Learning', 'Quantum Information', 'Quantum Sensing and Metrology']
+    # Use the same ordered groups as the web heatmap when the taxonomy changes.
+    nupa_heatmap = list(dict.fromkeys(heatmap_nupa))
+    qis_heatmap = list(dict.fromkeys(heatmap_qis))
 
     # Build the matrix
     heatmap_data = np.zeros((len(nupa_heatmap), len(qis_heatmap)))
@@ -832,7 +857,7 @@ def plot_2D_nupaqis_heatmap(df, categories_nupa, categories_qis, heatmap_nupa, h
     # Axis labels
     plt.xticks(
         ticks=np.arange(len(qis_heatmap)),
-        labels=qis_heatmap,
+        labels=[textwrap.fill(s, width=30) for s in qis_heatmap],
         rotation=45,
         ha='right',
         rotation_mode='anchor',
@@ -906,7 +931,8 @@ def list_subcategories_to_md(OUTPUT_FILE_MAIN, subcategories, description, run_t
     for category in subcategories:
         if (category != 'Reviews') and (category != 'Whitepapers and Proceedings'):
             OUTPUT_FILE_MAIN.write("<details>\n")
-            OUTPUT_FILE_MAIN.write("<summary> <b>%s: </b> <a href=\"/BY_%s/README.md#%s%s\"> Link to Papers </a>  <code>Expand for Description</code> </summary>\n\n" % (category, run_type, textcolor, category.replace(" ", "-").lower()))
+            anchor = category.replace(",", "").replace(" ", "-").lower()
+            OUTPUT_FILE_MAIN.write("<summary> <b>%s: </b> <a href=\"/BY_%s/README.md#%s%s\"> Link to Papers </a>  <code>Expand for Description</code> </summary>\n\n" % (category, run_type, textcolor, anchor))
             OUTPUT_FILE_MAIN.write("\n\n%s\n" % (description[subcategories.index(category)]))
             OUTPUT_FILE_MAIN.write("</details>\n\n")
         elif (category == 'Reviews'):
@@ -918,7 +944,18 @@ def list_subcategories_to_md(OUTPUT_FILE_MAIN, subcategories, description, run_t
             continue
     OUTPUT_FILE_MAIN.write("\n\n")
     
-def write_papers_to_md(df, output_file, categories_main, categories_sub, main_type, sub_type):
+def write_papers_to_md(df, output_file, categories_main, categories_sub, main_type, sub_type,
+                       method_descriptions):
+    def render_method(name):
+        label = html.escape(name)
+        if name in method_descriptions:
+            return f'<a href="../README.md#{method_anchor(name)}">{label}</a>'
+        return label
+
+    methods = {
+        paper_id: '; '.join(render_method(tag.strip()) for tag in tags.split(';'))
+        for paper_id, tags in zip(df['ID'], df['QIS_Methods'])
+    }
 
     # Get Main Categories
     for main_category in categories_main:
@@ -926,11 +963,11 @@ def write_papers_to_md(df, output_file, categories_main, categories_sub, main_ty
         # Print Title of Main Category
         if (main_category != 'Reviews') and (main_category != 'Whitepapers and Proceedings'):
             if main_type != "NUPA":
-                output_file.write("##  $\\textbf{{\color{#5BC0EB}%s}}$ \n\n" % (main_category))
+                output_file.write("##  $\\textbf{{\\color{#5BC0EB}%s}}$\n\n" % (main_category))
             else:
-                output_file.write("##  $\\textbf{{\color{#9BC53D}%s}}$ \n\n" % (main_category))
+                output_file.write("##  $\\textbf{{\\color{#9BC53D}%s}}$\n\n" % (main_category))
         elif (main_category == 'Reviews'):
-            output_file.write("##  $\\textbf{Reviews and Whitepapers and Proceedings}$ \n\n")
+            output_file.write("##  $\\textbf{Reviews and Whitepapers and Proceedings}$\n\n")
 
         # Retrieve papers by checking for substring in categories
         df_main = df.loc[df['%s_Primary' % main_type].str.contains(main_category, case=False)]
@@ -945,12 +982,12 @@ def write_papers_to_md(df, output_file, categories_main, categories_sub, main_ty
                 # Print Title of Category
                 if (main_category != 'Reviews') and (main_category != 'Whitepapers and Proceedings'):
                     if sub_type != "NUPA":
-                        output_file.write("###  $\\textbf{{\color{#5BC0EB}%s}}$ \n\n" % (sub_category))
+                        output_file.write("###  $\\textbf{{\\color{#5BC0EB}%s}}$\n\n" % (sub_category))
                     else:
-                        output_file.write("###  $\\textbf{{\color{#9BC53D}%s}}$ \n\n" % (sub_category))
+                        output_file.write("###  $\\textbf{{\\color{#9BC53D}%s}}$\n\n" % (sub_category))
 
                 else:
-                    output_file.write("###  $\\textbf{%s}$ \n\n" % (sub_category))
+                    output_file.write("###  $\\textbf{%s}$\n\n" % (sub_category))
 
                 # Formatting and write to file
                 for paper in papers:
@@ -968,6 +1005,8 @@ def write_papers_to_md(df, output_file, categories_main, categories_sub, main_ty
 
                     # Write brief description and summary of paper
                     output_file.write("\n\n+ <strong>Authors:</strong> %s%s" % (paper[3], paper[9]))
+                    if methods[paper[0]]:
+                        output_file.write("\n+ <strong>Methods:</strong> %s" % methods[paper[0]])
                     output_file.write("</details>\n\n")
                 
         # Crosslists Papers (Add papers from secondary categories)
@@ -975,9 +1014,9 @@ def write_papers_to_md(df, output_file, categories_main, categories_sub, main_ty
         crosslisted_papers = df_crosslisted.values.tolist()
         if len(crosslisted_papers) > 0:
             if sub_type != "NUPA":
-                output_file.write("###  $\\textbf{{\color{#5BC0EB}Crosslists}}$ \n\n")
+                output_file.write("###  $\\textbf{{\\color{#5BC0EB}Crosslists}}$\n\n")
             else:
-                output_file.write("###  $\\textbf{{\color{#9BC53D}Crosslists}}$ \n\n")
+                output_file.write("###  $\\textbf{{\\color{#9BC53D}Crosslists}}$\n\n")
             for paper in crosslisted_papers:
                 output_file.write("<details>\n")
 
@@ -992,11 +1031,14 @@ def write_papers_to_md(df, output_file, categories_main, categories_sub, main_ty
 
                 # Write brief description and summary of paper
                 output_file.write("\n\n+ <strong>Authors:</strong> %s%s" % (paper[3], paper[9]))
+                if methods[paper[0]]:
+                    output_file.write("\n+ <strong>Methods:</strong> %s" % methods[paper[0]])
                 output_file.write("</details>\n\n")
 
                 output_file.write("\n\n")
 
 def write_papers_to_tex(df, file, categories_main, categories_sub, main_type, sub_type):
+    methods = df.set_index('ID')['QIS_Methods'].to_dict()
     # Get Categories and Subcategories
     if main_type == 'NUPA':
         file.write("\section{Nuclear and Particle Physics in Quantum Information Science}\n\n")
@@ -1029,6 +1071,8 @@ def write_papers_to_tex(df, file, categories_main, categories_sub, main_type, su
                     file.write("\paragraph{%s~\cite{%s}}\n" % (check_math_balanced(sanitize_for_latex(paper[1]), paper[15]), paper[15]))
                     file.write("\\begin{itemize}\n")
                     file.write("\t\item \\textbf{Authors:} %s\n\t%s\n" % (sanitize_for_latex(paper[2]), paper[10]))                    
+                    if methods[paper[0]]:
+                        file.write("\t\\item \\textbf{Methods:} %s\n" % sanitize_for_latex(methods[paper[0]]))
                     file.write("\end{itemize}\n\n")
                 file.write("\n\n")
         
@@ -1043,6 +1087,8 @@ def write_papers_to_tex(df, file, categories_main, categories_sub, main_type, su
                 file.write("\paragraph{%s~\cite{%s}}\n" % (check_math_balanced(sanitize_for_latex(paper[1]), paper[15]), paper[15]))
                 file.write("\\begin{itemize}\n")
                 file.write("\t\item \\textbf{Authors:} %s\n\t%s\n" % (sanitize_for_latex(paper[2]), paper[10]))                    
+                if methods[paper[0]]:
+                    file.write("\t\\item \\textbf{Methods:} %s\n" % sanitize_for_latex(methods[paper[0]]))
                 file.write("\end{itemize}\n\n")
             file.write("\n\n")
 

@@ -357,7 +357,7 @@ References:
 </details>
 
 <details>
-<summary> <b>Particle Scattering and Decays - W, Z and Higgs Bosons: </b> <a href="/BY_NUPA/README.md#textbfcolor9bc53dparticle-scattering-and-decays---w,-z-and-higgs-bosons"> Link to Papers </a>  <code>Expand for Description</code> </summary>
+<summary> <b>Particle Scattering and Decays - W, Z and Higgs Bosons: </b> <a href="/BY_NUPA/README.md#textbfcolor9bc53dparticle-scattering-and-decays---w-z-and-higgs-bosons"> Link to Papers </a>  <code>Expand for Description</code> </summary>
 
 
 
@@ -454,34 +454,25 @@ References:
 
 ##  $\textbf{\color{#9BC53D}{Quantum Information Science (QIS) Topics}}$
 
+For quantum computing papers, start with the goal of the calculation. Simulation of Quantum Systems covers calculations on quantum devices and classical calculations based on quantum information theory, such as tensor network simulations. Quantum Machine Learning covers models learned from data or feedback. Quantum Search, Optimization and Estimation groups problems such as assigning hits to tracks and evaluating integrals. Use Quantum Computing Methods when the central result is a component, a design or an assessment of performance. Reserve Cross-Topic Overviews for reviews and white papers that span multiple QIS research areas without a dominant question. Use QIS Methods to find papers that use the same method across topics. [Read about QIS methods](#qis-methods).
+
 <details>
-<summary> <b>Quantum Algorithms - Amplitude Amplification and Estimation: </b> <a href="/BY_QIS/README.md#textbfcolor5bc0ebquantum-algorithms---amplitude-amplification-and-estimation"> Link to Papers </a>  <code>Expand for Description</code> </summary>
+<summary> <b>Simulation of Quantum Systems - Equilibrium Properties and Spectra: </b> <a href="/BY_QIS/README.md#textbfcolor5bc0ebsimulation-of-quantum-systems---equilibrium-properties-and-spectra"> Link to Papers </a>  <code>Expand for Description</code> </summary>
 
 
 
-TBW
+Which states does a quantum system support, and what are their energies and equilibrium properties? This section includes binding energies, excitation spectra, resonances and phase diagrams. A variational eigensolver and a tensor network calculation of the same spectrum belong together. When a study instead asks how to create an input state with a given fidelity, see State Preparation Protocols.
+References:
+  - Cloud Quantum Computing of an Atomic Nucleus: https://arxiv.org/abs/1801.03897
+  - The mass spectrum of the Schwinger model with Matrix Product States: https://arxiv.org/abs/1305.3765
 </details>
 
 <details>
-<summary> <b>Quantum Algorithms - Error Mitigation and Noise Robustness: </b> <a href="/BY_QIS/README.md#textbfcolor5bc0ebquantum-algorithms---error-mitigation-and-noise-robustness"> Link to Papers </a>  <code>Expand for Description</code> </summary>
+<summary> <b>Simulation of Quantum Systems - Real-Time Dynamics: </b> <a href="/BY_QIS/README.md#textbfcolor5bc0ebsimulation-of-quantum-systems---real-time-dynamics"> Link to Papers </a>  <code>Expand for Description</code> </summary>
 
 
 
-TBW
-</details>
-
-<details>
-<summary> <b>Quantum Algorithms - Ground States and Eigenvalue Estimation: </b> <a href="/BY_QIS/README.md#textbfcolor5bc0ebquantum-algorithms---ground-states-and-eigenvalue-estimation"> Link to Papers </a>  <code>Expand for Description</code> </summary>
-
-
-
-TBW
-</details>
-
-<details>
-<summary> <b>Quantum Algorithms - Hamiltonian Simulation and Time Evolution: </b> <a href="/BY_QIS/README.md#textbfcolor5bc0ebquantum-algorithms---hamiltonian-simulation-and-time-evolution"> Link to Papers </a>  <code>Expand for Description</code> </summary>
-
-
+How does a system evolve from a specified initial state? Examples include neutrino flavor conversion, the collision of wave packets and the breaking of a confining string. The simulation may use a quantum computer, an analog simulator or a classical method based on quantum information theory, such as a tensor network. This section covers algorithms for Hamiltonian evolution and studies of the resulting dynamics. A paper that gives a complete evolution algorithm belongs here even if it reports circuits and gate counts without simulating the dynamics. When the calculation uses evolution to extract a specified response function, see Matrix Elements and Correlation Functions.
 
 Richard Feynman first proposed the idea of quantum simulation in 1982, where he noted that simulating quantum systems on a classical computer was hard because the number of resources required grows exponentially with the size of the system, and suggested that quantum systems could be efficiently simulated by other quantum systems. Consider a general quantum simulation problem: finding the state of a quantum system described by a wavefunction $\ket{\psi}$ at some time $t$. Focusing on the case of time-independent Hamiltonian and assuming $\hbar = 1$, the solution of the Schrödinger equation $\frac{d}{dt}\ket{\psi} = -iH\ket{\psi}$ is given by $\ket{\psi(t)} = e^{-iHt} \ket{\psi(0)}$, where $H$ is the Hamiltonian of the system. The goal is to solve for $\ket{\psi(t)}$ given the initial state $\ket{\psi(0)}$ and the Hamiltonian $H$. Seth Lloyd later showed that Feynman's idea of quantum simulation could be implemented on a quantum computer. For each degree of freedom of the system, a quantum register can be allocated containing a sufficient number of qubits to approximate the state of that degree of freedom to some desired accuracy. The Hamiltonian of the system can be written as as $H = \sum_{l=1}^m H_l$, where each $H_l$ operates on only a few degrees of freedom. The Trotter decomposition can be used to approximate the time evolution operator over a single small step $\Delta t$ as $e^{-iH\Delta t} = e^{-iH_1 \Delta t} e^{-iH_2 \Delta t} \cdots e^{-iH_m \Delta t} + \mathcal{O}(\Delta t^2)$. Each $e^{-iH_l \Delta t}$ can be simulated using quantum gates on the qubits in the register corresponding to the degrees of freedom that $H_l$ operates on. To simulate the time evolution of the system for a total time $t$, this process is repeated $t = n \Delta t$ times, giving $e^{-iHt} = (e^{-iH\Delta t})^n = \left( \prod_l e^{-iH_l \Delta t} \right)^n + \mathcal{O}\left(\frac{t^2}{n}\right)$. The quantum simulation takes $\mathcal{O}(mn)$ steps, and reproduces the original time evolution to an accuracy of $h^2 t^2 m^2 / n$, where $h$ is the average size of $\lVert[H_j, H_k]\rVert$. This approach allows to simulate quantum systems that are intractable for classical computers, such as many-body quantum systems, quantum chemistry problems, and high-energy physics phenomena.
 
@@ -489,114 +480,84 @@ References:
   - Michael A. Nielsen and Isaac L. Chuang, *Quantum Computation and Quantum Information*
   - Quantum Simulation: https://arxiv.org/abs/1308.6253
   - Universal quantum simulators: https://www.science.org/doi/epdf/10.1126/science.273.5278.1073
+  - Three-flavor Collective Neutrino Oscillations on D-Wave's Advantage Quantum Annealer: https://arxiv.org/abs/2405.20436
+  - Observation of string breaking on a (2 + 1)D Rydberg quantum simulator: https://arxiv.org/abs/2410.16558
 </details>
 
 <details>
-<summary> <b>Quantum Algorithms - Linear Systems and Matrix Inversion: </b> <a href="/BY_QIS/README.md#textbfcolor5bc0ebquantum-algorithms---linear-systems-and-matrix-inversion"> Link to Papers </a>  <code>Expand for Description</code> </summary>
+<summary> <b>Simulation of Quantum Systems - Matrix Elements and Correlation Functions: </b> <a href="/BY_QIS/README.md#textbfcolor5bc0ebsimulation-of-quantum-systems---matrix-elements-and-correlation-functions"> Link to Papers </a>  <code>Expand for Description</code> </summary>
 
 
 
-TBW
-</details>
-
-<details>
-<summary> <b>Quantum Algorithms - Quantum Walks: </b> <a href="/BY_QIS/README.md#textbfcolor5bc0ebquantum-algorithms---quantum-walks"> Link to Papers </a>  <code>Expand for Description</code> </summary>
-
-
-
-A random walk is a random process that describes a path that consists of a sequence of steps that are determined randomly. An example of a one dimensional discrete random walk is a random walk on the integer number line starting at $0$, and each step moves $+1$ or $-1$ with an equal probability, which is analogous to flipping a coin then, depending on the outcome, move forward or backwards on the number line. This can be described as a Markov chain, a sequence of random variables with the property that the probability of moving to the next step only depends on the current step and not the previous step, i.e. $p(X_{n+1} = x | X_1 = x_1, X_2 = x_2, \ldots) = p(X_{n+1} = x | X_n = x_n)$. This can be extended to higher dimensions. An example of a continuous random walk is Brownian motion, the random motion of particles in a medium. The quantum discrete random walk defines the movement of a walker in position basis, $\mathcal{H}_P = \{ \ket{i} : i \in \mathbb{Z} \}$, controlled by the coin in the spin-1/2 basis, $\mathcal{H}_C = \{\ket{\uparrow}, \ket{\downarrow}\}$. The translation of the walker can be represented by the unitary operator $T = \sum \ket{i + 1} \bra{i} \otimes \ket{\uparrow} \bra{\uparrow} + \sum \ket{i-1} \bra{i} \otimes \ket{\downarrow} \bra{\downarrow} $, where the index $i$ runs over $\mathbb{Z}$. Therefore, $T \ket{i} \ket{\uparrow} = \ket{i + 1} \ket{\uparrow}$ and $T \ket{i} \ket{\downarrow} = \ket{i-1} \ket{\downarrow}$. A single step of the random walk is constructed from a coin flip unitary operation $C$ and the translation operator, $T$. Therefore, a single step can be represented as a unitary operator $U = T \cdot (C \otimes \mathbb{I})$. An $N$-step quantum walk is defined by $U^N$. In the quantum random walk, the coin register is not measured during each step. This introduces interference, which is drastically different from the classical random walk.
-
+How strongly does an operator connect two states, or how does a system respond to a probe? The targets include transition amplitudes, interference terms, correlation functions and response functions. A calculation of a parton distribution, for example, extracts hadron matrix elements. Time evolution and repeated measurements can both enter that calculation.
 References:
-  - Quantum Random Walks - A Comprehensive Review: https://arxiv.org/abs/1201.4780
+  - Simulating collider physics on quantum computers using effective field theories: https://arxiv.org/abs/2102.05044
+  - Parton Distribution Functions in the Schwinger model from Tensor Network States: https://arxiv.org/abs/2504.07508
 </details>
 
 <details>
-<summary> <b>Quantum Algorithms - State Preparation and Field Digitization: </b> <a href="/BY_QIS/README.md#textbfcolor5bc0ebquantum-algorithms---state-preparation-and-field-digitization"> Link to Papers </a>  <code>Expand for Description</code> </summary>
+<summary> <b>Simulation of Quantum Systems - Quantum Sampling: </b> <a href="/BY_QIS/README.md#textbfcolor5bc0ebsimulation-of-quantum-systems---quantum-sampling"> Link to Papers </a>  <code>Expand for Description</code> </summary>
 
 
 
-TBW
-</details>
+A sampling algorithm draws individual outcomes from a probability distribution specified by a physical model. A run might return outgoing particle momenta or the history of a parton shower. The distribution of these outcomes is the target. For a generator that learns a distribution from example events, see Generative Modeling.
 
-<details>
-<summary> <b>Computing Paradigms - Quantum Annealing: </b> <a href="/BY_QIS/README.md#textbfcolor5bc0ebcomputing-paradigms---quantum-annealing"> Link to Papers </a>  <code>Expand for Description</code> </summary>
-
-
-
-Quantum annealing is a quantum computing method used to solve optimization problems. It is currently the only quantum computing paradigm that enables architectures with large number of qubits, such as D-Wave Systems' Pegasus quantum processor chip with 5000 qubits. Quantum annealers solve very specific optimization problems called Quadratic Unconstrained Binary Optimization (QUBO) problems. The QUBO problem consists of finding a binary string that is minimal with respect to a quadratic polynomial over binary variables. The main challenge is to rephrase the loss function to a QUBO problem, which is equivalent to finding the ground state of a corresponding Ising model, whose Hamiltonian is given by $H(\sigma) = \sum_{i,j=1}^{n}J_{ij} s_i s_j + \sum_{i=1}^{n} h_i s_i$ where $s_i \in \{-1, +1\}$ are the spin values, and $h_i$ and $J_{ij}$ are adjustable constants that represents biases and coupling strengths, respectively. The Hamiltonian of the quantum version of the Ising model, the transverse field Ising model, is given by $ H_f = \sum_{i,j = 1}^{n}J_{ij}\sigma_{i}^{z}\sigma_{j}^{z} + \sum_{i}^{n}h_i\sigma_{i}^{z}$ where $\sigma_{i}^{z}$ is the Pauli-$'Z'$ acting on qubit $i$. In quantum annealing, one initializes the system in the ground state of the initial Hamiltonian $H_i$, given by $H_i = \sum_{i=1}^{n}\sigma_{i}^{x}$ corresponding to the state $(\ket{0} + \ket{1})^{\otimes n}$. The quantum adiabatic theorem states that if the transition between two Hamiltonians is gradual, the system will stay in the ground state. After initializing the system, it slowly evolves by changing the Hamiltonian given by $H(t) = \left(1 - \frac{t}{T}\right)H_i + \frac{t}{T} H_f $ where $T$ is the total time in the annealing process. Measuring the final state after the anneal will give the solution to the QUBO problem, since the final system is in an eigenstate of $H_f$.
-
+A quantum walk can generate such outcomes, including the emission history of a parton shower.
 References:
-  - D-Wave Documentation: https://docs.dwavequantum.com/en/latest/quantum_research/quantum_annealing_intro.html
-  - Quantum Annealing and Analog Quantum Computation: https://arxiv.org/abs/0801.2193
+  - Quantum Algorithms for Quantum Field Theories: https://arxiv.org/abs/1111.3633
+  - A quantum walk approach to simulating parton showers: https://arxiv.org/abs/2109.13975
 </details>
 
 <details>
-<summary> <b>Computing Paradigms - Continuous Variable and Photonic Quantum Computing: </b> <a href="/BY_QIS/README.md#textbfcolor5bc0ebcomputing-paradigms---continuous-variable-and-photonic-quantum-computing"> Link to Papers </a>  <code>Expand for Description</code> </summary>
+<summary> <b>Quantum Machine Learning - Classification and Regression: </b> <a href="/BY_QIS/README.md#textbfcolor5bc0ebquantum-machine-learning---classification-and-regression"> Link to Papers </a>  <code>Expand for Description</code> </summary>
 
 
 
-In contrast to discrete-variable quantum computing, which encodes information in finite-dimensional systems (typically qubits), continuous-variable (CV) quantum computing uses infinite-dimensional quantum systems whose observables have a continuous spectrum. The most common implementation is photonic, where information is encoded in the quadratures of the electromagnetic field, the position-like and momentum-like observables $\hat{x}$ and $\hat{p}$ of each mode, which obey the canonical commutation relation $[\hat{x}, \hat{p}] = i$. The basic unit of information is a qumode, a single harmonic oscillator whose state $\ket{\psi}$ lives in an infinite-dimensional Hilbert space and can be expanded in the quadrature eigenbases as $\ket{\psi} = \int dx \psi(x)\ket{x} = \int dp \tilde{\psi}(p)\ket{p}$, or equivalently in the Fock-number basis $\ket{n}$. Universal CV quantum computation requires at least one non-Gaussian element, such as a non-Gaussian gate, a non-Gaussian input state, or a non-Gaussian measurement, since Gaussian operations alone are classically simulable. A related non-universal CV model is Gaussian boson sampling, in which squeezed light is sent through a passive linear interferometer and measured with photon counters, producing samples from a distribution that is classically hard to reproduce under standard complexity assumptions.
+A model learns to predict a label or a numerical value from examples. Typical tasks include separating signal from background, identifying the flavor of a jet and predicting which hits belong to the same trajectory. The training signal may come from labeled mixtures. For the direct assignment of hits in one event, see Search and Combinatorial Optimization.
 
-References:
-  - Quantum computation over continuous variables: https://arxiv.org/abs/quant-ph/9810082
-  - Quantum information with continuous variables: https://arxiv.org/abs/quant-ph/0410100
-  - Gaussian Quantum Information: https://arxiv.org/abs/1110.3234
-</details>
+Machine learning (ML) is a class of algorithms that learn patterns, correlations, and structure directly from data. An ML model is defined by a set of tunable parameters, and training consists of optimizing these parameters to minimize a loss function, a quantitative measure of how far the model's outputs deviate from the desired behavior. As datasets grow in size and dimensionality, training and inference become computationally expensive, motivating the search for new computational paradigms. Quantum machine learning (QML) explores whether quantum computers can enhance machine learning, either by speeding up the underlying linear-algebra subroutines or by using quantum models capable of representing correlations that are hard to capture classically. A central step in QML is data encoding (or embedding), in which classical data $x$ is mapped onto a quantum state $\ket{\phi(x)}$ of $n$ qubits living in a $2^n$-dimensional Hilbert space. Common strategies include basis encoding, amplitude encoding, and angle encoding, and the choice of encoding strongly affects both the expressivity and the trainability of the model. An active area of research is Whether QML offers a practical advantage over classical machine learning.
 
-<details>
-<summary> <b>Computing Paradigms - Analog Quantum Simulators: </b> <a href="/BY_QIS/README.md#textbfcolor5bc0ebcomputing-paradigms---analog-quantum-simulators"> Link to Papers </a>  <code>Expand for Description</code> </summary>
-
-
-
-TBW
-</details>
-
-<details>
-<summary> <b>Computing Paradigms - Tensor Network Methods: </b> <a href="/BY_QIS/README.md#textbfcolor5bc0ebcomputing-paradigms---tensor-network-methods"> Link to Papers </a>  <code>Expand for Description</code> </summary>
-
-
-
-TBW
-</details>
-
-<details>
-<summary> <b>Quantum Machine Learning - Supervised Methods: </b> <a href="/BY_QIS/README.md#textbfcolor5bc0ebquantum-machine-learning---supervised-methods"> Link to Papers </a>  <code>Expand for Description</code> </summary>
-
-
-
-Machine learning (ML) is a class of algorithms that learn patterns, correlations, and structure directly from data. An ML model is defined by a set of tunable parameters, and training consists of optimizing these parameters to minimize a loss function, a quantitative measure of how far the model's outputs deviate from the desired behavior. As datasets grow in size and dimensionality, training and inference become computationally expensive, motivating the search for new computational paradigms. Quantum machine learning (QML) explores whether quantum computers can enhance machine learning, either by speeding up the underlying linear-algebra subroutines or by using quantum models capable of representing correlations that are hard to capture classically. A central step in QML is data encoding (or embedding), in which classical data $x$ is mapped onto a quantum state $\ket{\phi(x)}$ of $n$ qubits living in a $2^n$-dimensional Hilbert space. Common strategies include basis encoding, amplitude encoding, and angle encoding, and the choice of encoding strongly affects both the expressivity and the trainability of the model. An active area of research is Whether QML offers a practical advantage over classical machine learning. The quantum machine learning methods considered here can be grouped into: (1) supervised methods; (2) unsupervised methods; and (3) variational quantum algorithms.
 Supervised quantum machine learning refers to quantum algorithms designed to learn input-output relationships from labeled training data. The primary objective is to develop a model that accurately maps inputs to labels, ensuring robust performance on both training and previously unseen data. Representative supervised quantum machine learning approaches include quantum kernel methods, quantum neural networks (QNNs), and tensor-network-based classifiers. Quantum kernel methods employ parameterized quantum circuits as feature maps, embedding classical data into high-dimensional Hilbert spaces. The feature map is implemented as a parameterized quantum circuit that encodes classical input data $x$ into a quantum state $\ket{\phi(x)}$. The inner product of these embedded states defines a kernel matrix $K(x_i, x_j) = |\braket{\phi(x_i)|\phi(x_j)}|^2$. Any quantum advantage in this context arises from the kernel construction, as the training process itself relies on classical optimization. Quantum neural networks are parameterized quantum circuits that function directly as classifiers: a circuit $U(\theta)$ operates on an input-encoded state, a measurement yields a predicted label, and the circuit parameters $\theta$ are optimized by a classical algorithm to minimize a loss function over the labeled training set. Examples of QNNs include variational quantum classifiers, quantum convolutional neural networks, and equivariant QNNs, which incorporate known symmetries, such as permutation or rotational invariance, of the input data. Tensor-network-based classifiers use architectures such as tree tensor networks (TTN) and matrix product states (MPS). Although these models typically run on classical hardware, they share the algorithmic structure of quantum machine learning ansatz and are usually studied alongside quantum methods that run on quantum hardware.
 
 References:
   - Quantum machine learning on near-term quantum devices: Current state of supervised and unsupervised techniques for real-world applications: https://doi.org/10.1103/PhysRevApplied.21.067001
   - Quantum Machine Learning: https://arxiv.org/abs/1611.09347
+  - Quantum Machine Learning for Particle Physics using a Variational Quantum Classifier: https://arxiv.org/abs/2010.07335
+  - A Quantum Graph Neural Network Approach to Particle Track Reconstruction: https://arxiv.org/abs/2007.06868
 </details>
 
 <details>
-<summary> <b>Quantum Machine Learning - Unsupervised and Generative Methods: </b> <a href="/BY_QIS/README.md#textbfcolor5bc0ebquantum-machine-learning---unsupervised-and-generative-methods"> Link to Papers </a>  <code>Expand for Description</code> </summary>
+<summary> <b>Quantum Machine Learning - Representation Learning and Anomaly Detection: </b> <a href="/BY_QIS/README.md#textbfcolor5bc0ebquantum-machine-learning---representation-learning-and-anomaly-detection"> Link to Papers </a>  <code>Expand for Description</code> </summary>
 
 
 
-Machine learning (ML) is a class of algorithms that learn patterns, correlations, and structure directly from data. An ML model is defined by a set of tunable parameters, and training consists of optimizing these parameters to minimize a loss function, a quantitative measure of how far the model's outputs deviate from the desired behavior. As datasets grow in size and dimensionality, training and inference become computationally expensive, motivating the search for new computational paradigms. Quantum machine learning (QML) explores whether quantum computers can enhance machine learning, either by speeding up the underlying linear-algebra subroutines or by using quantum models capable of representing correlations that are hard to capture classically. A central step in QML is data encoding (or embedding), in which classical data $x$ is mapped onto a quantum state $\ket{\phi(x)}$ of $n$ qubits living in a $2^n$-dimensional Hilbert space. Common strategies include basis encoding, amplitude encoding, and angle encoding, and the choice of encoding strongly affects both the expressivity and the trainability of the model. An active area of research is Whether QML offers a practical advantage over classical machine learning. The quantum machine learning methods considered here can be grouped into: (1) supervised methods; (2) unsupervised methods; and (3) variational quantum algorithms.
-Unsupervised quantum machine learning refers to quantum algorithms that learn patterns and structure in unlabeled data. Examples of unsupervised quantum machine learning methods include quantum generative adversarial networks, quantum autoencoders, and quantum clustering. Quantum generative adversarial networks (qGANs) are the quantum analogue of classical GANs: two models, a generator and a discriminator, are trained, with the generator trying to produce samples indistinguishable from the data and the discriminator trying to tell real samples from generated ones. In a qGAN, the generator, the discriminator, or both are replaced by parameterized quantum circuits, and the resulting hybrid system is trained variationally in a quantum-classical loop. Quantum autoencoders are the quantum analogue of classical autoencoders, which compress data into a low-dimensional latent representation. A quantum autoencoder consists of an encoder unitary $U_e$ that maps the input state $\ket{\psi}$ into a latent space, and a decoder unitary $U_d$ that maps the latent representation back to the original space. The encoder and decoder are trained so that the output state $U_d U_e \ket{\psi}$ is as close as possible to the input state $\ket{\psi}$, effectively compressing the information in $\ket{\psi}$ into a smaller number of qubits in the latent space. Quantum clustering algorithms, such as quantum $k$-means, perform geometric grouping of unlabeled data into clusters, often using the swap test for distance estimation and Grover-style amplitude amplification for nearest-cluster search.
+Which features capture the structure of a data sample, and which events depart from it? A model can learn a compact representation, discover groups in the data or assign an anomaly score by learning typical behavior. For example, an autoencoder trained on background events can flag unusual events by their reconstruction error. For models that learn to generate new events, see Generative Modeling.
+
+Unsupervised quantum machine learning refers to quantum algorithms that learn patterns and structure in unlabeled data. Examples of unsupervised quantum machine learning methods include quantum generative adversarial networks, quantum autoencoders, and quantum clustering.
+
+Quantum autoencoders are the quantum analogue of classical autoencoders, which compress data into a low-dimensional latent representation. A quantum autoencoder consists of an encoder unitary $U_e$ that maps the input state $\ket{\psi}$ into a latent space, and a decoder unitary $U_d$ that maps the latent representation back to the original space. The encoder and decoder are trained so that the output state $U_d U_e \ket{\psi}$ is as close as possible to the input state $\ket{\psi}$, effectively compressing the information in $\ket{\psi}$ into a smaller number of qubits in the latent space. Quantum clustering algorithms, such as quantum $k$-means, perform geometric grouping of unlabeled data into clusters, often using the swap test for distance estimation and Grover-style amplitude amplification for nearest-cluster search.
 
 References:
   - Quantum machine learning on near-term quantum devices: Current state of supervised and unsupervised techniques for real-world applications: https://doi.org/10.1103/PhysRevApplied.21.067001
   - Quantum Machine Learning: https://arxiv.org/abs/1611.09347
+  - Anomaly detection in high-energy physics using a quantum autoencoder: https://arxiv.org/abs/2112.04958
+  - Quantum anomaly detection in the latent space of proton collision events at the LHC: https://arxiv.org/abs/2301.10780
 </details>
 
 <details>
-<summary> <b>Quantum Machine Learning - Variational Quantum Algorithms: </b> <a href="/BY_QIS/README.md#textbfcolor5bc0ebquantum-machine-learning---variational-quantum-algorithms"> Link to Papers </a>  <code>Expand for Description</code> </summary>
+<summary> <b>Quantum Machine Learning - Generative Modeling: </b> <a href="/BY_QIS/README.md#textbfcolor5bc0ebquantum-machine-learning---generative-modeling"> Link to Papers </a>  <code>Expand for Description</code> </summary>
 
 
 
-Machine learning (ML) is a class of algorithms that learn patterns, correlations, and structure directly from data. An ML model is defined by a set of tunable parameters, and training consists of optimizing these parameters to minimize a loss function, a quantitative measure of how far the model's outputs deviate from the desired behavior. As datasets grow in size and dimensionality, training and inference become computationally expensive, motivating the search for new computational paradigms. Quantum machine learning (QML) explores whether quantum computers can enhance machine learning, either by speeding up the underlying linear-algebra subroutines or by using quantum models capable of representing correlations that are hard to capture classically. A central step in QML is data encoding (or embedding), in which classical data $x$ is mapped onto a quantum state $\ket{\phi(x)}$ of $n$ qubits living in a $2^n$-dimensional Hilbert space. Common strategies include basis encoding, amplitude encoding, and angle encoding, and the choice of encoding strongly affects both the expressivity and the trainability of the model. An active area of research is Whether QML offers a practical advantage over classical machine learning. The quantum machine learning methods considered here can be grouped into: (1) supervised methods; (2) unsupervised methods; and (3) variational quantum algorithms.
-Variational Quantum Algorithms (VQAs) are hybrid quantum-classical algorithms developed for near-term, noisy quantum computers. A VQA consists of three ingredients: (1) a parameterized quantum circuit (PQC), also called an ansatz, that prepares a trial state $U(\theta)\ket{0}^{\otimes n}$; (2) a cost function $C(\theta)$ that encodes the problem to be solved and is evaluated by quantum measurements; and (3) a classical optimizer that updates the parameters $\theta$ to minimize (or maximize) the cost. The quantum computer performs the state preparation and measurement, while the classical computer handles the parameter update, with the two communicating iteratively until convergence. The Variational Quantum Eigensolver (VQE) is the canonical VQA for ground-state preparation. It minimizes the energy $C(\theta) = \bra{\psi(\theta)} H \ket{\psi(\theta)}$, where $\ket{\psi(\theta)} = U(\theta)\ket{0}^{\otimes n}$ is the trial state prepared by the ansatz, to approximate the ground state of a target Hamiltonian. The Quantum Approximate Optimization Algorithm (QAOA) is the canonical VQA for combinatorial optimization. The VQA framework also underlies supervised quantum machine learning methods such as variational quantum classifiers (VQCs) and quantum neural networks (QNNs), and unsupervised quantum machine learning methods such as quantum generative adversarial networks (qGANs) and quantum autoencoders.
+Generative models learn a probability distribution from examples and use it to produce new samples. Applications include reproducing collision events and calorimeter showers. The central question is how well the model reproduces the data, including correlations between features. For direct draws from a specified physical model, see Quantum Sampling.
+
+Quantum generative adversarial networks (qGANs) are the quantum analogue of classical GANs: two models, a generator and a discriminator, are trained, with the generator trying to produce samples indistinguishable from the data and the discriminator trying to tell real samples from generated ones. In a qGAN, the generator, the discriminator, or both are replaced by parameterized quantum circuits, and the resulting hybrid system is trained variationally in a quantum-classical loop.
 
 References:
-  - Variational quantum algorithms: https://arxiv.org/abs/2012.09265
-  - A Quantum Approximate Optimization Algorithm: https://arxiv.org/abs/1411.4028
-  - The theory of variational hybrid quantum-classical algorithms: https://arxiv.org/abs/1509.04279
+  - Quantum machine learning on near-term quantum devices: Current state of supervised and unsupervised techniques for real-world applications: https://doi.org/10.1103/PhysRevApplied.21.067001
+  - Quantum Machine Learning: https://arxiv.org/abs/1611.09347
+  - Style-based quantum generative adversarial networks for Monte Carlo events: https://arxiv.org/abs/2110.06933
+  - Quantum Generative Adversarial Networks in a Continuous-Variable Architecture to Simulate High Energy Physics Detectors: https://arxiv.org/abs/2101.11132
 </details>
 
 <details>
@@ -604,7 +565,111 @@ References:
 
 
 
-TBW
+A policy specifies which action an agent should take given the current state of its environment. Reinforcement learning uses feedback from past actions to improve future decisions. A beam controller, for example, can learn a sequence of adjustments that maximizes a reward over time.
+References:
+  - Hybrid actor-critic algorithm for quantum reinforcement learning at CERN beam lines: https://arxiv.org/abs/2209.11044
+  - Quantum Boltzmann Machines for Sample-Efficient Reinforcement Learning: https://arxiv.org/abs/2511.04856
+</details>
+
+<details>
+<summary> <b>Quantum Search, Optimization and Estimation - Search and Combinatorial Optimization: </b> <a href="/BY_QIS/README.md#textbfcolor5bc0ebquantum-search-optimization-and-estimation---search-and-combinatorial-optimization"> Link to Papers </a>  <code>Expand for Description</code> </summary>
+
+
+
+Which candidates satisfy a constraint, or which assignment best meets an objective? A tracking algorithm can match hits to a template or minimize a cost over possible tracks. A jet algorithm partitions particles in a single event. These tasks all select a discrete solution for a given input. For a model trained across events to predict a label, see Classification and Regression.
+References:
+  - Quantum Pathways for Charged Track Finding in High-Energy Collisions: https://arxiv.org/abs/2311.00766
+  - Quantum algorithm for Feynman loop integrals: https://arxiv.org/abs/2105.08703
+  - A quantum algorithm for track reconstruction in the LHCb vertex detector: https://arxiv.org/abs/2308.00619
+  - A Digital Quantum Algorithm for Jet Clustering in High-Energy Physics: https://arxiv.org/abs/2101.05618
+</details>
+
+<details>
+<summary> <b>Quantum Search, Optimization and Estimation - Numerical Integration and Statistical Inference: </b> <a href="/BY_QIS/README.md#textbfcolor5bc0ebquantum-search-optimization-and-estimation---numerical-integration-and-statistical-inference"> Link to Papers </a>  <code>Expand for Description</code> </summary>
+
+
+
+A numerical calculation can estimate an integral, recover an unknown distribution from detector measurements or evaluate a statistical test. Examples include Feynman integrals and regularized unfolding. The input is an integrand, a response model or a set of inference rules. The result is a numerical estimate for the problem at hand.
+References:
+  - Unfolding as Quantum Annealing: https://arxiv.org/abs/1908.08519
+  - Loop Feynman integration on a quantum computer: https://arxiv.org/abs/2401.03023
+</details>
+
+<details>
+<summary> <b>Quantum Computing Methods - Representations and Encodings: </b> <a href="/BY_QIS/README.md#textbfcolor5bc0ebquantum-computing-methods---representations-and-encodings"> Link to Papers </a>  <code>Expand for Description</code> </summary>
+
+
+
+How can a state, operator or cost function be represented with limited computational resources? This section covers choices of basis, field digitization, truncation and tensor representations. For example, a study can compare encodings by how accurately they represent a gauge field for a fixed number of qubits.
+References:
+  - Improving Hamiltonian encodings with the Gray code: https://arxiv.org/abs/2008.05012
+  - Digitization of Scalar Fields for Quantum Computing: https://arxiv.org/abs/1808.10378
+</details>
+
+<details>
+<summary> <b>Quantum Computing Methods - State Preparation Protocols: </b> <a href="/BY_QIS/README.md#textbfcolor5bc0ebquantum-computing-methods---state-preparation-protocols"> Link to Papers </a>  <code>Expand for Description</code> </summary>
+
+
+
+How can a calculation start from the desired quantum state? These studies design protocols for preparing vacua, bound states, thermal states or wave packets. Fidelity, circuit depth and scaling with system size help assess the protocol. A study that uses the prepared state to determine a spectrum belongs under Equilibrium Properties and Spectra.
+References:
+  - Scattering wave packets of hadrons in gauge theories: Preparation on a quantum computer: https://arxiv.org/abs/2402.00840
+  - Site-by-site quantum state preparation algorithm for preparing vacua of fermionic lattice field theories: https://arxiv.org/abs/1911.03505
+</details>
+
+<details>
+<summary> <b>Quantum Computing Methods - Quantum Circuits and Subroutines: </b> <a href="/BY_QIS/README.md#textbfcolor5bc0ebquantum-computing-methods---quantum-circuits-and-subroutines"> Link to Papers </a>  <code>Expand for Description</code> </summary>
+
+
+
+Which operations implement a particular step in a calculation? This section covers the construction of gates, quantum circuits, oracles and computational subroutines. Examples include testing a local constraint and implementing the color structure of an interaction. When a paper solves a complete problem, its main entry follows the final output.
+References:
+  - Oracles for Gauss's law on digital quantum computers: https://arxiv.org/abs/1812.01617
+  - Quantum simulation of colour in perturbative quantum chromodynamics: https://arxiv.org/abs/2303.04818
+</details>
+
+<details>
+<summary> <b>Quantum Computing Methods - Simulator and System Design: </b> <a href="/BY_QIS/README.md#textbfcolor5bc0ebquantum-computing-methods---simulator-and-system-design"> Link to Papers </a>  <code>Expand for Description</code> </summary>
+
+
+
+How can a physical device or computing system implement a target model or workload? These studies design and validate simulators, hardware architectures and software systems. Examples include engineering interactions among trapped ions and testing the accuracy of gauge constraints in an optical lattice.
+References:
+  - Towards analog quantum simulations of lattice gauge theories with trapped ions: https://arxiv.org/abs/1908.03210
+  - Observation of gauge invariance in a 71-site quantum simulator: https://arxiv.org/abs/2003.08945
+</details>
+
+<details>
+<summary> <b>Quantum Computing Methods - Error Control: </b> <a href="/BY_QIS/README.md#textbfcolor5bc0ebquantum-computing-methods---error-control"> Link to Papers </a>  <code>Expand for Description</code> </summary>
+
+
+
+How can errors be detected, suppressed or corrected during a computation? Studies in this section develop and assess error correction, noise mitigation and symmetry checks. A spectrum or a correlator can serve as a test of the protocol. When the primary result is the sensitivity of a detector, see the sensing and metrology entries.
+References:
+  - Measurement Error Mitigation in Quantum Computers Through Classical Bit-Flip Correction: https://arxiv.org/abs/2007.03663
+  - Quantum Error Correction with Gauge Symmetries: https://arxiv.org/abs/2112.05186
+</details>
+
+<details>
+<summary> <b>Quantum Computing Methods - Benchmarking and Resource Estimation: </b> <a href="/BY_QIS/README.md#textbfcolor5bc0ebquantum-computing-methods---benchmarking-and-resource-estimation"> Link to Papers </a>  <code>Expand for Description</code> </summary>
+
+
+
+Which algorithm performs best for a given accuracy, and what resources would a calculation require? These studies compare performance, establish limits or estimate the number of gates, qubits or measurements needed. An algorithm that solves a specific task stays with that task when its cost analysis supports the solution.
+References:
+  - Comparison of variational quantum eigensolvers in light nuclei: https://arxiv.org/abs/2507.13819
+  - Quantum Algorithms for Simulating Nuclear Effective Field Theories: https://arxiv.org/abs/2312.05344
+</details>
+
+<details>
+<summary> <b>Cross-Topic Overviews: </b> <a href="/BY_QIS/README.md#textbfcolor5bc0ebcross-topic-overviews"> Link to Papers </a>  <code>Expand for Description</code> </summary>
+
+
+
+This category covers reviews and white papers that span several QIS research areas without a dominant research question. A survey of collider data analysis can qualify if it covers both learning from data and solving optimization problems. A review of several ways to calculate a hadron spectrum belongs under Equilibrium Properties and Spectra. If a survey stays within one research area, use the topic it treats most. The paper type remains a separate bibliographic attribute.
+References:
+  - Quantum Computing for Data Analysis in High-Energy Physics: https://arxiv.org/abs/2203.08805
+  - Snowmass Computational Frontier: Topical Group Report on Quantum Computing: https://arxiv.org/abs/2209.06786
 </details>
 
 <details>
@@ -653,7 +718,7 @@ TBW
 </details>
 
 <details>
-<summary> <b>Quantum Sensors - Atomic, Molecular, and Nuclear Platforms: </b> <a href="/BY_QIS/README.md#textbfcolor5bc0ebquantum-sensors---atomic,-molecular,-and-nuclear-platforms"> Link to Papers </a>  <code>Expand for Description</code> </summary>
+<summary> <b>Quantum Sensors - Atomic, Molecular, and Nuclear Platforms: </b> <a href="/BY_QIS/README.md#textbfcolor5bc0ebquantum-sensors---atomic-molecular-and-nuclear-platforms"> Link to Papers </a>  <code>Expand for Description</code> </summary>
 
 
 
@@ -768,6 +833,144 @@ TBW
 </details>
 
 
+
+## QIS Methods
+
+The optional `QIS_Methods` field records how a paper tackles its research question. A paper can carry several tags, such as Quantum Walks and Amplitude Estimation. Only its primary categories determine its position in the heatmap.
+
+<a name="qis-method-amplitude-amplification"></a>
+
+<details>
+<summary><b>Amplitude Amplification</b> <code>Expand for Description</code></summary>
+
+A search circuit marks candidates that satisfy a test. Amplitude amplification uses interference to increase the probability of measuring a marked candidate. Grover's search is an example. For track reconstruction, a test can check whether a proposed set of hits forms a compatible track.
+References:
+  - Quantum Amplitude Amplification and Estimation: https://arxiv.org/abs/quant-ph/0005055
+  - Quantum speedup for track reconstruction in particle accelerators: https://arxiv.org/abs/2104.11583
+
+</details>
+
+<a name="qis-method-amplitude-estimation"></a>
+
+<details>
+<summary><b>Amplitude Estimation</b> <code>Expand for Description</code></summary>
+
+A quantum circuit can encode a quantity of interest in the probability of a designated outcome. Amplitude estimation uses coherent applications of the circuit and measurements to estimate that probability. For example, an integration algorithm can encode a weighted average over phase space and recover an estimate of a cross section.
+References:
+  - Quantum Amplitude Amplification and Estimation: https://arxiv.org/abs/quant-ph/0005055
+  - Application to integration: https://arxiv.org/abs/2401.03023
+  - Application to photon interaction cross sections: https://arxiv.org/abs/2502.14374
+
+</details>
+
+<a name="qis-method-analog-quantum-simulation"></a>
+
+<details>
+<summary><b>Analog Quantum Simulation</b> <code>Expand for Description</code></summary>
+
+An analog quantum simulator is a controllable quantum system whose Hamiltonian is engineered to match the one under study. The experiment prepares an initial state, lets the simulator evolve under its own Hamiltonian $H_{\mathrm{sim}}$ and measures the result. When a mapping between the two systems gives $H_{\mathrm{sim}} \approx H_{\mathrm{target}}$, the evolution $e^{-i H_{\mathrm{sim}} t}$ reproduces the dynamics of the target model. A digital simulation would break this evolution into a sequence of gates. Platforms include ultracold atoms in optical lattices, arrays of Rydberg atoms, trapped ions, superconducting circuits and photonic systems. For lattice gauge theories, a central task is to enforce Gauss's law, for example by giving a large energy cost to states that violate it. Another line of work uses excitations of a laboratory medium to reproduce fields on a curved spacetime. Sound waves of long wavelength in a flowing Bose-Einstein condensate obey the equation of a massless scalar field in an effective curved metric, and the flow can be arranged to include a horizon. The accuracy of an analog simulation depends on how well the engineered Hamiltonian is known and on decoherence during the evolution.
+
+References:
+  - Quantum Simulation: https://arxiv.org/abs/1308.6253
+  - Quantum Simulations of Lattice Gauge Theories using Ultracold Atoms in Optical Lattices: https://arxiv.org/abs/1503.02312
+  - Simulating Lattice Gauge Theories within Quantum Technologies: https://arxiv.org/abs/1911.00003
+  - Analogue gravity: https://arxiv.org/abs/gr-qc/0505065
+
+</details>
+
+<a name="qis-method-continuous-variable-and-photonic-computing"></a>
+
+<details>
+<summary><b>Continuous-Variable and Photonic Computing</b> <code>Expand for Description</code></summary>
+
+In contrast to discrete-variable quantum computing, which encodes information in finite-dimensional systems (typically qubits), continuous-variable (CV) quantum computing uses infinite-dimensional quantum systems whose observables have a continuous spectrum. The most common implementation is photonic, where information is encoded in the quadratures of the electromagnetic field, the position-like and momentum-like observables $\hat{x}$ and $\hat{p}$ of each mode, which obey the canonical commutation relation $[\hat{x}, \hat{p}] = i$. The basic unit of information is a qumode, a single harmonic oscillator whose state $\ket{\psi}$ lives in an infinite-dimensional Hilbert space and can be expanded in the quadrature eigenbases as $\ket{\psi} = \int dx \psi(x)\ket{x} = \int dp \tilde{\psi}(p)\ket{p}$, or equivalently in the Fock-number basis $\ket{n}$. Universal CV quantum computation requires at least one non-Gaussian element, such as a non-Gaussian gate, a non-Gaussian input state, or a non-Gaussian measurement, since Gaussian operations alone are classically simulable. A related non-universal CV model is Gaussian boson sampling, in which squeezed light is sent through a passive linear interferometer and measured with photon counters, producing samples from a distribution that is classically hard to reproduce under standard complexity assumptions.
+
+Photonic computers can also encode discrete variables, for example in the polarization of a photon or in a choice of frequency bins. This tag covers both continuous-variable computing and photonic implementations with discrete encodings.
+
+References:
+  - Quantum computation over continuous variables: https://arxiv.org/abs/quant-ph/9810082
+  - Quantum information with continuous variables: https://arxiv.org/abs/quant-ph/0410100
+  - Gaussian Quantum Information: https://arxiv.org/abs/1110.3234
+
+</details>
+
+<a name="qis-method-noise-mitigation"></a>
+
+<details>
+<summary><b>Noise Mitigation</b> <code>Expand for Description</code></summary>
+
+Noise can bias a measured energy or correlation function. One way to estimate the bias is to repeat the calculation at several noise levels and extrapolate to zero noise. Another is to discard measurement outcomes that violate a known symmetry, such as a fixed particle number. These techniques improve estimates of observables without requiring an encoded logical qubit.
+References:
+  - Quantum Error Mitigation: https://arxiv.org/abs/2210.00921
+  - Application to measurements on quantum computers: https://arxiv.org/abs/2007.03663
+
+</details>
+
+<a name="qis-method-quantum-annealing"></a>
+
+<details>
+<summary><b>Quantum Annealing</b> <code>Expand for Description</code></summary>
+
+Quantum annealing is a quantum computing method used to solve optimization problems. It is currently the only quantum computing paradigm that enables architectures with large number of qubits, such as D-Wave Systems' Pegasus quantum processor chip with 5000 qubits. Quantum annealers solve very specific optimization problems called Quadratic Unconstrained Binary Optimization (QUBO) problems. The QUBO problem consists of finding a binary string that is minimal with respect to a quadratic polynomial over binary variables. The main challenge is to rephrase the loss function to a QUBO problem, which is equivalent to finding the ground state of a corresponding Ising model, whose Hamiltonian is given by $H(\sigma) = \sum_{i,j=1}^{n}J_{ij} s_i s_j + \sum_{i=1}^{n} h_i s_i$ where $s_i \in \{-1, +1\}$ are the spin values, and $h_i$ and $J_{ij}$ are adjustable constants that represents biases and coupling strengths, respectively. The Hamiltonian of the quantum version of the Ising model, the transverse field Ising model, is given by $ H_f = \sum_{i,j = 1}^{n}J_{ij}\sigma_{i}^{z}\sigma_{j}^{z} + \sum_{i}^{n}h_i\sigma_{i}^{z}$ where $\sigma_{i}^{z}$ is the Pauli-$'Z'$ acting on qubit $i$. In quantum annealing, one initializes the system in the ground state of the initial Hamiltonian $H_i$, given by $H_i = \sum_{i=1}^{n}\sigma_{i}^{x}$ corresponding to the state $(\ket{0} + \ket{1})^{\otimes n}$. The quantum adiabatic theorem states that if the transition between two Hamiltonians is gradual, the system will stay in the ground state. After initializing the system, it slowly evolves by changing the Hamiltonian given by $H(t) = \left(1 - \frac{t}{T}\right)H_i + \frac{t}{T} H_f $ where $T$ is the total time in the annealing process. Measuring the final state after the anneal will give the solution to the QUBO problem, since the final system is in an eigenstate of $H_f$.
+
+References:
+  - D-Wave Documentation: https://docs.dwavequantum.com/en/latest/quantum_research/quantum_annealing_intro.html
+  - Quantum Annealing and Analog Quantum Computation: https://arxiv.org/abs/0801.2193
+
+</details>
+
+<a name="qis-method-quantum-error-correction"></a>
+
+<details>
+<summary><b>Quantum Error Correction</b> <code>Expand for Description</code></summary>
+
+A quantum error-correcting code stores information in a protected subspace. Checks reveal information about errors while preserving the encoded state. A recovery operation can then correct errors within the capabilities of the code. In a lattice gauge theory, violations of Gauss's law can identify some of the errors that take a state outside the physical subspace.
+References:
+  - Quantum Error Correction: An Introductory Guide: https://arxiv.org/abs/1907.11157
+  - Application to lattice gauge theory: https://arxiv.org/abs/2112.05186
+  - Error thresholds for gauge-redundant digitizations: https://arxiv.org/abs/2402.16780
+
+</details>
+
+<a name="qis-method-quantum-walks"></a>
+
+<details>
+<summary><b>Quantum Walks</b> <code>Expand for Description</code></summary>
+
+A random walk is a random process that describes a path that consists of a sequence of steps that are determined randomly. An example of a one dimensional discrete random walk is a random walk on the integer number line starting at $0$, and each step moves $+1$ or $-1$ with an equal probability, which is analogous to flipping a coin then, depending on the outcome, move forward or backwards on the number line. This can be described as a Markov chain, a sequence of random variables with the property that the probability of moving to the next step only depends on the current step and not the previous step, i.e. $p(X_{n+1} = x | X_1 = x_1, X_2 = x_2, \ldots) = p(X_{n+1} = x | X_n = x_n)$. This can be extended to higher dimensions. An example of a continuous random walk is Brownian motion, the random motion of particles in a medium. The quantum discrete random walk defines the movement of a walker in position basis, $\mathcal{H}_P = \{ \ket{i} : i \in \mathbb{Z} \}$, controlled by the coin in the spin-1/2 basis, $\mathcal{H}_C = \{\ket{\uparrow}, \ket{\downarrow}\}$. The translation of the walker can be represented by the unitary operator $T = \sum \ket{i + 1} \bra{i} \otimes \ket{\uparrow} \bra{\uparrow} + \sum \ket{i-1} \bra{i} \otimes \ket{\downarrow} \bra{\downarrow} $, where the index $i$ runs over $\mathbb{Z}$. Therefore, $T \ket{i} \ket{\uparrow} = \ket{i + 1} \ket{\uparrow}$ and $T \ket{i} \ket{\downarrow} = \ket{i-1} \ket{\downarrow}$. A single step of the random walk is constructed from a coin flip unitary operation $C$ and the translation operator, $T$. Therefore, a single step can be represented as a unitary operator $U = T \cdot (C \otimes \mathbb{I})$. An $N$-step quantum walk is defined by $U^N$. In the quantum random walk, the coin register is not measured during each step. This introduces interference, which is drastically different from the classical random walk.
+
+References:
+  - Quantum Random Walks - A Comprehensive Review: https://arxiv.org/abs/1201.4780
+
+</details>
+
+<a name="qis-method-tensor-networks"></a>
+
+<details>
+<summary><b>Tensor Networks</b> <code>Expand for Description</code></summary>
+
+A tensor network writes the state of a many-body system as a product of small tensors joined along shared indices. For a chain of $N$ sites with local dimension $d$, a matrix product state (MPS) takes the form $\ket{\psi} = \sum_{s_1, \ldots, s_N} A_1^{s_1} A_2^{s_2} \cdots A_N^{s_N} \ket{s_1 s_2 \ldots s_N}$, where each $A_i^{s_i}$ is a matrix of size at most $D \times D$, with vectors at the two ends. The bond dimension $D$ limits the entanglement entropy across any cut to $\log D$. An MPS needs at most $N d D^2$ parameters, compared with $d^N$ amplitudes for a general state. Ground states of gapped local Hamiltonians in one dimension obey an area law for entanglement and can be approximated well at moderate $D$. The density matrix renormalization group (DMRG) optimizes an MPS to find ground states and low excited states. Other algorithms evolve the state in real time until the growth of entanglement makes the required $D$ too large. Projected entangled pair states (PEPS) extend the construction to two or more dimensions. Most of these calculations run on classical computers. They avoid the sign problem of Monte Carlo sampling, which opens lattice gauge theories at finite density and in real time to calculation. A tensor network can also set the layout of a quantum circuit.
+
+References:
+  - A Practical Introduction to Tensor Networks - Matrix Product States and Projected Entangled Pair States: https://arxiv.org/abs/1306.2164
+  - The density-matrix renormalization group in the age of matrix product states: https://arxiv.org/abs/1008.3477
+  - Review on Novel Methods for Lattice Gauge Theories: https://arxiv.org/abs/1910.00257
+
+</details>
+
+<a name="qis-method-variational-quantum-algorithms-vqa"></a>
+
+<details>
+<summary><b>Variational Quantum Algorithms (VQA)</b> <code>Expand for Description</code></summary>
+
+Variational Quantum Algorithms (VQAs) are hybrid quantum-classical algorithms developed for near-term, noisy quantum computers. A VQA consists of three ingredients: (1) a parameterized quantum circuit (PQC), also called an ansatz, that prepares a trial state $U(\theta)\ket{0}^{\otimes n}$; (2) a cost function $C(\theta)$ that encodes the problem to be solved and is evaluated by quantum measurements; and (3) a classical optimizer that updates the parameters $\theta$ to minimize (or maximize) the cost. The quantum computer performs the state preparation and measurement, while the classical computer handles the parameter update, with the two communicating iteratively until convergence. The Variational Quantum Eigensolver (VQE) is the canonical VQA for ground-state preparation. It minimizes the energy $C(\theta) = \bra{\psi(\theta)} H \ket{\psi(\theta)}$, where $\ket{\psi(\theta)} = U(\theta)\ket{0}^{\otimes n}$ is the trial state prepared by the ansatz, to approximate the ground state of a target Hamiltonian. The Quantum Approximate Optimization Algorithm (QAOA) is the canonical VQA for combinatorial optimization. The VQA framework also underlies supervised quantum machine learning methods such as variational quantum classifiers (VQCs) and quantum neural networks (QNNs), and unsupervised quantum machine learning methods such as quantum generative adversarial networks (qGANs) and quantum autoencoders.
+
+References:
+  - Variational quantum algorithms: https://arxiv.org/abs/2012.09265
+  - A Quantum Approximate Optimization Algorithm: https://arxiv.org/abs/1411.4028
+  - The theory of variational hybrid quantum-classical algorithms: https://arxiv.org/abs/1509.04279
+
+</details>
 
 ## Number of Papers in NuPaQIS
 
